@@ -1,0 +1,16 @@
+{
+ "result": {
+  "subject_lines": [
+   "bruno njiensi's promotion at atlanta cvb",
+   "ap volume at atlanta cvb"
+  ],
+  "body": "Hi Josh,\n\nI saw that Atlanta Convention & Visitors Bureau recently promoted Bruno Njiensi to Accounts Payable Manager.\n\nAs a Senior Accounting Manager, you likely work closely with AP when invoice volumes shift or month-end close timelines tighten.\n\nWe build AI agents for NetSuite and other ERPs that handle extraction, PO matching, and exceptions so AP teams process more without extra manual work.\n\nWould you be open to a 15-minute comparison of notes on how you currently manage invoice growth?",
+  "claims": [
+   {
+    "text": "Atlanta Convention & Visitors Bureau recently promoted Bruno Njiensi to Accounts Payable Manager.",
+    "signal_id": "s4"
+   }
+  ],
+  "rep_notes": null
+ }
+}

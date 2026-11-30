@@ -1,0 +1,17 @@
+{
+ "result": {
+  "subject_lines": [
+   "goodyear's leadership changes and ap workflows",
+   "speeding up month-end close at goodyear",
+   "automating ap invoices at goodyear"
+  ],
+  "body": "Hi Jerome,\n\nI saw that Goodyear recently appointed Roger Wood as interim CEO and president.\n\nExecutive shifts often put pressure on finance teams to speed up month-end close and keep operations lean while managing high invoice volumes.\n\nAt Ledgerline, we build AI agents that take invoices from inbox to ERP\u2014handling capture, PO matching, and approvals\u2014so AP teams scale without adding headcount. We integrate with your existing setup in weeks without rip-and-replace.\n\nHave recent executive shifts at Goodyear put any new focus on speeding up your AP workflows or month-end close?\n\nJordan Reyes\nAccount Executive, Ledgerline",
+  "claims": [
+   {
+    "text": "Goodyear recently appointed Roger Wood as interim CEO and president.",
+    "signal_id": "s2"
+   }
+  ],
+  "rep_notes": "Verify that Jerome Rouquet is still in the CFO role before sending."
+ }
+}

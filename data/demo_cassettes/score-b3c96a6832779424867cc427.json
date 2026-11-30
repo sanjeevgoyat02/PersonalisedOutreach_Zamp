@@ -1,0 +1,38 @@
+{
+ "result": {
+  "judgements": [
+   {
+    "signal_id": "s1",
+    "relevance": 0.85,
+    "specificity": 0.8,
+    "credibility": 0.9,
+    "sensitivity": "none",
+    "rationale": "Josh Baer starting as Senior Accounting Manager makes him a direct persona for AP automation, though he is not the department head."
+   },
+   {
+    "signal_id": "s2",
+    "relevance": 0.1,
+    "specificity": 0.4,
+    "credibility": 0.9,
+    "sensitivity": "none",
+    "rationale": "Daniel Treuman's appointment as National Sales Manager is unrelated to accounting operations."
+   },
+   {
+    "signal_id": "s3",
+    "relevance": 0.1,
+    "specificity": 0.4,
+    "credibility": 0.9,
+    "sensitivity": "none",
+    "rationale": "Carly Reynolds joining as a Sales Executive has no connection to AP workflows or finance leadership."
+   },
+   {
+    "signal_id": "s4",
+    "relevance": 0.7,
+    "specificity": 0.8,
+    "credibility": 0.9,
+    "sensitivity": "none",
+    "rationale": "Bruno Njiensi being promoted to Accounts Payable Manager highlights team structure changes at the target account, relevant to AP automation outreach."
+   }
+  ]
+ }
+}

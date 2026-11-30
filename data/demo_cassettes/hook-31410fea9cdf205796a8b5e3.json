@@ -1,0 +1,22 @@
+{
+ "result": {
+  "primary": {
+   "signal_ids": [],
+   "angle": "Scaling invoice volume without expanding the AP headcount at Summit",
+   "why_it_matters": "As CFO, Michael Lee is likely looking at how transaction volumes scale faster than headcount, particularly putting pressure on month-end close speed and operational costs.",
+   "bridge_to_offer": "Wondering how Summit is handling invoice processing and exception management as transaction volume grows, without adding more AP clerks?",
+   "personalisation_level": "role",
+   "confidence": 0.8
+  },
+  "alternatives": [
+   {
+    "signal_ids": [],
+    "angle": "Accelerating the month-end close by removing AP backlogs",
+    "why_it_matters": "Finance leaders constantly battle delays in the financial close caused by manual invoice coding, matching, and exception resolution.",
+    "bridge_to_offer": "Curious if manual invoice extraction and PO matching ever create bottlenecks for your team during month-end close.",
+    "personalisation_level": "role",
+    "confidence": 0.75
+   }
+  ]
+ }
+}

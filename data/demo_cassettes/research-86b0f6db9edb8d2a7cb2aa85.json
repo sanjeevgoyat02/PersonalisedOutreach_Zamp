@@ -1,0 +1,357 @@
+{
+ "result": {
+  "signals": [
+   {
+    "type": "leadership_change",
+    "level": "person",
+    "summary": "Jerome Rouquet was appointed as the Chief Financial Officer of Goodyear, effective December 1, 2026.",
+    "evidence_quote": "Goodyear Names Jerome Rouquet Chief Financial Officer",
+    "source_url": "https://finance.yahoo.com/markets/stocks/articles/goodyear-names-jerome-rouquet-chief-203000967.html",
+    "source_title": "Goodyear Names Jerome Rouquet Chief Financial Officer",
+    "published_date": "2026-10-27"
+   },
+   {
+    "type": "leadership_change",
+    "level": "company",
+    "summary": "Goodyear Tire & Rubber appointed Roger Wood as interim CEO and president, replacing Mark Stewart.",
+    "evidence_quote": "Goodyear Tire CEO Mark Stewart steps down as company continues turnaround plan",
+    "source_url": "https://www.msn.com/en-us/money/markets/goodyear-tire-ceo-mark-stewart-steps-down-as-company-continues-turnaround-plan/ar-AA2h4a7L",
+    "source_title": "Goodyear Tire CEO Mark Stewart steps down as company continues turnaround plan",
+    "published_date": "2026-11-09"
+   },
+   {
+    "type": "earnings",
+    "level": "company",
+    "summary": "Goodyear reported third quarter 2026 net sales of $4.5 billion, with tire unit volumes totaling 38.6 million.",
+    "evidence_quote": "Goodyear's third quarter 2026 net sales were $4.5 billion",
+    "source_url": "https://www.marketscreener.com/news/goodyear-announces-third-quarter-2026-results-ce785fdfd189f12d",
+    "source_title": "Goodyear Announces Third Quarter 2026 Results",
+    "published_date": "2026-11-04"
+   },
+   {
+    "type": "legal",
+    "level": "company",
+    "summary": "The Bombay High Court stayed closure orders against Goodyear South Asia Tyres.",
+    "evidence_quote": "Bombay HC Stays Closure Of CG Power & Goodyear Factories",
+    "source_url": "https://www.freepressjournal.in/mumbai/bombay-hc-stays-closure-of-cg-power-goodyear-factories-cites-livelihood-concerns-of-thousands-of-families",
+    "source_title": "Bombay HC Stays Closure Of CG Power & Goodyear Factories, Cites Livelihood Concerns Of Thousands Of Families",
+    "published_date": "2026-11-12"
+   }
+  ],
+  "research_notes": "Jerome Rouquet is starting his role as CFO on December 1, 2026, during an ongoing leadership transition and turnaround plan that recently included the departure of CEO Mark Stewart."
+ },
+ "sources": [
+  {
+   "url": "https://finance.yahoo.com/markets/stocks/articles/goodyear-names-jerome-rouquet-chief-203000967.html",
+   "title": "Goodyear Names Jerome Rouquet Chief Financial Officer",
+   "page_age": "2026-10-27"
+  },
+  {
+   "url": "https://www.rttnews.com/3703909/goodyear-tire-rubber-names-jerome-rouquet-cfo-from-december-1.aspx",
+   "title": "Goodyear Tire & Rubber Names Jerome Rouquet CFO From December 1",
+   "page_age": "2026-10-28"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/investing/markets/stocks/GT/pressreleases/8513115/goodyear-tire-appoints-jerome-rouquet-as-new-cfo/",
+   "title": "Goodyear Tire Appoints Jerome Rouquet as New CFO",
+   "page_age": "2026-10-28"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOWxNOUR5eGZJUUlHamdhdDBLQlZWekE2U2loMmlOdlhENENtMUVOWmItblhLc3kxN3lzem1CZXpJMDdzZ0huQVJ5cUZqWmw2QTIyZHdPT3JJcU9GQTVmaHdJMTNYTy02Qm5OSnc4VFcwTWNOekNnSHFkcUpqc1ppWXF4cWc5ZG1aUEU4eWM3b1poc0g1V005aUJCN216eFRuX2dJVFdJN1hwcVFSRDdr?oc=5",
+   "title": "Goodyear Names Chief Financial Officer - Modern Tire Dealer",
+   "page_age": "2026-10-27"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcGJkY0NEMnlvR3YyNng4Y3NVenMzUDBmOGU2RW44Nk1VeEotRHNoTG1vRFE5eXNCcHRxYVpmTkFwNlZ5bk9uSm85bEUwbVlPd3doYkYxaGVDcXR0MFhCLTlBcXFfNG1XVHVfM2kyLXV4c0VPRDVfVC1JcnVoTHF2eFdxNTNUcU1jVFlDTEVDYmYycHVCeV81dUhXdnQ5N2c0TWp6ak1iSFIwbGpUNThCU3hLUlVEOUxpUDdDdHJpQQ?oc=5",
+   "title": "CFOs On the Move: Week ending Oct. 30 - CFO.com",
+   "page_age": "2026-10-30"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTVI1T3ZiY3JlLTkwN1lvYno3aGZDZ3EzaGRxYTB4Z0trQzY2OXBzaE1zbjlkbmhQTEV4LXA3VlBNaUJpSS1mLUMzRHVvcXdNa0kzREZvRTBVaFB2em85T19UNGtrTVVPcV9NVXktZFF1UXZrSjRMLURkTGR1OEhvVmlENzUzZlNjTDR3QUhwZDhpa3ZNODkxUG91bVFoQQ?oc=5",
+   "title": "Goodyear hires its next CFO - Crain's Cleveland",
+   "page_age": "2026-10-28"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUXlMdXpWWElNX0pXbDAzMFFtOGkzczVZNFc2TjFZNk1HblFBMEx3bG5TamowX1BERmZCOXc1eVFwM0JxNHNUbjFMSU5zZHc1X3FkRF9TOUhWN0cyYzJZUDI1dkV6TDJOZ0R3M3dIUFhEUmZwQmh0S1BqS0ZqWEVMRmlQTEs3dw?oc=5",
+   "title": "Goodyear hires Jerome Rouquet as next CFO - Tire Business",
+   "page_age": "2026-10-27"
+  },
+  {
+   "url": "https://www.freepressjournal.in/mumbai/bombay-hc-stays-closure-of-cg-power-goodyear-factories-cites-livelihood-concerns-of-thousands-of-families",
+   "title": "Bombay HC Stays Closure Of CG Power & Goodyear Factories, Cites Livelihood Concerns Of Thousands Of Families",
+   "page_age": "2026-11-12"
+  },
+  {
+   "url": "https://www.msn.com/en-us/money/markets/goodyear-tire-ceo-mark-stewart-steps-down-as-company-continues-turnaround-plan/ar-AA2h4a7L",
+   "title": "Goodyear Tire CEO Mark Stewart steps down as company continues turnaround plan",
+   "page_age": "2026-11-09"
+  },
+  {
+   "url": "https://www.msn.com/en-us/news/other/whats-the-difference-between-goodyear-assurance-and-eagle-tires/ar-AA2irfUX",
+   "title": "What's the difference between Goodyear Assurance and Eagle tires?",
+   "page_age": "2026-11-28"
+  },
+  {
+   "url": "https://www.autocarindia.com/auto-features/tested-soon-to-launch-goodyear-suv-tyres-405742",
+   "title": "Tested: Soon-to-launch Goodyear SUV tyres",
+   "page_age": "2017-08-23"
+  },
+  {
+   "url": "https://www.msn.com/en-us/autos/general/walmart-is-selling-goodyear-all-terrain-tires-for-43-off-and-they-re-great-in-the-rain-snow-and-mud/ar-AA2ine9w",
+   "title": "Walmart is selling Goodyear all-terrain tires for 43% off, and they\u2019re great in the rain, snow and mud",
+   "page_age": "2026-11-27"
+  },
+  {
+   "url": "https://markets.ft.com/data/announce/detail?dockey=600-202611090730PR_NEWS_USPRX____CL92446-1",
+   "title": "Goodyear Provides Corporate Update",
+   "page_age": "2026-11-09"
+  },
+  {
+   "url": "https://www.tyrepress.com/2026/11/goodyear-named-auto-bild-all-season-manufacturer-of-the-year-2026/",
+   "title": "Goodyear named Auto Bild All-Season Manufacturer of the Year 2026",
+   "page_age": "2026-11-27"
+  },
+  {
+   "url": "https://finance.yahoo.com/markets/stocks/articles/goodyear-tire-stock-falls-7-133059514.html",
+   "title": "Goodyear Tire stock falls 7% as CEO Mark Stewart exits abruptly",
+   "page_age": "2026-11-09"
+  },
+  {
+   "url": "https://www.marketscreener.com/news/goodyear-announces-third-quarter-2026-results-ce785fdfd189f12d",
+   "title": "Goodyear Announces Third Quarter 2026 Results",
+   "page_age": "2026-11-04"
+  },
+  {
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-11/70040468-the-goodyear-tire-rubber-company-goodyear-announces-third-quarter-2026-results-008.htm",
+   "title": "The Goodyear Tire & Rubber Company: Goodyear Announces Third Quarter 2026 Results",
+   "page_age": "2026-04-11"
+  },
+  {
+   "url": "https://247wallst.com/companies/gt/earnings/",
+   "title": "Goodyear Tire & Rubber (GT) Q3 2026 Earnings",
+   "page_age": "2026-11-04"
+  },
+  {
+   "url": "https://finance.yahoo.com/markets/stocks/articles/goodyear-gt-q3-2026-earnings-203549615.html",
+   "title": "Goodyear (GT) Q3 2026 Earnings Call Transcript",
+   "page_age": "2026-11-05"
+  },
+  {
+   "url": "https://finance.yahoo.com/markets/stocks/articles/goodyear-nasdaq-gt-q3-2026-230317527.html",
+   "title": "Goodyear\u2019s (NASDAQ:GT) Q3 2026: beats on revenue",
+   "page_age": "2026-11-04"
+  },
+  {
+   "url": "https://247wallst.com/cards/goodyear-tire-rubber-q3-2026-earnings-gt-01m6m91ra708n1z27q5zhhxmh6",
+   "title": "Goodyear Q3 2026: Revenue Beat Masks a Deeper Profit Problem",
+   "page_age": "2026-11-04"
+  },
+  {
+   "url": "https://markets.ft.com/data/announce/full?dockey=600-202610201630PR_NEWS_USPRX____CL77041-1",
+   "title": "Goodyear to Announce Third Quarter 2026 Financial Results",
+   "page_age": "2026-11-04"
+  },
+  {
+   "url": "https://www.business-standard.com/companies/quarterly-results",
+   "title": "Company Quarterly Results",
+   "page_age": "2026-11-27"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM3BBYVNVTWlORjNpSGEzYUp0a05qUXpqclR0VWpuc0FFMXRmdWwyNUltNVBLT1BvQ3daUm5RcWpybWMxSUtJUl9TQXYtVWlOZ2tjWFpxUWpkaGVoczd3RFF4WkVYdEcyQ0xzZC1ydExlVVlYREpoZFJobEhjMko4T0NWNXg2ckxKWUlQT2NfQk1aZzh0OXFwNDVlS3U4dEtuRmk4Qnlsd0NYRmM?oc=5",
+   "title": "Goodyear Announces Fourth Quarter and Full-Year 2025 Financial Results - Goodyear",
+   "page_age": "2026-02-09"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0tb3Nlc3pld000bHY4dEVEYVhLcENqMUVyUU1EdllHRUExN1lqMzRtTTJYWU9xZXFfRXBXeUV1alBqdF9BT1EzTlBqZzNCby16cURNV09IYnNFNGdja3BnY1gxWQ?oc=5",
+   "title": "Goodyear Q2 2026 Earnings Show $204M Loss - Tire Review Magazine",
+   "page_age": "2026-08-10"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX2h5dFRZNEJuQ1plbGFFZDhlQ1JwWG5EaGR0MUMtemo2MFExaGJjcEdkRWdLaTBCSGpVX2NEcDNldTN6NWpwNWNtTEpoR2plc0lEb3ZzdE9JNy1mVDZESldBRlZpLVdJR19iN2wwUGhGeC1KX3ZTWm8wM2hjLVBpTllEMmZYMjlDSllVdURHbnE2eHVvdV9UZ2RzR3ZKUnpYNFloSHhIcW9KSDEyVlE?oc=5",
+   "title": "Goodyear to Announce Fourth Quarter and Full-Year 2025 Financial Results - Goodyear",
+   "page_age": "2026-02-03"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNlZvelR2YWRXd2hCR29PNUY5QlRLNGlHT1AyODcyWUV5eFN0VkRLaXFkQ3drRlpzVkRmSzhPZFU5eU9rXzN1Szh2bnM2ekJPSWhVcWdaU1hSV2cxZV9zS24tekotTnRGbUg0enc5bWpvTjBJdWxGU0FKS01rMzNiUmhITUNxWmF1NVJyRmw2SjcwWnpKT3RCdkRIMU1sVlpOSEZYLWQ5RQ?oc=5",
+   "title": "5 insightful analyst questions from Goodyear\u2019s Q3 2026 earnings call - Yahoo Finance",
+   "page_age": "2026-11-08"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQb2Qxb01GV0Z2dE5CamZMcVZnQm5LTTUxVXAtcGh0R1ZiWmJkSTF2SjJsdDdLWFZoeWkwZExCLU1ZUXR1RHJYS3pSZlFPaHVqUVdaSnRpM3J6TmxWb3FhODB3ZElhN01ub3I2N0twRmhGZnFYNkZsVVQ1cE5ZU1prN25GNE5EZTJta1c3bE52SFpXbFZOVGtFaVgtT0lGTkhpS1dEbXpWZmdGSkRMeHIzbnZtenJrMzIxd01Sdg?oc=5",
+   "title": "The Goodyear Tire & Rubber Company 2026 Q2 - Results - Earnings Call Presentation - Seeking Alpha",
+   "page_age": "2026-08-06"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/8513115/goodyear-tire-appoints-jerome-rouquet-as-new-cfo/",
+   "title": "Goodyear Tire Appoints Jerome Rouquet as New CFO",
+   "page_age": "2026-10-28"
+  },
+  {
+   "url": "https://finance.yahoo.com/markets/stocks/articles/goodyear-tire-rubber-names-jerome-214553897.html",
+   "title": "Goodyear Tire & Rubber Names Jerome Rouquet CFO",
+   "page_age": "2026-10-27"
+  },
+  {
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-10/69957600-the-goodyear-tire-rubber-company-goodyear-names-jerome-rouquet-chief-financial-officer-008.htm",
+   "title": "The Goodyear Tire & Rubber Company: Goodyear Names Jerome Rouquet Chief Financial Officer",
+   "page_age": "2026-10-27"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KOWxTT2xvczUyTFJoa1Y4a3UtVXJVYlI0YTYzcG96Qzg3OERlbEdpbDU5Z0F6MERUTm5zUkd4ek1ydWExNmNDUHpnbWtXYVRWY1BJc1VuanFWYy1GNkhtXw?oc=5",
+   "title": "Yokohama Rubber to Build New OTR Plants in India, Mexico Following Goodyear Acquisition to Boost Ultra-Large Tire Capacity - finance.biggo.com",
+   "page_age": "2026-05-17"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVlF5dWxReXlWcW5SYThVQkxzMDVFRGQ1MHU4eldhcjRMblQxRXVTMTNOOU9FQk5fQmxYSlFEdERnSFEwanJfWnFhVXRNUkxreTBNcVhLdWVlSGJNUjZreFVhcXpWX1h3WnhabjYtOVprbGFYX2pjc1BLUVZtb2MtYXdXYWpmRkprQnZENzd3TjhZN20zajB6dHV0MHFmQmVPMHJITVRqSlV6c2o5Ym5pTURLVE5jSlNyOVc1N0diY1NRYjhwU19naA?oc=5",
+   "title": "Microsoft purchases 100 acres next to existing data center campus in Goodyear, Arizona - Data Center Dynamics",
+   "page_age": "2026-06-11"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaGlMcXAwbG9ha0FDSTRWci13U0FESGxlSVJUazU0M3FJZFIyU1lvV0I1NzFxX011NWQ4RlZHNHZKZjBFV0VhV2wzNThRdHZKeWZ1YzQzbjg4TFUza3BmZlFRMlpwNWpfNEtUSTZyVXdWT3YtVXRpRTFESWg1Wm13TjJGX24xOElYWDZYdmQ4cms?oc=5",
+   "title": "For Your Eyes Only: The MTD 100 - Modern Tire Dealer",
+   "page_age": "2026-07-20"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONXFxdDhnVThzZzNtTGlMZk9UcTBwYUpua05YN251MFR4d0dGb1hud2ppam54b0FQRVFHY2ItS2VLMElNaG5sQURIUmFEb2FRTDlfMGowZzl6d1IwQVZtTXZ0bUJSbXdrNmxIeVpVSTNHaHlNX2JraFVoRmJOYVlDY3lpUkZvVmZCMm9odmc3c3c5TEdPMU1nLWczMHZKYWxRRGhid01FQVdRRERjUnhfTU8xNA?oc=5",
+   "title": "Done deals: A look at how the Goodyear Forward plan came together - Rubber News",
+   "page_age": "2026-01-09"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1QSXRpSVZDU2drdWVFUGJZbnhHWDdhcmk2UVlwMUJoXzM4QnhCNXAxZW5raVhva0xSLWZqZGp1NWV1T1JkempEMTd2WURFLXJHanBINFVZcVBZRXhDZmtXWG03aldVaTJsM29uREFTX0xJZUpkTTZ0VlVKcw?oc=5",
+   "title": "Goodyear Acquires Midwest Tire Dealer - Heavy Duty Trucking",
+   "page_age": "2026-02-03"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVXBJSnM3WVBBcDAyU3dST3hQSHhVMVVpVkJlOG5qMG9KV2ZGMlhZcWxxSXhpQVdmNXhPaHRtRm1IakF5dHhISTNpb3BWX01uM2tXZXdBbzByWGtVdU1zQjVrNFVRbG91c3BULTBwem9VRTlvQVJLTE1XS25hTkQ2THJ2QmJiMzkyQ0hzb3B2UlZWTVJkS2kyLWkxWDhhN0Y0?oc=5",
+   "title": "Microsoft spends $130M on Goodyear land to expand West Valley data center footprint - The Business Journals",
+   "page_age": "2026-06-04"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPS0FRTFdaVXVzMzdfTmd4MnlTY0NVMC1FZ0M4OXdybU1Zc3RkOGRzWmtwSnVYRnFWNTNERWxuT2lnS3JSNHhZUEpET2V6bDBNRXVnbE9kQlRZMlNoSlZLM2UtdVVsS2NvLVBtSjZSY1QwZmlDVEVHbGFxWEttb2dKWGwwMlBaR1FrUGpnSHFEc3JqWVVvSkl0YjhNSld6RXExeFNiYWZQYmx0eGZkanZ1Qm5QcE1pMzVsd2MyYTA0Y05iQ3AzZnB3RllPTUg?oc=5",
+   "title": "Yokohama Rubber to invest $245m in new OTR tire plants in India, Mexico - European Rubber Journal",
+   "page_age": "2026-05-15"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPM3BZYzJldTJMZTdNWUlGS2JDX2lweV9naHplRnBqOE0tT2l3MEg4T3gtakxpVnk0UlV1T0xtY042T242Q1JCcFFkd1NXUXRNMXp5Tm44bUhPTEEzRldlTEJhMEFpZU5mVmxway1Sd1o1c3BhY1pkMFY2WHlVLUd2U2E5REdhampVSXJQNkhPNmloUU9rVUx3OTAyYVZvWkdkS2s2ejlnSDR3SmdUcUE?oc=5",
+   "title": "News | Microsoft scoops up 100 acres to expand Phoenix data center holdings - CoStar",
+   "page_age": "2026-06-08"
+  },
+  {
+   "url": "https://www.pymnts.com/back-office/accounts-payable/2026/ap-automation-cant-fix-what-it-cant-connect/",
+   "title": "AP Automation Can\u2019t Fix What It Can\u2019t Connect",
+   "page_age": "2026-08-05"
+  }
+ ],
+ "logs": [
+  [
+   "Searching: \"Jerome Rouquet\" Goodyear",
+   null
+  ],
+  [
+   "7 new results",
+   {
+    "urls": [
+     "https://finance.yahoo.com/markets/stocks/articles/goodyear-names-jerome-rouquet-chief-203000967.html",
+     "https://www.rttnews.com/3703909/goodyear-tire-rubber-names-jerome-rouquet-cfo-from-december-1.aspx",
+     "https://www.theglobeandmail.com/investing/markets/stocks/GT/pressreleases/8513115/goodyear-tire-appoints-jerome-rouquet-as-new-cfo/",
+     "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOWxNOUR5eGZJUUlHamdhdDBLQlZWekE2U2loMmlOdlhENENtMUVOWmItblhLc3kxN3lzem1CZXpJMDdzZ0huQVJ5cUZqWmw2QTIyZHdPT3JJcU9GQTVmaHdJMTNYTy02Qm5OSnc4VFcwTWNOekNnSHFkcUpqc1ppWXF4cWc5ZG1aUEU4eWM3b1poc0g1V005aUJCN216eFRuX2dJVFdJN1hwcVFSRDdr?oc=5",
+     "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcGJkY0NEMnlvR3YyNng4Y3NVenMzUDBmOGU2RW44Nk1VeEotRHNoTG1vRFE5eXNCcHRxYVpmTkFwNlZ5bk9uSm85bEUwbVlPd3doYkYxaGVDcXR0MFhCLTlBcXFfNG1XVHVfM2kyLXV4c0VPRDVfVC1JcnVoTHF2eFdxNTNUcU1jVFlDTEVDYmYycHVCeV81dUhXdnQ5N2c0TWp6ak1iSFIwbGpUNThCU3hLUlVEOUxpUDdDdHJpQQ?oc=5",
+     "https://news.google.com/rss/articles/CBMingFBVV95cUxQTVI1T3ZiY3JlLTkwN1lvYno3aGZDZ3EzaGRxYTB4Z0trQzY2OXBzaE1zbjlkbmhQTEV4LXA3VlBNaUJpSS1mLUMzRHVvcXdNa0kzREZvRTBVaFB2em85T19UNGtrTVVPcV9NVXktZFF1UXZrSjRMLURkTGR1OEhvVmlENzUzZlNjTDR3QUhwZDhpa3ZNODkxUG91bVFoQQ?oc=5",
+     "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUXlMdXpWWElNX0pXbDAzMFFtOGkzczVZNFc2TjFZNk1HblFBMEx3bG5TamowX1BERmZCOXc1eVFwM0JxNHNUbjFMSU5zZHc1X3FkRF9TOUhWN0cyYzJZUDI1dkV6TDJOZ0R3M3dIUFhEUmZwQmh0S1BqS0ZqWEVMRmlQTEs3dw?oc=5"
+    ]
+   }
+  ],
+  [
+   "Searching: Goodyear",
+   null
+  ],
+  [
+   "8 new results",
+   {
+    "urls": [
+     "https://www.freepressjournal.in/mumbai/bombay-hc-stays-closure-of-cg-power-goodyear-factories-cites-livelihood-concerns-of-thousands-of-families",
+     "https://www.msn.com/en-us/money/markets/goodyear-tire-ceo-mark-stewart-steps-down-as-company-continues-turnaround-plan/ar-AA2h4a7L",
+     "https://www.msn.com/en-us/news/other/whats-the-difference-between-goodyear-assurance-and-eagle-tires/ar-AA2irfUX",
+     "https://www.autocarindia.com/auto-features/tested-soon-to-launch-goodyear-suv-tyres-405742",
+     "https://www.msn.com/en-us/autos/general/walmart-is-selling-goodyear-all-terrain-tires-for-43-off-and-they-re-great-in-the-rain-snow-and-mud/ar-AA2ine9w",
+     "https://markets.ft.com/data/announce/detail?dockey=600-202611090730PR_NEWS_USPRX____CL92446-1",
+     "https://www.tyrepress.com/2026/11/goodyear-named-auto-bild-all-season-manufacturer-of-the-year-2026/",
+     "https://finance.yahoo.com/markets/stocks/articles/goodyear-tire-stock-falls-7-133059514.html"
+    ]
+   }
+  ],
+  [
+   "Searching: Goodyear earnings financial results 2026",
+   null
+  ],
+  [
+   "13 new results",
+   {
+    "urls": [
+     "https://www.marketscreener.com/news/goodyear-announces-third-quarter-2026-results-ce785fdfd189f12d",
+     "https://www.finanznachrichten.de/nachrichten-2026-11/70040468-the-goodyear-tire-rubber-company-goodyear-announces-third-quarter-2026-results-008.htm",
+     "https://247wallst.com/companies/gt/earnings/",
+     "https://finance.yahoo.com/markets/stocks/articles/goodyear-gt-q3-2026-earnings-203549615.html",
+     "https://finance.yahoo.com/markets/stocks/articles/goodyear-nasdaq-gt-q3-2026-230317527.html",
+     "https://247wallst.com/cards/goodyear-tire-rubber-q3-2026-earnings-gt-01m6m91ra708n1z27q5zhhxmh6",
+     "https://markets.ft.com/data/announce/full?dockey=600-202610201630PR_NEWS_USPRX____CL77041-1",
+     "https://www.business-standard.com/companies/quarterly-results",
+     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM3BBYVNVTWlORjNpSGEzYUp0a05qUXpqclR0VWpuc0FFMXRmdWwyNUltNVBLT1BvQ3daUm5RcWpybWMxSUtJUl9TQXYtVWlOZ2tjWFpxUWpkaGVoczd3RFF4WkVYdEcyQ0xzZC1ydExlVVlYREpoZFJobEhjMko4T0NWNXg2ckxKWUlQT2NfQk1aZzh0OXFwNDVlS3U4dEtuRmk4Qnlsd0NYRmM?oc=5",
+     "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0tb3Nlc3pld000bHY4dEVEYVhLcENqMUVyUU1EdllHRUExN1lqMzRtTTJYWU9xZXFfRXBXeUV1alBqdF9BT1EzTlBqZzNCby16cURNV09IYnNFNGdja3BnY1gxWQ?oc=5",
+     "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX2h5dFRZNEJuQ1plbGFFZDhlQ1JwWG5EaGR0MUMtemo2MFExaGJjcEdkRWdLaTBCSGpVX2NEcDNldTN6NWpwNWNtTEpoR2plc0lEb3ZzdE9JNy1mVDZESldBRlZpLVdJR19iN2wwUGhGeC1KX3ZTWm8wM2hjLVBpTllEMmZYMjlDSllVdURHbnE2eHVvdV9UZ2RzR3ZKUnpYNFloSHhIcW9KSDEyVlE?oc=5",
+     "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNlZvelR2YWRXd2hCR29PNUY5QlRLNGlHT1AyODcyWUV5eFN0VkRLaXFkQ3drRlpzVkRmSzhPZFU5eU9rXzN1Szh2bnM2ekJPSWhVcWdaU1hSV2cxZV9zS24tekotTnRGbUg0enc5bWpvTjBJdWxGU0FKS01rMzNiUmhITUNxWmF1NVJyRmw2SjcwWnpKT3RCdkRIMU1sVlpOSEZYLWQ5RQ?oc=5",
+     "https://news.google.com/rss/articles/CBMivAFBVV95cUxQb2Qxb01GV0Z2dE5CamZMcVZnQm5LTTUxVXAtcGh0R1ZiWmJkSTF2SjJsdDdLWFZoeWkwZExCLU1ZUXR1RHJYS3pSZlFPaHVqUVdaSnRpM3J6TmxWb3FhODB3ZElhN01ub3I2N0twRmhGZnFYNkZsVVQ1cE5ZU1prN25GNE5EZTJta1c3bE52SFpXbFZOVGtFaVgtT0lGTkhpS1dEbXpWZmdGSkRMeHIzbnZtenJrMzIxd01Sdg?oc=5"
+    ]
+   }
+  ],
+  [
+   "Searching: Goodyear CFO Jerome Rouquet",
+   null
+  ],
+  [
+   "3 new results",
+   {
+    "urls": [
+     "https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/8513115/goodyear-tire-appoints-jerome-rouquet-as-new-cfo/",
+     "https://finance.yahoo.com/markets/stocks/articles/goodyear-tire-rubber-names-jerome-214553897.html",
+     "https://www.finanznachrichten.de/nachrichten-2026-10/69957600-the-goodyear-tire-rubber-company-goodyear-names-jerome-rouquet-chief-financial-officer-008.htm"
+    ]
+   }
+  ],
+  [
+   "Searching: Goodyear expansion acquisitions 2026",
+   null
+  ],
+  [
+   "8 new results",
+   {
+    "urls": [
+     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KOWxTT2xvczUyTFJoa1Y4a3UtVXJVYlI0YTYzcG96Qzg3OERlbEdpbDU5Z0F6MERUTm5zUkd4ek1ydWExNmNDUHpnbWtXYVRWY1BJc1VuanFWYy1GNkhtXw?oc=5",
+     "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVlF5dWxReXlWcW5SYThVQkxzMDVFRGQ1MHU4eldhcjRMblQxRXVTMTNOOU9FQk5fQmxYSlFEdERnSFEwanJfWnFhVXRNUkxreTBNcVhLdWVlSGJNUjZreFVhcXpWX1h3WnhabjYtOVprbGFYX2pjc1BLUVZtb2MtYXdXYWpmRkprQnZENzd3TjhZN20zajB6dHV0MHFmQmVPMHJITVRqSlV6c2o5Ym5pTURLVE5jSlNyOVc1N0diY1NRYjhwU19naA?oc=5",
+     "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaGlMcXAwbG9ha0FDSTRWci13U0FESGxlSVJUazU0M3FJZFIyU1lvV0I1NzFxX011NWQ4RlZHNHZKZjBFV0VhV2wzNThRdHZKeWZ1YzQzbjg4TFUza3BmZlFRMlpwNWpfNEtUSTZyVXdWT3YtVXRpRTFESWg1Wm13TjJGX24xOElYWDZYdmQ4cms?oc=5",
+     "https://news.google.com/rss/articles/CBMiswFBVV95cUxONXFxdDhnVThzZzNtTGlMZk9UcTBwYUpua05YN251MFR4d0dGb1hud2ppam54b0FQRVFHY2ItS2VLMElNaG5sQURIUmFEb2FRTDlfMGowZzl6d1IwQVZtTXZ0bUJSbXdrNmxIeVpVSTNHaHlNX2JraFVoRmJOYVlDY3lpUkZvVmZCMm9odmc3c3c5TEdPMU1nLWczMHZKYWxRRGhid01FQVdRRERjUnhfTU8xNA?oc=5",
+     "https://news.google.com/rss/articles/CBMie0FVX3lxTE1QSXRpSVZDU2drdWVFUGJZbnhHWDdhcmk2UVlwMUJoXzM4QnhCNXAxZW5raVhva0xSLWZqZGp1NWV1T1JkempEMTd2WURFLXJHanBINFVZcVBZRXhDZmtXWG03aldVaTJsM29uREFTX0xJZUpkTTZ0VlVKcw?oc=5",
+     "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVXBJSnM3WVBBcDAyU3dST3hQSHhVMVVpVkJlOG5qMG9KV2ZGMlhZcWxxSXhpQVdmNXhPaHRtRm1IakF5dHhISTNpb3BWX01uM2tXZXdBbzByWGtVdU1zQjVrNFVRbG91c3BULTBwem9VRTlvQVJLTE1XS25hTkQ2THJ2QmJiMzkyQ0hzb3B2UlZWTVJkS2kyLWkxWDhhN0Y0?oc=5",
+     "https://news.google.com/rss/articles/CBMizAFBVV95cUxPS0FRTFdaVXVzMzdfTmd4MnlTY0NVMC1FZ0M4OXdybU1Zc3RkOGRzWmtwSnVYRnFWNTNERWxuT2lnS3JSNHhZUEpET2V6bDBNRXVnbE9kQlRZMlNoSlZLM2UtdVVsS2NvLVBtSjZSY1QwZmlDVEVHbGFxWEttb2dKWGwwMlBaR1FrUGpnSHFEc3JqWVVvSkl0YjhNSld6RXExeFNiYWZQYmx0eGZkanZ1Qm5QcE1pMzVsd2MyYTA0Y05iQ3AzZnB3RllPTUg?oc=5",
+     "https://news.google.com/rss/articles/CBMirgFBVV95cUxPM3BZYzJldTJMZTdNWUlGS2JDX2lweV9naHplRnBqOE0tT2l3MEg4T3gtakxpVnk0UlV1T0xtY042T242Q1JCcFFkd1NXUXRNMXp5Tm44bUhPTEEzRldlTEJhMEFpZU5mVmxway1Sd1o1c3BhY1pkMFY2WHlVLUd2U2E5REdhampVSXJQNkhPNmloUU9rVUx3OTAyYVZvWkdkS2s2ejlnSDR3SmdUcUE?oc=5"
+    ]
+   }
+  ],
+  [
+   "Searching: Goodyear finance automation AP",
+   null
+  ],
+  [
+   "1 new results",
+   {
+    "urls": [
+     "https://www.pymnts.com/back-office/accounts-payable/2026/ap-automation-cant-fix-what-it-cant-connect/"
+    ]
+   }
+  ],
+  [
+   "Research done \u2014 40 unique sources. Extracting structure\u2026",
+   null
+  ]
+ ]
+}

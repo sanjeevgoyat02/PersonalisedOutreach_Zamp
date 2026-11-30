@@ -1,0 +1,285 @@
+{
+ "result": {
+  "signals": [
+   {
+    "type": "funding",
+    "level": "company",
+    "summary": "Atlas raised $6 million in a seed funding round co-led by Accel and Stellaris.",
+    "evidence_quote": "Atlas raises $6M in seed funding round",
+    "source_url": "https://yourstory.com/2026/04/atlas-raises-seed-funding-round-led-by-stellaris-and-accel",
+    "source_title": "Atlas raises $6M in seed funding round led by Stellaris and Accel",
+    "published_date": "2026-04-08"
+   },
+   {
+    "type": "expansion",
+    "level": "company",
+    "summary": "Atlas Air could operate up to 60 Airbus A350F freighters after expanding its deal.",
+    "evidence_quote": "Atlas Air could operate up to 60 Airbus A350F freighters",
+    "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSW1Ld0ZoWlBPSVI2Zzg3UWU5RllfVXJzRVdRVjhTUjFMeUMtWGFjNzFpQVZTUzJ4MUR3enU4SmtaZU9OVWxCS2U5eUQ2TEstbDU3a0tkOFdQZkJNNG9JMmRXeHRuamtHY3lUSmkxWFVvcEV1R0x3TlBkdVU4N0pXUE84WEU5UFJNZnlReHAyUktVYktITnl5d3JzcnU2cHF5N1lVXzRQOEdndVU?oc=5",
+    "source_title": "Atlas Air could operate up to 60 Airbus A350F freighters after expanding deal - Air Data News",
+    "published_date": "2026-10-21"
+   },
+   {
+    "type": "earnings",
+    "level": "company",
+    "summary": "Atlas Energy Solutions announced its third quarter 2026 results.",
+    "evidence_quote": "Atlas Energy Solutions Announces Third Quarter 2026 Results",
+    "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbDJKdVZyVFBxeFZkNGFPaC1qWFFBTzRrZFdKaFY0ZW9XMkxRQWE2NzM4MDhmYlhmYlhJbnJpS3lFUG5MaHJiUFZYdjdPa1J2TjJkUXprcDZ1bEVUMlQ2dDh1V2Z6YXl4RmxqbVFrQzhJbF9hQUVxdmRaZ01mN0JFWTFHb2FkNTFmVFBaYVpjMjRUMzA2VFVad3NILTVqSDE2Mk1PeHNuNW9CdHk3bXd6eUc2dVNicFk?oc=5",
+    "source_title": "Atlas Energy Solutions Announces Third Quarter 2026 Results - Business Wire",
+    "published_date": "2026-11-02"
+   }
+  ],
+  "research_notes": "The prospect David Kim matches a past legal role in 2024, but the current company Atlas lacks a precise match among the search results, as multiple entities named Atlas (Atlas Air, Atlas Energy Solutions, Boston Dynamics' Atlas, etc.) appeared. No direct company-level data specifically connects the prospect David Kim to the funded startup Atlas in Singapore."
+ },
+ "sources": [
+  {
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVUptemJrRkxRV3dhRmN4MHhPUVFhbTRfdFFYMXdWMmdSZmx1OERxVEZKbEhoR013X0pRckhvVHk3dENmMGI5UFQ2Z0ZPVFR3eTV4SzFwWTduajJHZm1OMmdhWkZnUFdnclBrRFJ6X2t2YXBRRGdCWFFyU3JLSWZMSzJtaTFfb3J4QWtJRm5hX1JCOU5TbzRqUVV6MF9INjZaZHNBQ1kxYk96TTZ6ZWhPRVZFVkpkZVRvXzRRU29ZRFF3LVlqZmVwQXM0QXgtdkRYTzlROGJmZlYwWEpBUGdyYV9B?oc=5",
+   "title": "Schwartz Sladkus Reich Greenberg Atlas Appoints Allison Kapner Senior Associate And David Kim Senior Attorney - citybiz",
+   "page_age": "2024-08-08"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5Umw5UzBvMlBJZldVYTUzclpNUXFTT2dQVXVwbUFRdFhWU0tZMXctdzFJVHdtaUg0Z19HLW1pTjROclRiQzhHcFpsWDdvM0JDei1zSHI1bUFnZ01tRm5TVkZSem1XRzdDbG9sS3NjSDdMR0RRTnB1clUxM0Vqcms?oc=5",
+   "title": "Mary Boykin Obituary (2024) - Clinton, NC - Hope Valley Hawkins Funeral Service & Cremation - Clinton - Legacy obituary",
+   "page_age": "2024-07-07"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdWlvbFc0OWZJcUQxaTllcVBHaVlvTTJrODRsZDl6YzQwbFRzMUhBdnZ4cnk5bFJZSVV1LVAwSE9aRzFGaU00bkRUX3dfUF9UY1RncUNzY2I3YkVUMmYtQVlwUTA5WFpVbDdWbFZuVkE2S1RlNG4zbHZ3SldJazdVT29oVl9aMDY3dTc3QXVMOA?oc=5",
+   "title": "The rise of Korean cocktail bars in Singapore - Tatler Asia",
+   "page_age": "2026-01-30"
+  },
+  {
+   "url": "https://www.tribuneindia.com/news/delhi/new-iit-delhi-atlas-maps-indias-climate-at-10-km-resolution/",
+   "title": "New IIT-Delhi atlas maps India\u2019s climate at 10 km resolution",
+   "page_age": "2026-11-29"
+  },
+  {
+   "url": "https://www.msn.com/en-in/weather/meteorology/iit-delhi-has-created-india-s-bioclimatic-atlas-weather-information-will-be-available-at-a-10-km-resolution/ar-AA2iw1Ly",
+   "title": "IIT Delhi has created India's bioclimatic atlas; weather information will be available at a 10 km resolution.",
+   "page_age": "2026-11-29"
+  },
+  {
+   "url": "https://www.ndtv.com/auto/norton-atlas-adventure-motorcycle-spotted-with-accessories-in-india-12380528",
+   "title": "Norton Atlas Adventure Motorcycle Spotted With Accessories In India",
+   "page_age": "2026-11-26"
+  },
+  {
+   "url": "https://www.nyoooz.com/delhi/iit-delhi-releases-nationwide-climate-atlas-for-research-and-2026-11-30",
+   "title": "IIT Delhi releases nationwide climate atlas for research and planning",
+   "page_age": "2026-11-29"
+  },
+  {
+   "url": "https://www.rushlane.com/tvs-norton-atlas-adv-spied-testing-with-accessories-12562047.html",
+   "title": "TVS Norton Atlas ADV Spied Testing With Accessories",
+   "page_age": "2026-11-25"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9sNk1vcHZXZllybll2VXdqNnRndEdVZ0hHeWd1TEU4NHF6R3NBVDFSU1U1Sm53R3lOeWF2SlVwcGNQTzNyMFIzbnFmSWNqSTNwd3dkbjJBUXNXREhBSmFj?oc=5",
+   "title": "A global atlas of 3D woody ecosystem structure - Nature",
+   "page_age": "2026-11-27"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jRkdxamhtOHRDUGcyR1VqeWl5Q0F6VDBZZjNNOWFsZ0RXS3F2d20wdXFSUi1xUHJWbG5JdzRNa1hyRFE4RUNkVkY5aU51Vnh0TFRFaGVLdnNDUlhvWTBYSXh4X2pXTjhVcXFJZA?oc=5",
+   "title": "ATLAS finds hints of the hidden structure of the vacuum - Phys.org",
+   "page_age": "2026-11-27"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE95SUNicXo2THB0eU9uSlIwNmdtZ2NTbktxb1k3ZkJVVmZZcWdTM3lJTmotWWZmZTVvNlA3MmpqSi10SWlYOXBrdnhDQ0JnRHJOczZOQjh2Z3pCTjZrN2V5TnhxWlNGaVN1dFZ1ODh6OA?oc=5",
+   "title": "Hybrid hydrogen cruise ship is ready to take on 998 guests - New Atlas",
+   "page_age": "2026-11-28"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE52SFB6cDNDa0ZzYjlYbVhla0t5dXRySU1aaHZRRE1iM3BDZWxnZ1RDSjlVZzh2QnRGM25GVUNUdFY1OHY2bnhDS2VlTzhlVkdjZ2ZSeWtIaDR4SUpKY2NoR3ZHV0ZtU1VtS0VIdjJ6WTV5NENfdXRncjBuQQ?oc=5",
+   "title": "AI lip-reading tech cuts ambiguity and misinterpretation - New Atlas",
+   "page_age": "2026-11-29"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91ZmRFelEzS3pQRFU0dHZVODFZN0ZtSDJOOF9nSEwzWVF0dmtrczh3cTQ0b1AxLWlEQTRuOEhSS0pseEJ2Nkl6Nm45Y2FIOGVIVDNzcE1TdUhJSm9mOWVvcF9BRkRxbVVuRmxVSi14U1RwQ3V3UHc?oc=5",
+   "title": "Cunning tiny house stashes its own pop-out furniture in floor & walls - New Atlas",
+   "page_age": "2026-11-27"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfeXdyMDRWcGl1eGhheDBUSFJYeEQ0NUJPUkd3WE92T1ZkQ0oyUHFUVGZEenJBSU1MVVNqdXRzOHlNdGxqSWl5Q0JkUG92bDMyeDZaUFRjaDRlNF91NWpXQUE0V1phLTlBYkZBb1k4bGNLTE13Qlk3dG1xUUVjeWc?oc=5",
+   "title": "Pirelli\u2019s new tires talk to your car - New Atlas",
+   "page_age": "2026-11-27"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2Q2ZqMVp3NUxMMEpRRWdwemRnaXEzN1g3NkRRSEtSQjVzN3FZUldvbElkaVUyS3VlQWtxeVNhTk5rcGdKWV9lYV95WmFWb0g2YUFBTm1Xd3c0Tms5NElaWVF1MEgyWlhFX1E?oc=5",
+   "title": "Atlas Sound: Thanatos Album Review - Pitchfork",
+   "page_age": "2026-11-23"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LeXRnUWhGTmNpVDNIRTFyM3JjVU9HVWQtY2xKX3ZVdXVIZHJ3dzlOS2lQRzVual8yOEVDMVIzaEJJYXRadVJ2TXhSZE1MRjhvaVQ1U2JLV2NsbnhpX0djblQ2SnRtM2tka1hfQkVKWQ?oc=5",
+   "title": "Acer Predator Atlas 8 Review: Potent Performance At A Slightly Better Price - Engadget",
+   "page_age": "2026-11-25"
+  },
+  {
+   "url": "https://yourstory.com/2026/04/atlas-raises-seed-funding-round-led-by-stellaris-and-accel",
+   "title": "Atlas raises $6M in seed funding round led by Stellaris and Accel",
+   "page_age": "2026-04-08"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcGlGbmJpZktMdEh3R002elI1c1FUSmYxWjNLSmNoNXhLMFdYNGQ3NlF1NjZmdXVYU2JpZjJMeWRLMXhwbkFWNER0T0VYLTJ1Skc4WVN3Qm5CUXBfUXR1MS0tYk1vb1hmd0drNlZ5Y3pQakRKSWFOT2tmN2ZXSjYwYl9TU0JNT3ozd1JvQk5yRDQyanZoSm1BRXh0MHVZdWlIWTFLTkRCZkN5aXVpQTZnblZOT29hdw?oc=5",
+   "title": "Commerce awards $1 million to encourage innovative business and manufacturing expansion - Washington State Department of Commerce (.gov)",
+   "page_age": "2026-08-21"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWEYwbm8xWFQ0V3NGM24zUDBEcnFramJIWmtDaVQwRlRTanZ1bzFlNjhLT09PWHhqNGhZQVNBOEdZRlpwaUJfSlZjOFVrNk5EekY4VGVJejZqYWV6bmZsa3RTUTVMbVRYM1hVNjEtN1NXQUVYN3p5UFkxSWtJdzlhaTI1MDZHNXJOaDNJMVlZQU9zX21GbF9fSmIzOGlQNmFLU0R2Ng?oc=5",
+   "title": "Voyage Labs raises $12 million for a specialized AI travel assistant - TechCrunch",
+   "page_age": "2026-11-17"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSUt3YWx1MEJxbzIzc1h4OTAtWjBlS3ZQVENtQ29TS3l0ZzVEemxSREJqS0pPc1RmQTJULXRNbkxMdURRTDFNaG9Bc1RhUjlrR0JrWGN1R1l3eXhPRUlrTjZhbmJXTVFGU1EzUkxfYmZYcnZQaXYwTWF3RHgyTDVUcVFVWllXYmpyOVpxU2xfeE5aVEtCMVBmNW5kS2EyNnJYc2tlUWdxT2tkQzZId2IydmdDTmw4bUkwZUlLUTFFWWgtdEZvcE1haENNYXJaaG13MUlhcHhMdw?oc=5",
+   "title": "InTandem Capital Partners Invests in Atlas Health to Expand AI-Powered Patient Affordability Platform - citybiz",
+   "page_age": "2026-10-29"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQODBSdjZncWQzc1ExX1lxZzJMbHEyT0ZyMEJmclBnbmlUeGRkRlFoUWRSZC1jRHdIM0x0dUw5TlZhSnlWaHNpME9QTzFrOW02SzZxbWlWbkk5bzRnTFdDMElBR1c4X1N1TFBSVlZkQXBRS2tDNHlMVG9FekhrNHNWaUVFNTVrYTNfaERIajRBNGI4OEUtTm0zR285LXFRSE02V1RndUgwVWswUdIBrwFBVV95cUxQVTF0WU5jVTdJOTREUy13UmJsekZ4RDljNUtMRGtLNVdXdXgxWkhGTmZ2WlV2aEFURWE3MXQ1R2toc3FLRjd3WWVVbHp2azJzdHdhUmFPUmtMY2RKbUxlZUp0OGtkQ0VDazBLXzJmS0lEazAtbUZXVjViYjIzRENKZ296ZG1ZMlViT2tuck80ajFNaXBjNmRrTzZYSzZzY3pvclVwWVVtTDFBcXB5NjJ3?oc=5",
+   "title": "Hyundai weighs outside capital as Boston Dynamics scales Atlas - upi",
+   "page_age": "2026-08-27"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQTNEcDQ2WnJHZEN6YkNqNlk4ZWt3TGVVVmVMb1d6ZWt6bUNmbC1TUGFldmdmRnExVVhCd01Cbm5lYjFPRjVXSUp5MmdVYW55VF8xS1c5cWFjWTBlYnR0bEJvb0pBUlhpcEJEVGRQZkUyVHhFU05JVVRjZV9uTTR1UDQ4RXV6bGUxVkM3T1lWZlN5cVI1QWZ3a05VUW5rYU5SY2c2blVfdzVvTUNOcGxXTTYtQTdKSnF4Qk1xQjExeUE3OGVWTXVtQU5aa1JoZldzQjdVNS1ydER6TVV0TmpMYUFHY19zbXBBcWc?oc=5",
+   "title": "Quranum Protocol Announces $4.5 Million Strategic Funding From Archer Capital, Tidal Capital and Astra Capital - The Block",
+   "page_age": "2026-11-07"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSW1Ld0ZoWlBPSVI2Zzg3UWU5RllfVXJzRVdRVjhTUjFMeUMtWGFjNzFpQVZTUzJ4MUR3enU4SmtaZU9OVWxCS2U5eUQ2TEstbDU3a0tkOFdQZkJNNG9JMmRXeHRuamtHY3lUSmkxWFVvcEV1R0x3TlBkdVU4N0pXUE84WEU5UFJNZnlReHAyUktVYktITnl5d3JzcnU2cHF5N1lVXzRQOEdndVU?oc=5",
+   "title": "Atlas Air could operate up to 60 Airbus A350F freighters after expanding deal - Air Data News",
+   "page_age": "2026-10-21"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbDJKdVZyVFBxeFZkNGFPaC1qWFFBTzRrZFdKaFY0ZW9XMkxRQWE2NzM4MDhmYlhmYlhJbnJpS3lFUG5MaEJiUFZYdjdPa1J2TjJkUXprcDZ1bEVUMlQ2dDh1V2Z6YXl4RmxqbVFrQzhJbF9hQUVxdmRaZ01mN0JFWTFHb2FkNTFmVFBaYVpjMjRUMzA2VFVad3NILTVqSDE2Mk1PeHNuNW9CdHk3bXd6eUc2dVNicFk?oc=5",
+   "title": "Atlas Energy Solutions Announces Third Quarter 2026 Results - Business Wire",
+   "page_age": "2026-11-02"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORmdfUjVFTFNZOUtuX3RKcWxHOFpfY1FmNllpYmV5S0piTGs2RUtkb2ZhaTNvVnk0WHQtSzM5ZGFRRjQxZERPcTdnaFFHcXptQXo0VHI2UzM2elZmRUh0N2xOQ2ZUckphYk45NFpZdHRSUU9YaDQtSmFXRzJjcjJtTVFpNkdfM0lRY01sZXh0MkRqLTdPdXVuendtVHNtUmcxbEtFNW9TY1BfeHRoX0NuUWtpcGJSVnV4MVcyVnVYWU1iUQ?oc=5",
+   "title": "Hyundai Motor Company Charts Profit-Driven Growth Roadmap at 2026 CEO Investor Day - Hyundai Motor Group",
+   "page_age": "2026-08-26"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOemxlQ2g4V1cwakpLaHhuMF9JdDFoM2EwTWYwRkRBbHRpSVVLbVY2V0NsY244UGFrbG9QdUEzM3ZfNHJSdEpFS1NHbGZCeTE0ekIxZkdFQmQyMS1ESXRrazZiR2dfck14UVRPUk9INHlnYnRTX0Uzam1xTkxSckU5TFdraEY?oc=5",
+   "title": "Hanwha Plans Philly Shipyard Modernization - ExecutiveBiz",
+   "page_age": "2026-03-24"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcjg4dElOeVZfTTBSS29KUjdBbEdVemNwUEUwTkd0Uk0xaHYycTUzOW1QWkZZMlh5WHNCRFdZZEhnVTQwUVd4MGdQRnVBYnJvR2Rfb1B4ZGtZc3gzWG5YSzdTVmU0alhHZXR6VmQ3dUdRNTdjakpDMUcwaVpabW9FX3dHV0R2QWhxVFlOOEVTN3VyM3BTcHhIN18tMXE?oc=5",
+   "title": "Longer hold periods: 5 ways they're affecting PE deals - PEI Private Equity",
+   "page_age": "2026-05-19"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRDNWblhSLWpNb0lsUDJabUktVGhYVE9IQUs5M091c0VETlZGY2k4d2szQkFGeVh1cmNVNjVkNzZRd3hySDFXXzlCSGJFcmlKcnJVVHVKRWE4SG1VMmtIc1JzRzEtaTRZRVVBbjNMVkVWdXNMVHFvWFhBSTM3WkpfYjVYYW5Va1JIRHd5a1hwWmtQbl9wNzVYTUNheEwxZjVKRkJPNElwQlJVMjZFSTJuaE53?oc=5",
+   "title": "Regal Healthcare teams with Ryan Williams to launch eyecare platform - PEI Private Equity",
+   "page_age": "2022-06-09"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZ2hPZWktaE5HelVOM21mak8teEdnTHdSODBSZE8xXzBUN2JLaHI1elpESzhTbkNhYWN2TGRoTVVzZFI1ZTRRbjBjeDk3TUxqeEt6MmFvYW5iZWpTQ3ZMT1ZXRUdSWUJEeHZDdk9ta0draGVLQzFaM0N5QWJ6TWZZZi1SckRFVHF2R2xaTExrZmRzaUwtYm9ZYXVGNmt5Y3ZPSVRuQVNsNzBlMGQ3WHZ1cFBEajU2U00yaFotWHBudEFRWllpZUc4TVdYOENpbDdGSlN3?oc=5",
+   "title": "\ud83d\udcb0 Greenwich, CT Finance Jobs \u2013 Multiple Roles From AR to Controller - NewsBreak: Local News & Alerts",
+   "page_age": "2026-11-13"
+  }
+ ],
+ "logs": [
+  [
+   "[research_plan] Pacing to stay within the free-tier limit (14 calls/min) \u2014 waiting 1s",
+   null
+  ],
+  [
+   "Searching: \"David Kim\" Atlas",
+   null
+  ],
+  [
+   "3 new results",
+   {
+    "urls": [
+     "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVUptemJrRkxRV3dhRmN4MHhPUVFhbTRfdFFYMXdWMmdSZmx1OERxVEZKbEhoR013X0pRckhvVHk3dENmMGI5UFQ2Z0ZPVFR3eTV4SzFwWTduajJHZm1OMmdhWkZnUFdnclBrRFJ6X2t2YXBRRGdCWFFyU3JLSWZMSzJtaTFfb3J4QWtJRm5hX1JCOU5TbzRqUVV6MF9INjZaZHNBQ1kxYk96TTZ6ZWhPRVZFVkpkZVRvXzRRU29ZRFF3LVlqZmVwQXM0QXgtdkRYTzlROGJmZlYwWEpBUGdyYV9B?oc=5",
+     "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5Umw5UzBvMlBJZldVYTUzclpNUXFTT2dQVXVwbUFRdFhWU0tZMXctdzFJVHdtaUg0Z19HLW1pTjROclRiQzhHcFpsWDdvM0JDei1zSHI1bUFnZ01tRm5TVkZSem1XRzdDbG9sS3NjSDdMR0RRTnB1clUxM0Vqcms?oc=5",
+     "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdWlvbFc0OWZJcUQxaTllcVBHaVlvTTJrODRsZDl6YzQwbFRzMUhBdnZ4cnk5bFJZSVV1LVAwSE9aRzFGaU00bkRUX3dfUF9UY1RncUNzY2I3YkVUMmYtQVlwUTA5WFpVbDdWbFZuVkE2S1RlNG4zbHZ3SldJazdVT29oVl9aMDY3dTc3QXVMOA?oc=5"
+    ]
+   }
+  ],
+  [
+   "Searching: Atlas",
+   null
+  ],
+  [
+   "13 new results",
+   {
+    "urls": [
+     "https://www.tribuneindia.com/news/delhi/new-iit-delhi-atlas-maps-indias-climate-at-10-km-resolution/",
+     "https://www.msn.com/en-in/weather/meteorology/iit-delhi-has-created-india-s-bioclimatic-atlas-weather-information-will-be-available-at-a-10-km-resolution/ar-AA2iw1Ly",
+     "https://www.ndtv.com/auto/norton-atlas-adventure-motorcycle-spotted-with-accessories-in-india-12380528",
+     "https://www.nyoooz.com/delhi/iit-delhi-releases-nationwide-climate-atlas-for-research-and-2026-11-30",
+     "https://www.rushlane.com/tvs-norton-atlas-adv-spied-testing-with-accessories-12562047.html",
+     "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9sNk1vcHZXZllybll2VXdqNnRndEdVZ0hHeWd1TEU4NHF6R3NBVDFSU1U1Sm53R3lOeWF2SlVwcGNQTzNyMFIzbnFmSWNqSTNwd3dkbjJBUXNXREhBSmFj?oc=5",
+     "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jRkdxamhtOHRDUGcyR1VqeWl5Q0F6VDBZZjNNOWFsZ0RXS3F2d20wdXFSUi1xUHJWbG5JdzRNa1hyRFE4RUNkVkY5aU51Vnh0TFRFaGVLdnNDUlhvWTBYSXh4X2pXTjhVcXFJZA?oc=5",
+     "https://news.google.com/rss/articles/CBMib0FVX3lxTE95SUNicXo2THB0eU9uSlIwNmdtZ2NTbktxb1k3ZkJVVmZZcWdTM3lJTmotWWZmZTVvNlA3MmpqSi10SWlYOXBrdnhDQ0JnRHJOczZOQjh2Z3pCTjZrN2V5TnhxWlNGaVN1dFZ1ODh6OA?oc=5",
+     "https://news.google.com/rss/articles/CBMie0FVX3lxTE52SFB6cDNDa0ZzYjlYbVhla0t5dXRySU1aaHZRRE1iM3BDZWxnZ1RDSjlVZzh2QnRGM25GVUNUdFY1OHY2bnhDS2VlTzhlVkdjZ2ZSeWtIaDR4SUpKY2NoR3ZHV0ZtU1VtS0VIdjJ6WTV5NENfdXRncjBuQQ?oc=5",
+     "https://news.google.com/rss/articles/CBMidkFVX3lxTE91ZmRFelEzS3pQRFU0dHZVODFZN0ZtSDJOOF9nSEwzWVF0dmtrczh3cTQ0b1AxLWlEQTRuOEhSS0pseEJ2Nkl6Nm45Y2FIOGVIVDNzcE1TdUhJSm9mOWVvcF9BRkRxbVVuRmxVSi14U1RwQ3V3UHc?oc=5",
+     "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfeXdyMDRWcGl1eGhheDBUSFJYeEQ0NUJPUkd3WE92T1ZkQ0oyUHFUVGZEenJBSU1MVVNqdXRzOHlNdGxqSWl5Q0JkUG92bDMyeDZaUFRjaDRlNF91NWpXQUE0V1phLTlBYkZBb1k4bGNLTE13Qlk3dG1xUUVjeWc?oc=5",
+     "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2Q2ZqMVp3NUxMMEpRRWdwemRnaXEzN1g3NkRRSEtSQjVzN3FZUldvbElkaVUyS3VlQWtxeVNhTk5rcGdKWV9lYV95WmFWb0g2YUFBTm1Xd3c0Tms5NElaWVF1MEgyWlhFX1E?oc=5",
+     "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LeXRnUWhGTmNpVDNIRTFyM3JjVU9HVWQtY2xKX3ZVdXVIZHJ3dzlOS2lQRzVual8yOEVDMVIzaEJJYXRadVJ2TXhSZE1MRjhvaVQ1U2JLV2NsbnhpX0djblQ2SnRtM2tka1hfQkVKWQ?oc=5"
+    ]
+   }
+  ],
+  [
+   "Searching: \"David Kim\" Atlas CFO",
+   null
+  ],
+  [
+   "0 new results",
+   {
+    "urls": []
+   }
+  ],
+  [
+   "Searching: Atlas company funding expansion 2026",
+   null
+  ],
+  [
+   "9 new results",
+   {
+    "urls": [
+     "https://yourstory.com/2026/04/atlas-raises-seed-funding-round-led-by-stellaris-and-accel",
+     "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcGlGbmJpZktMdEh3R002elI1c1FUSmYxWjNLSmNoNXhLMFdYNGQ3NlF1NjZmdXVYU2JpZjJMeWRLMXhwbkFWNER0T0VYLTJ1Skc4WVN3Qm5CUXBfUXR1MS0tYk1vb1hmd0drNlZ5Y3pQakRKSWFOT2tmN2ZXSjYwYl9TU0JNT3ozd1JvQk5yRDQyanZoSm1BRXh0MHVZdWlIWTFLTkRCZkN5aXVpQTZnblZOT29hdw?oc=5",
+     "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWEYwbm8xWFQ0V3NGM24zUDBEcnFramJIWmtDaVQwRlRTanZ1bzFlNjhLT09PWHhqNGhZQVNBOEdZRlpwaUJfSlZjOFVrNk5EekY4VGVJejZqYWV6bmZsa3RTUTVMbVRYM1hVNjEtN1NXQUVYN3p5UFkxSWtJdzlhaTI1MDZHNXJOaDNJMVlZQU9zX21GbF9fSmIzOGlQNmFLU0R2Ng?oc=5",
+     "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSUt3YWx1MEJxbzIzc1h4OTAtWjBlS3ZQVENtQ29TS3l0ZzVEemxSREJqS0pPc1RmQTJULXRNbkxMdURRTDFNaG9Bc1RhUjlrR0JrWGN1R1l3eXhPRUlrTjZhbmJXTVFGU1EzUkxfYmZYcnZQaXYwTWF3RHgyTDVUcVFVWllXYmpyOVpxU2xfeE5aVEtCMVBmNW5kS2EyNnJYc2tlUWdxT2tkQzZId2IydmdDTmw4bUkwZUlLUTFFWWgtdEZvcE1haENNYXJaaG13MUlhcHhMdw?oc=5",
+     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQODBSdjZncWQzc1ExX1lxZzJMbHEyT0ZyMEJmclBnbmlUeGRkRlFoUWRSZC1jRHdIM0x0dUw5TlZhSnlWaHNpME9QTzFrOW02SzZxbWlWbkk5bzRnTFdDMElBR1c4X1N1TFBSVlZkQXBRS2tDNHlMVG9FekhrNHNWaUVFNTVrYTNfaERIajRBNGI4OEUtTm0zR285LXFRSE02V1RndUgwVWswUdIBrwFBVV95cUxQVTF0WU5jVTdJOTREUy13UmJsekZ4RDljNUtMRGtLNVdXdXgxWkhGTmZ2WlV2aEFURWE3MXQ1R2toc3FLRjd3WWVVbHp2azJzdHdhUmFPUmtMY2RKbUxlZUp0OGtkQ0VDazBLXzJmS0lEazAtbUZXVjViYjIzRENKZ296ZG1ZMlViT2tuck80ajFNaXBjNmRrTzZYSzZzY3pvclVwWVVtTDFBcXB5NjJ3?oc=5",
+     "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQTNEcDQ2WnJHZEN6YkNqNlk4ZWt3TGVVVmVMb1d6ZWt6bUNmbC1TUGFldmdmRnExVVhCd01Cbm5lYjFPRjVXSUp5MmdVYW55VF8xS1c5cWFjWTBlYnR0bEJvb0pBUlhpcEJEVGRQZkUyVHhFU05JVVRjZV9uTTR1UDQ4RXV6bGUxVkM3T1lWZlN5cVI1QWZ3a05VUW5rYU5SY2c2blVfdzVvTUNOcGxXTTYtQTdKSnF4Qk1xQjExeUE3OGVWTXVtQU5aa1JoZldzQjdVNS1ydER6TVV0TmpMYUFHY19zbXBBcWc?oc=5",
+     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSW1Ld0ZoWlBPSVI2Zzg3UWU5RllfVXJzRVdRVjhTUjFMeUMtWGFjNzFpQVZTUzJ4MUR3enU4SmtaZU9OVWxCS2U5eUQ2TEstbDU3a0tkOFdQZkJNNG9JMmRXeHRuamtHY3lUSmkxWFVvcEV1R0x3TlBkdVU4N0pXUE84WEU5UFJNZnlReHAyUktVYktITnl5d3JzcnU2cHF5N1lVXzRQOEdndVU?oc=5",
+     "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbDJKdVZyVFBxeFZkNGFPaC1qWFFBTzRrZFdKaFY0ZW9XMkxRQWE2NzM4MDhmYlhmYlhJbnJpS3lFUG5MaEJiUFZYdjdPa1J2TjJkUXprcDZ1bEVUMlQ2dDh1V2Z6YXl4RmxqbVFrQzhJbF9hQUVxdmRaZ01mN0JFWTFHb2FkNTFmVFBaYVpjMjRUMzA2VFVad3NILTVqSDE2Mk1PeHNuNW9CdHk3bXd6eUc2dVNicFk?oc=5",
+     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORmdfUjVFTFNZOUtuX3RKcWxHOFpfY1FmNllpYmV5S0piTGs2RUtkb2ZhaTNvVnk0WHQtSzM5ZGFRRjQxZERPcTdnaFFHcXptQXo0VHI2UzM2elZmRUh0N2xOQ2ZUckphYk45NFpZdHRSUU9YaDQtSmFXRzJjcjJtTVFpNkdfM0lRY01sZXh0MkRqLTdPdXVuendtVHNtUmcxbEtFNW9TY1BfeHRoX0NuUWtpcGJSVnV4MVcyVnVYWU1iUQ?oc=5"
+    ]
+   }
+  ],
+  [
+   "Searching: \"David Kim\" finance automation",
+   null
+  ],
+  [
+   "3 new results",
+   {
+    "urls": [
+     "https://news.google.com/rss/articles/CBMihAFBVV95cUxOemxlQ2g4V1cwakpLaHhuMF9JdDFoM2EwTWYwRkRBbHRpSVVLbVY2V0NsY244UGFrbG9QdUEzM3ZfNHJSdEpFS1NHbGZCeTE0ekIxZkdFQmQyMS1ESXRrazZiR2dfck14UVRPUk9INHlnYnRTX0Uzam1xTkxSckU5TFdraEY?oc=5",
+     "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcjg4dElOeVZfTTBSS29KUjdBbEdVemNwUEUwTkd0Uk0xaHYycTUzOW1QWkZZMlh5WHNCRFdZZEhnVTQwUVd4MGdQRnVBYnJvR2Rfb1B4ZGtZc3gzWG5YSzdTVmU0alhHZXR6VmQ3dUdRNTdjakpDMUcwaVpabW9FX3dHV0R2QWhxVFlOOEVTN3VyM3BTcHhIN18tMXE?oc=5",
+     "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRDNWblhSLWpNb0lsUDJabUktVGhYVE9IQUs5M091c0VETlZGY2k4d2szQkFGeVh1cmNVNjVkNzZRd3hySDFXXzlCSGJFcmlKcnJVVHVKRWE4SG1VMmtIc1JzRzEtaTRZRVVBbjNMVkVWdXNMVHFvWFhBSTM3WkpfYjVYYW5Va1JIRHd5a1hwWmtQbl9wNzVYTUNheEwxZjVKRkJPNElwQlJVMjZFSTJuaE53?oc=5"
+    ]
+   }
+  ],
+  [
+   "Searching: Atlas accounts payable hiring",
+   null
+  ],
+  [
+   "1 new results",
+   {
+    "urls": [
+     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZ2hPZWktaE5HelVOM21mak8teEdnTHdSODBSZE8xXzBUN2JLaHI1elpESzhTbkNhYWN2TGRoTVVzZFI1ZTRRbjBjeDk3TUxqeEt6MmFvYW5iZWpTQ3ZMT1ZXRUdSWUJEeHZDdk9ta0draGVLQzFaM0N5QWJ6TWZZZi1SckRFVHF2R2xaTExrZmRzaUwtYm9ZYXVGNmt5Y3ZPSVRuQVNsNzBlMGQ3WHZ1cFBEajU2U00yaFotWHBudEFRWllpZUc4TVdYOENpbDdGSlN3?oc=5"
+    ]
+   }
+  ],
+  [
+   "Research done \u2014 29 unique sources. Extracting structure\u2026",
+   null
+  ]
+ ]
+}

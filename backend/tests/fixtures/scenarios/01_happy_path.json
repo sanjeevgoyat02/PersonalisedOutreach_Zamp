@@ -1,0 +1,247 @@
+{
+ "id": "happy_path",
+ "label": "Happy path — strong person-level signal",
+ "edge_case": null,
+ "as_of": "2026-11-25",
+ "prospect": {
+  "full_name": "Priya Raman",
+  "company": "Northwind Logistics",
+  "title": "VP Finance",
+  "company_domain": "northwindlogistics.example",
+  "channel": "email"
+ },
+ "responses": {
+  "resolve": {
+   "_queries": [
+    "Priya Raman Northwind Logistics VP Finance",
+    "Northwind Logistics leadership team"
+   ],
+   "_sources": [
+    {
+     "url": "https://northwindlogistics.example/about/leadership",
+     "title": "Leadership — Northwind Logistics"
+    }
+   ],
+   "status": "resolved",
+   "candidates": [
+    {
+     "id": "c1",
+     "full_name": "Priya Raman",
+     "title": "VP Finance",
+     "company": "Northwind Logistics",
+     "company_domain": "northwindlogistics.example",
+     "location": "Chicago, IL",
+     "evidence": "Listed as VP Finance on Northwind's leadership page",
+     "source_url": "https://northwindlogistics.example/about/leadership",
+     "confidence": 0.93
+    }
+   ],
+   "role_change": null,
+   "notes": null
+  },
+  "research": {
+   "_queries": [
+    "Priya Raman Northwind interview podcast",
+    "Northwind Logistics funding 2026",
+    "Northwind Logistics careers accounts payable",
+    "Northwind Logistics news"
+   ],
+   "_sources": [
+    {
+     "url": "https://cfounfiltered.example/episodes/priya-raman-northwind",
+     "title": "CFO Unfiltered — Ep. 88: Priya Raman"
+    },
+    {
+     "url": "https://freightwire.example/2026/09/30/northwind-series-c",
+     "title": "Northwind Logistics raises $85M Series C"
+    },
+    {
+     "url": "https://northwindlogistics.example/careers",
+     "title": "Careers — Northwind Logistics"
+    },
+    {
+     "url": "https://logisticsweekly.example/fastest-growing-2025",
+     "title": "Fastest-growing logistics companies 2025"
+    },
+    {
+     "url": "https://freightwire.example/2026/11/01/spot-rates",
+     "title": "Freight spot rates soften into Q4"
+    }
+   ],
+   "signals": [
+    {
+     "type": "exec_content",
+     "level": "person",
+     "summary": "On the CFO Unfiltered podcast, Priya said Northwind's month-end close takes 11 days and her goal is 5 days by 2027.",
+     "evidence_quote": "We close in eleven days today. I want us at five by 2027.",
+     "source_url": "https://cfounfiltered.example/episodes/priya-raman-northwind",
+     "source_title": "CFO Unfiltered — Ep. 88: Priya Raman",
+     "published_date": "2026-10-14"
+    },
+    {
+     "type": "funding",
+     "level": "company",
+     "summary": "Northwind Logistics raised an $85M Series C to expand into Mexico and Canada.",
+     "evidence_quote": "The funding will support expansion into Mexico and Canada.",
+     "source_url": "https://freightwire.example/2026/09/30/northwind-series-c",
+     "source_title": "Northwind Logistics raises $85M Series C",
+     "published_date": "2026-09-30"
+    },
+    {
+     "type": "hiring",
+     "level": "company",
+     "summary": "Northwind has three open Accounts Payable Specialist roles and a Finance Systems Manager (NetSuite) role.",
+     "evidence_quote": "Accounts Payable Specialist (3 openings)",
+     "source_url": "https://northwindlogistics.example/careers",
+     "source_title": "Careers — Northwind Logistics",
+     "published_date": "2026-11-10"
+    },
+    {
+     "type": "press",
+     "level": "company",
+     "summary": "Northwind was named one of the fastest-growing logistics companies of 2025.",
+     "evidence_quote": null,
+     "source_url": "https://logisticsweekly.example/fastest-growing-2025",
+     "source_title": "Fastest-growing logistics companies 2025",
+     "published_date": "2025-08-20"
+    },
+    {
+     "type": "other",
+     "level": "industry",
+     "summary": "Freight spot rates softened going into Q4 2026.",
+     "evidence_quote": null,
+     "source_url": "https://freightwire.example/2026/11/01/spot-rates",
+     "source_title": "Freight spot rates soften into Q4",
+     "published_date": "2026-11-01"
+    }
+   ],
+   "research_notes": "Strong person-level content from a podcast; hiring confirms AP load is growing."
+  },
+  "score": {
+   "judgements": [
+    {
+     "signal_id": "s1",
+     "relevance": 0.92,
+     "specificity": 0.95,
+     "credibility": 0.75,
+     "sensitivity": "none",
+     "rationale": "She publicly named a close-speed goal — directly what AP automation affects."
+    },
+    {
+     "signal_id": "s2",
+     "relevance": 0.6,
+     "specificity": 0.7,
+     "credibility": 0.8,
+     "sensitivity": "none",
+     "rationale": "Cross-border expansion adds entities and vendors; relevant but less personal."
+    },
+    {
+     "signal_id": "s3",
+     "relevance": 0.85,
+     "specificity": 0.8,
+     "credibility": 0.9,
+     "sensitivity": "none",
+     "rationale": "Hiring 3 AP specialists means volume is outgrowing the team."
+    },
+    {
+     "signal_id": "s4",
+     "relevance": 0.3,
+     "specificity": 0.4,
+     "credibility": 0.6,
+     "sensitivity": "none",
+     "rationale": "Generic growth accolade, and old."
+    },
+    {
+     "signal_id": "s5",
+     "relevance": 0.15,
+     "specificity": 0.2,
+     "credibility": 0.7,
+     "sensitivity": "none",
+     "rationale": "Industry-wide, unrelated to AP."
+    }
+   ]
+  },
+  "hook": {
+   "primary": {
+    "signal_ids": [
+     "s1",
+     "s3"
+    ],
+    "angle": "Her public goal to cut close from 11 to 5 days, while hiring three AP specialists",
+    "why_it_matters": "As VP Finance she owns the close; adding AP headcount is the slow, linear way to hit that goal.",
+    "bridge_to_offer": "Ask whether AP backlog is part of what stands between 11 and 5 days.",
+    "personalisation_level": "person",
+    "confidence": 0.9
+   },
+   "alternatives": [
+    {
+     "signal_ids": [
+      "s2"
+     ],
+     "angle": "Series C expansion into Mexico and Canada means new entities and vendors",
+     "why_it_matters": "Multi-country AP multiplies invoice formats, tax handling and approval chains.",
+     "bridge_to_offer": "Ask how they plan to scale AP across new countries without scaling headcount.",
+     "personalisation_level": "company",
+     "confidence": 0.7
+    }
+   ]
+  },
+  "draft": {
+   "subject_lines": [
+    "11 days to 5",
+    "your close goal + the AP hiring",
+    "question on the 5-day close"
+   ],
+   "body": "Hi Priya,\n\nOn CFO Unfiltered you said Northwind closes in 11 days today and you want to be at 5 by 2027. I also noticed you're hiring three AP specialists right now.\n\nThat combination is often where AP quietly becomes the bottleneck: invoice volume keeps climbing, and each new hire adds capacity without making the matching work any faster.\n\nLedgerline's AP agents handle invoice capture, PO matching and exceptions on top of your existing ERP, with every decision explained for audit.\n\nIs AP backlog one of the things standing between 11 and 5 days, or is the bottleneck somewhere else?\n\nJordan Reyes\nAccount Executive, Ledgerline",
+   "claims": [
+    {
+     "text": "Northwind closes in 11 days and wants to be at 5 by 2027",
+     "signal_id": "s1"
+    },
+    {
+     "text": "Northwind is hiring three AP specialists",
+     "signal_id": "s3"
+    }
+   ],
+   "rep_notes": "Podcast is from mid-October — still fresh. Alternative angle available: Series C expansion."
+  },
+  "qa": {
+   "genericness": 1,
+   "unsupported_claims": [],
+   "tone_issues": [],
+   "suggestion": null
+  },
+  "draft@hook:s2": {
+   "subject_lines": [
+    "mexico, canada and AP",
+    "scaling AP across 3 countries"
+   ],
+   "body": "Hi Priya,\n\nCongrats on the Series C. Expanding into Mexico and Canada means new entities, new vendors, and invoices in new formats and currencies landing on the same AP team.\n\nThat's usually where AP headcount starts growing in step with vendor count.\n\nLedgerline's AP agents handle capture, PO matching and exceptions across entities on top of your existing ERP, with every decision explained for audit.\n\nHow are you planning to run AP for the new countries: centrally, or locally in each?\n\nJordan Reyes\nAccount Executive, Ledgerline",
+   "claims": [
+    {
+     "text": "Northwind raised a Series C to expand into Mexico and Canada",
+     "signal_id": "s2"
+    }
+   ],
+   "rep_notes": "Company-level angle chosen by the rep. The podcast close goal (s1) is the stronger, personal hook."
+  },
+  "draft@instruction": {
+   "subject_lines": [
+    "11 days to 5",
+    "question on the 5-day close"
+   ],
+   "body": "Hi Priya,\n\nOn CFO Unfiltered you said you want Northwind's close at 5 days by 2027, and you're hiring three AP specialists right now.\n\nLedgerline's AP agents handle invoice capture, PO matching and exceptions on your existing ERP.\n\nIs AP backlog part of what stands between 11 and 5 days?\n\nJordan Reyes\nAccount Executive, Ledgerline",
+   "claims": [
+    {
+     "text": "Priya wants Northwind's close at 5 days by 2027",
+     "signal_id": "s1"
+    },
+    {
+     "text": "Northwind is hiring three AP specialists",
+     "signal_id": "s3"
+    }
+   ],
+   "rep_notes": "Shortened per rep instruction."
+  }
+ }
+}

@@ -1,0 +1,131 @@
+{
+  "id": "role_change",
+  "label": "EC2 — Stale CRM data: prospect changed jobs",
+  "edge_case": "Rep's list says Controller at Brightwave Foods; she moved to Copperleaf Health as VP Finance two months ago. The process retargets to the new company, uses the new role as the hook, re-checks exclusions, and tells the rep to fix the CRM.",
+  "as_of": "2026-11-25",
+  "prospect": {
+    "full_name": "Maria Lopez",
+    "company": "Brightwave Foods",
+    "title": "Controller",
+    "company_domain": "brightwavefoods.example",
+    "channel": "email"
+  },
+  "responses": {
+    "resolve": {
+      "_queries": ["Maria Lopez Controller Brightwave Foods", "Maria Lopez VP Finance"],
+      "_sources": [
+        {"url": "https://copperleafhealth.example/news/maria-lopez-vp-finance", "title": "Copperleaf Health names Maria Lopez VP Finance"},
+        {"url": "https://brightwavefoods.example/about/team", "title": "Team — Brightwave Foods"}
+      ],
+      "status": "resolved",
+      "candidates": [
+        {
+          "id": "c1",
+          "full_name": "Maria Lopez",
+          "title": "VP Finance",
+          "company": "Copperleaf Health",
+          "company_domain": "copperleafhealth.example",
+          "location": "Denver, CO",
+          "evidence": "Copperleaf announcement names Maria Lopez, formerly Controller at Brightwave Foods, as VP Finance",
+          "source_url": "https://copperleafhealth.example/news/maria-lopez-vp-finance",
+          "confidence": 0.88
+        }
+      ],
+      "role_change": {
+        "previous_company": "Brightwave Foods",
+        "current_company": "Copperleaf Health",
+        "current_title": "VP Finance",
+        "current_company_domain": "copperleafhealth.example",
+        "started": "2026-09",
+        "evidence_url": "https://copperleafhealth.example/news/maria-lopez-vp-finance"
+      },
+      "notes": "Brightwave's team page no longer lists her."
+    },
+    "research": {
+      "_queries": ["Maria Lopez Copperleaf Health", "Copperleaf Health clinics expansion 2026", "Copperleaf Health careers accounts payable"],
+      "_sources": [
+        {"url": "https://copperleafhealth.example/news/maria-lopez-vp-finance", "title": "Copperleaf Health names Maria Lopez VP Finance"},
+        {"url": "https://linkedin.example/posts/marialopez-first-60-days", "title": "Maria Lopez on LinkedIn"},
+        {"url": "https://healthbiz.example/2026/08/copperleaf-new-clinics", "title": "Copperleaf opens six clinics"},
+        {"url": "https://copperleafhealth.example/careers/ap-supervisor", "title": "AP Supervisor — Copperleaf Health"}
+      ],
+      "signals": [
+        {
+          "type": "role_change",
+          "level": "person",
+          "summary": "Maria joined Copperleaf Health as VP Finance in September 2026, after serving as Controller at Brightwave Foods.",
+          "evidence_quote": "Lopez joins from Brightwave Foods, where she was Controller.",
+          "source_url": "https://copperleafhealth.example/news/maria-lopez-vp-finance",
+          "source_title": "Copperleaf Health names Maria Lopez VP Finance",
+          "published_date": "2026-09-15"
+        },
+        {
+          "type": "person_post",
+          "level": "person",
+          "summary": "Maria posted about her first 60 days, saying Copperleaf's finance stack is four systems held together by spreadsheets.",
+          "evidence_quote": "Four systems, held together by spreadsheets and heroics.",
+          "source_url": "https://linkedin.example/posts/marialopez-first-60-days",
+          "source_title": "Maria Lopez on LinkedIn",
+          "published_date": "2026-11-12"
+        },
+        {
+          "type": "expansion",
+          "level": "company",
+          "summary": "Copperleaf Health opened six new clinics in 2026.",
+          "evidence_quote": null,
+          "source_url": "https://healthbiz.example/2026/08/copperleaf-new-clinics",
+          "source_title": "Copperleaf opens six clinics",
+          "published_date": "2026-08-20"
+        },
+        {
+          "type": "hiring",
+          "level": "company",
+          "summary": "Copperleaf Health is hiring an AP Supervisor.",
+          "evidence_quote": null,
+          "source_url": "https://copperleafhealth.example/careers/ap-supervisor",
+          "source_title": "AP Supervisor — Copperleaf Health",
+          "published_date": "2026-11-01"
+        }
+      ],
+      "research_notes": "Fresh role change plus a candid post about systems — very strong."
+    },
+    "score": {
+      "judgements": [
+        {"signal_id": "s1", "relevance": 0.8, "specificity": 0.85, "credibility": 0.9, "sensitivity": "none", "rationale": "New VP Finance in first 90 days — mandate to fix things."},
+        {"signal_id": "s2", "relevance": 0.9, "specificity": 0.95, "credibility": 0.7, "sensitivity": "none", "rationale": "She named the exact problem in her own words."},
+        {"signal_id": "s3", "relevance": 0.5, "specificity": 0.6, "credibility": 0.8, "sensitivity": "none", "rationale": "Growth adds vendor volume; secondary."},
+        {"signal_id": "s4", "relevance": 0.75, "specificity": 0.6, "credibility": 0.9, "sensitivity": "none", "rationale": "AP leadership hire signals AP investment."}
+      ]
+    },
+    "hook": {
+      "primary": {
+        "signal_ids": ["s1", "s2"],
+        "angle": "New VP Finance who publicly called the stack 'four systems held together by spreadsheets'",
+        "why_it_matters": "In her first 90 days she's deciding what to fix first; she's already named the problem.",
+        "bridge_to_offer": "Offer AP as a contained first win while the bigger systems decision is made.",
+        "personalisation_level": "person",
+        "confidence": 0.9
+      },
+      "alternatives": [
+        {
+          "signal_ids": ["s4", "s3"],
+          "angle": "Hiring an AP Supervisor while opening new clinics",
+          "why_it_matters": "More sites means more vendors and invoices for a small AP team.",
+          "bridge_to_offer": "Ask whether the new supervisor is meant to scale the team or the process.",
+          "personalisation_level": "company",
+          "confidence": 0.6
+        }
+      ]
+    },
+    "draft": {
+      "subject_lines": ["four systems and some heroics", "congrats on Copperleaf"],
+      "body": "Hi Maria,\n\nCongrats on the move to Copperleaf. Your first-60-days post made me smile: \"four systems, held together by spreadsheets and heroics\" is a very honest diagnosis.\n\nNew finance leaders often pick one contained win before the big systems decision. AP tends to be a good candidate: high volume, very manual, and easy to measure.\n\nLedgerline's AP agents take invoices from inbox to your ERP, covering capture, PO matching and approvals, without waiting on a re-platform.\n\nWould it be useful to compare notes on what other new VPs fixed first?\n\nJordan Reyes\nAccount Executive, Ledgerline",
+      "claims": [
+        {"text": "Maria moved to Copperleaf", "signal_id": "s1"},
+        {"text": "Her post: four systems, held together by spreadsheets and heroics", "signal_id": "s2"}
+      ],
+      "rep_notes": "Your list still shows her at Brightwave Foods — update the CRM. Brightwave now needs a new contact."
+    },
+    "qa": {"genericness": 1, "unsupported_claims": [], "tone_issues": [], "suggestion": null}
+  }
+}

@@ -1,0 +1,17 @@
+{
+ "result": {
+  "subject_lines": [
+   "max chan / suncor ap workflows",
+   "suncor's ap process and growth",
+   "scaling ap at suncor"
+  ],
+  "body": "Hi Max,\n\nCongratulations on stepping into the CFO role at Suncor Energy in January 2027. Coming into a new leadership position usually brings a close look at how back-office operations scale alongside the business.\n\nAt Ledgerline, we build AI agents that take invoices from your inbox straight to your ERP\u2014handling capture, PO matching, and exceptions without adding headcount.\n\nWhen coming into a new leadership role, streamlining invoice processing and scaling AP without adding headcount often comes up early\u2014curious if modernizing AP is on your radar for your first few months?\n\nJordan Reyes\nAccount Executive, Ledgerline",
+  "claims": [
+   {
+    "text": "Max Chan was appointed as the Chief Financial Officer of Suncor Energy, effective January 4, 2027.",
+    "signal_id": "s1"
+   }
+  ],
+  "rep_notes": "Verify that Max Chan has settled into the role and that AP modernization aligns with his current priorities before sending."
+ }
+}

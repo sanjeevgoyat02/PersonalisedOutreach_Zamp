@@ -1,0 +1,61 @@
+# Who is sending the outreach. Everything about "relevance" is judged against this file.
+# Fictional company — swap in whatever you want to demo. Keep proof points honest/placeholder.
+
+company: Ledgerline
+product: Ledgerline AP Agents
+one_liner: AI agents that take invoices from inbox to ERP — capture, PO matching, approvals and exceptions — so AP teams scale without adding headcount.
+value_props:
+  - Cuts manual invoice handling (extraction, PO matching, coding) for AP teams
+  - Handles messy inputs — scanned PDFs, split invoices, missing PO references
+  - Every decision is explained and auditable, which helps at audit time and month-end close
+  - Live in weeks on top of NetSuite, SAP, Oracle, Dynamics — no rip-and-replace
+target_personas:
+  - CFO
+  - VP Finance
+  - Controller
+  - Head of Accounts Payable / AP Manager
+  - Director of Finance Operations
+pains_we_solve:
+  - Invoice volume growing faster than the AP team
+  - Slow month-end close because of AP backlog
+  - ERP migrations that expose messy AP processes
+  - Duplicate payments and overpayments slipping through
+  - Hiring AP clerks to keep up with growth
+relevant_signal_types:
+  - funding (growth -> invoice volume grows)
+  - acquisitions / expansion into new entities or countries (more vendors, more complexity)
+  - ERP migration or finance-systems job postings
+  - AP / finance-ops hiring
+  - new finance leader in first 90 days
+  - exec talking publicly about close speed, automation, finance efficiency
+proof_points:
+  - "[placeholder] A 400-person logistics company cut invoice cycle time from 9 days to 2"
+sender_name: Jordan Reyes
+sender_title: Account Executive, Ledgerline
+tone: Peer-to-peer, plain English, curious not salesy. Short sentences. No hype words.
+cta: Ask one specific question or offer a 15-minute comparison of notes — never "hop on a call" demands.
+max_words: 120
+banned_phrases:
+  - I hope this email finds you well
+  - I hope you're doing well
+  - just checking in
+  - touch base
+  - synergy
+  - game-changer
+  - revolutionize
+  - circle back
+  - quick call
+  - I came across your profile
+
+# Hard exclusions — checked in code before any research is done.
+competitors:            # real AP-automation vendors (the seller, Ledgerline, is fictional)
+  - Tipalti
+  - Stampli
+  - AvidXchange
+  - BILL
+  - Bill.com
+existing_customers:
+  - Orbitra Freight
+  - Fernwood Health
+do_not_contact_domains:
+  - example-optout.com

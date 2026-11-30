@@ -1,0 +1,325 @@
+{
+ "result": {
+  "signals": [
+   {
+    "type": "hiring",
+    "level": "person",
+    "summary": "Atlanta Convention & Visitors Bureau hired Josh Baer as Senior Accounting Manager.",
+    "evidence_quote": "Atlanta Convention & Visitors Bureau Hires Josh Baer as Senior Accounting Manager",
+    "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVXpvVFhRbmppMnE3dTFyWmRwT21LemNZTnd0VElPYzBIMXJwQ2Uybl93Y2tUWTlsQUNQSHh2MjZsMFk0M2EtWWZMcmg1TWFvSTlTOGJCOWh1T2dLSTdVVmd5aXBqTmt4WEhXUFZEaE9TaUMtYXhWVGw3QXUxRS1mSTloMUZISzJtdGo0QnZkdEd1STlzLVI2SWc3c3c1NFVwRERHclJSdnJ1ZlVURVJMMmJVdw?oc=5",
+    "source_title": "Atlanta Convention & Visitors Bureau Hires Josh Baer as Senior Accounting Manager - Discover Atlanta",
+    "published_date": "2024-11-08"
+   },
+   {
+    "type": "leadership_change",
+    "level": "company",
+    "summary": "Atlanta Convention & Visitors Bureau announced Daniel Treuman as National Sales Manager.",
+    "evidence_quote": "Atlanta Convention & Visitors Bureau Announces Daniel Treuman as National Sales Manager",
+    "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaG5XbVNIT0p4S0pEY1BDcDVQcVBNU252dzNxSWdwNmE3ZUhXZWVnRDJPSkY4eVhIX0wxSloxWkhLUG1meVRPRnItQ2t5cGZmYVEzRFlfUTNDTlNEaVprY0JDVlpmNVZSY1h5RXBTb3poOW5WNHdrMjFKNmtMRE1ZMG5pSVdFWngydkJWZE9ycGFIb0hzeF9kN2p1NnhvZ1llT2E3OXhmc0RYeC10Q3hOYVVoTlZCY0IxUXJB?oc=5",
+    "source_title": "Atlanta Convention & Visitors Bureau Announces Daniel Treuman as National Sales Manager - Discover Atlanta",
+    "published_date": "2026-08-11"
+   },
+   {
+    "type": "hiring",
+    "level": "company",
+    "summary": "Carly Reynolds joined Atlanta Convention & Visitors Bureau as Citywide Sales Executive.",
+    "evidence_quote": "Carly Reynolds Joins Atlanta Convention & Visitors Bureau as Citywide Sales Executive",
+    "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNDVnZ0VIQkcxdUZGZzRXZGh5VHY1bTRGVmc0RjBMaHdIVnlkV1ZVdGRORGZMU3F6SDNUdnVEM3JDSUhmZ0MtbWNPN1JpY0NrZWlRNkRUcHpPU3FYU3Zval9KLVI3WWw2dko0ZU9FY2xuc2owTXRqcFVOdklWOEdocXg1SjBDSDVoTGtJRUdmRTFGdjRuYWJYUnlVMlRQMHRGLV94RDNMaTUxX1NSa0otTi1TYUQxM2Zy?oc=5",
+    "source_title": "Carly Reynolds Joins Atlanta Convention & Visitors Bureau as Citywide Sales Executive - Discover Atlanta",
+    "published_date": "2026-06-23"
+   },
+   {
+    "type": "role_change",
+    "level": "company",
+    "summary": "Atlanta Convention & Visitors Bureau promoted Bruno Njiensi to Accounts Payable Manager.",
+    "evidence_quote": "Atlanta Convention & Visitors Bureau Promotes Bruno Njiensi to Accounts Payable Manager",
+    "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNR0h1ZmUwSU5MT3Q3ODlBaV95cWNLcC1wdy13ZUZfUV9uMHVoTm8wbzJrTEZnb21LNDl4Mk5iZGdCWl9FbkpJOVZPYXQxZGNmQVBxOWFIWVZaaExHS2I3TkJ6c29Zdnl4d0JUOXgzV1ZhM2FCX2FONkNtV0dHOE5kMTdEcmtMNldXQWpiRUVaa0Rsc1ZhU3JQSVl2WUhvQlBDbEtZbVl5a2hObmVrSHhSbERvTW0zZ1JtXzMw?oc=5",
+    "source_title": "Atlanta Convention & Visitors Bureau Promotes Bruno Njiensi to Accounts Payable Manager - Discover Atlanta",
+    "published_date": "2026-01-20"
+   }
+  ],
+  "research_notes": "The prospect Josh Baer works at Atlanta Convention & Visitors Bureau as Senior Accounting Manager. The company has also made recent sales and AP leadership/staff appointments."
+ },
+ "sources": [
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVXpvVFhRbmppMnE3dTFyWmRwT21LemNZTnd0VElPYzBIMXJwQ2Uybl93Y2tUWTlsQUNQSHh2MjZsMFk0M2EtWWZMcmg1TWFvSTlTOGJCOWh1T2dLSTdVVmd5aXBqTmt4WEhXUFZEaE9TaUMtYXhWVGw3QXUxRS1mSTloMUZISzJtdGo0QnZkdEd1STlzLVI2SWc3c3c1NFVwRERHclJSdnJ1ZlVURVJMMmJVdw?oc=5",
+   "title": "Atlanta Convention & Visitors Bureau Hires Josh Baer as Senior Accounting Manager - Discover Atlanta",
+   "page_age": "2024-11-08"
+  },
+  {
+   "url": "https://www.bizjournals.com/atlanta/news/2026/11/18/ford-fry-rocket-farm-restaurants-acvb-award.html",
+   "title": "'Let the location determine what the restaurant is': Ford Fry on building Rocket Farm Restaurants around Atlanta neighborhoods",
+   "page_age": "2026-11-18"
+  },
+  {
+   "url": "https://www.bizjournals.com/atlanta/news/2026/11/19/acvb-hall-of-fame-camille-russell-love.html",
+   "title": "How Camille Russell Love widened access to arts, culture across Atlanta",
+   "page_age": "2026-11-19"
+  },
+  {
+   "url": "https://www.msn.com/en-us/news/us/momocon-2026-atlanta-s-biggest-anime-and-gaming-convention-expands-to-1-million-square-feet-memorial-day-weekend/ar-AA21QDhr",
+   "title": "MomoCon 2026: Atlanta's biggest anime and gaming convention expands to 1 million square feet Memorial Day weekend",
+   "page_age": "2026-04-27"
+  },
+  {
+   "url": "https://associationsnow.com/2025/09/atlanta-the-premier-convention-destination-for-accessible-connected-and-culturally-rich-events/",
+   "title": "Atlanta: The Premier Convention Destination for Accessible, Connected, and Culturally Rich Events",
+   "page_age": "2025-09-05"
+  },
+  {
+   "url": "https://www.msn.com/en-us/travel/news/leaders-talk-world-cup-economic-impact-at-annual-atlanta-s-convention-and-visitor-s-bureau-meeting/ar-AA21vyuJ",
+   "title": "Leaders talk World Cup economic impact at annual Atlanta\u2019s Convention and Visitor\u2019s Bureau meeting",
+   "page_age": "2026-04-22"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOFdxdDNVOWp0aXFQMDJjd3VNOTdIWlJVSFNpb1ExWVM1dGZ0NENaOWsxQ0NQMmsyTjJtczM3Vk5RTjZfM3ppUXZZS2MxaGZiVXF4UFAweW9ydktMY1hTUVhYYmFqNDR1c0pjaFF1Qnk0MmtmTTVFYks2MC1KTjNSNDJPUlVZLXJvRktLMWQ0aVFBSzgxUU42OHpxUWFDYmNzMDUzYzNDN08?oc=5",
+   "title": "Atlanta Convention & Visitors Bureau Brings Back Kids Play Free September - Discover Atlanta",
+   "page_age": "2026-09-02"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNelg4UkFKSTlaWXpCZ2ZNck53TGxOWlpOblJDRGRNbkIyS1lYQjk3ekpRZXBwcEhjX0NITkRrMXhzN1dCUDdBSUhOeHQ4anNvODBnNTE0T1F3dC1HX0xiWDloNHI0eUllX005Ry1DWUhjeWV4QjJsLUxiVGJZNXlBbm5PdTZwUHctck9uTE83RlBCREk?oc=5",
+   "title": "ACVB Hall of Fame inductee Dexter Warrior wants to build a Downtown Atlanta that thrives year-round - The Business Journals",
+   "page_age": "2026-11-17"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcDc1ZGRKMW1VTVpic3N5M0ZFQUFjNEs1dHp3eHZMRGVfZ2lvZ1diN0JfenZPbmx3WE5WcGVlcXVGYy1Qajk2NG9WdGMxX1hScDZkbWtOY0MyM2UwUDRRZ01GYmZXcTE0LVdldW5BQm5uNHBfMjZHSTdzZDgzWGRaVGtyd2hQeWp4Y0IxNVZn?oc=5",
+   "title": "Atlanta restaurant news: ATL50, Michelin Guide and Top Shelf shower recognition on Atlanta\u2019s dining scene - The Atlanta Journal-Constitution",
+   "page_age": "2026-11-21"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaG5XbVNIT0p4S0pEY1BDcDVQcVBNU252dzNxSWdwNmE3ZUhXZWVnRDJPSkY4eVhIX0wxSloxWkhLUG1meVRPRnItQ2t5cGZmYVEzRFlfUTNDTlNEaVprY0JDVlpmNVZSY1h5RXBTb3poOW5WNHdrMjFKNmtMRE1ZMG5pSVdFWngydkJWZE9ycGFIb0hzeF9kN2p1NnhvZ1llT2E3OXhmc0RYeC10Q3hOYVVoTlZCY0IxUXJB?oc=5",
+   "title": "Atlanta Convention & Visitors Bureau Announces Daniel Treuman as National Sales Manager - Discover Atlanta",
+   "page_age": "2026-08-11"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQekZDWTVfdG1sVk9iZFZUNEtiTlk4ajlqblpKYnRpOHNrSWFOZHdnQ25ybnhuTXplYkZjR2VhQUtyeU8zcGVQTzk4cWp6MjlPNC1ZSTVyd1puOFRUY0dfbWVfSVVJdzJoalliSlg3RklPTHpqUHZBeThlMmF3TktaUkVvX1lhV3BhRmk4UjZpMWFVNlpOYnoyamUtMDE?oc=5",
+   "title": "How Locals Can Win During FIFA World Cup 26\u2122 - Atlanta Regional Commission",
+   "page_age": "2026-05-19"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdzZaYllWUHJnQlVKMTFFWnl0aFI3Z1NIZEhxVXVQb1ppOG9mUGsxUHl2Tkl6NVdKVWtyMEhVbGQyNWZEZzI1RlVwVHRrSzNqTXp2ZGlERHNEX1EtdHg5YlQxaGZ2cWM4MWdScjhaTGMwVDlpc0F2ZDRMS3RUYVF1WnI3elBjS2RWMXJmamlJbFJwbWV0S0ptMU13RWk0SjdEb21KNzROTDRZT28?oc=5",
+   "title": "Atlanta World Cup hotel demand falls short of hype, officials say - FOX 5 Atlanta",
+   "page_age": "2026-06-08"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZEVjX0ZMMGlFWmpkMWhDU2J0MEZBQTdlbGM2NEgtNWxVSGU5V0l3cElyVnNYelNwTlMxQy1ZTHNIb1R6ZFFhVHNCQk53U21zQjdvUGNMNm02aEZNd0xVcnc4SnRGM2hjV1BvRXQzVFNnYzlLRDRyaXBuc25CYkZJR1N0bFQwNXhlY09ITUZMeHBaR190T0xCSmJPZ3F0bjFtaGtfNzlwbk9FdjZoYncxaTROS3pHMGczTDR3VDdTeHNQM1XSAdcBQVVfeXFMTlp3T2RlVzE0YjNjTU1XUFhPSXVKUGducEZreUxfb25MX2N0YmVSZEY4V2tmTXZyNUlLSE1jVXdYdV8zZ3BDLXEyT0dDakpJYzNpWENHZi1CbUx4TXQwdFQtM05pMlQxRkZtbGNyQWtMMlVtdnlsSGYzalU3bXFwYS1zaWJRd2sza29GUlFfODQ5M2FQeDh5WEtma1FCMDhHUnFTSEU1b2lWUXNrSkJXSTNXN1k1dnhCZkdiY3VEMEtOSVdzTC1Wa255eU9rUGY4Y2JpRVJuc1k?oc=5",
+   "title": "FIFA World Cup did not lead to more metro Atlanta hotel use - WSB-TV",
+   "page_age": "2026-09-15"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObklfbklLVHJFWXRPbHplR2VhVkZxWWhmdWFralFmYmcwZjNsU1Mta2NMX3VrdDBoMVBQaV9pM21acy0zWGg2cjRFcWhiYV9LejJxaFc5ZHFLNEdlaF9EU0pkd1VObGlJc19vcGY2QzZrTFFsN2dYRWg0NGFhZGVUNHpmRUdzaVJpZFdFZV9n?oc=5",
+   "title": "ACVB and GWCCA spent $1.2 million on World Cup tickets: 'It's an excellent investment' - The Business Journals",
+   "page_age": "2026-07-13"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNDVnZ0VIQkcxdUZGZzRXZGh5VHY1bTRGVmc0RjBMaHdIVnlkV1ZVdGRORGZMU3F6SDNUdnVEM3JDSUhmZ0MtbWNPN1JpY0NrZWlRNkRUcHpPU3FYU3Zval9KLVI3WWw2dko0ZU9FY2xuc2owTXRqcFVOdklWOEdocXg1SjBDSDVoTGtJRUdmRTFGdjRuYWJYUnlVMlRQMHRGLV94RDNMaTUxX1NSa0otTi1TYUQxM2Zy?oc=5",
+   "title": "Carly Reynolds Joins Atlanta Convention & Visitors Bureau as Citywide Sales Executive - Discover Atlanta",
+   "page_age": "2026-06-23"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUThtcXA4WUlaRFcyR0xRNHBaamVzbmtSVEFVS1l1cExRZmhSbUluVU9jUmdLTTdwSlViV01Gd1l1cjBsdzZpdlc0LUZ1TU9GNEZuZkxuMVF3R2laUFYxWmhUMVNjZGhjM0dDcG5wYndsd0NwczhuaVQwc2NuZ292N0FaYUxqcnVUS1JQUUlpMl9qUDdPcDVKUlRJWGtmZzhBV2c?oc=5",
+   "title": "'Let the location determine what the restaurant is': Ford Fry on building Rocket Farm Restaurants around Atlanta neighborhoods - The Business Journals",
+   "page_age": "2026-11-18"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNU2VwVXJRdXZybERhdU1uN09ZcERHSE9uYjNHV19xUUVLZk1mUDZnMy12QnVnQ21MZ2pnOW5xWWtscC1YU19URklvS0ZqMUtkMnZDSXZhdkVUblhMUlJWWEtFd0dEUE40RmUwd0REbmttWkFKeHlQVXZLa25rcGc1V3JLQWtYNzE5QWEwSXRobDhSaVNXenRjS2EzREdoaDcyS2VMZElwUnlsLUVhdHI3UFpGWE5GS2VnS3RaV3AtWGVhVloxS0NPejlkUHVzVnRjQW9DYXpmb0NPdHVZWEY2cHREMmoxTnFINnJReENlYlo?oc=5",
+   "title": "MomoCon 2026: Atlanta's biggest anime and gaming convention expands to 1 million square feet Memorial Day weekend - 11Alive.com",
+   "page_age": "2026-04-27"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQN1dqRVljSUhWdVJ1NWhzNjl4eXhncFZEcl8zWFNVNTFhWTZZYmwwSTI4eGhlbkRNUEYxMDdXbHhNa29CT3BpcVVpUkVpc1ZJVnJ3U1ZZMkVRZFFkWmpWVzZBYnlNOHdFblJTN0U2TDllXzhNSGFLUW0xcGtzY1BYdG4wTnY5b1o3VmEwRHVndlBpbG5CV2d0aUdR?oc=5",
+   "title": "MomoCon returns to Atlanta for 21st year of cosplay, gaming and community - WABE",
+   "page_age": "2026-05-21"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObUZtLWlLalNRdDBsS0NsMXJ4Y0tkQnN6Q1hZUFBmSFZZclJsVFNqcVloc19Ra18tb25PY2F3RFBmRnk3dGRoSmluUHNEUHpfYkp0WlNQOTZ2a3FuX2o2Mlg1bHQtbndQSlhGczZQS1VDQXJ5WG9JN2tSOU9ncXF0NkNldmVHOTA3WFNOSmhpVUtZTWdBaG5RVUJhWVAwNTJURlVwSWdR?oc=5",
+   "title": "Where the Biggest Trade Shows Make the Biggest Economic Impact - Trade Show News Network",
+   "page_age": "2026-03-10"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9VNkhFWDZoMlU0MkIzdC1rYTZUemh6MFFmUW5xM1pVSUI2cy1Ycm91XzNQOWVqQ1VvSFpxOW1OWjEtMkFmcVN0cHl1dEt4Nmg4S2tpSElKUGQ0QzY4N3plbFVTWERRcW1sYWFzZnFn0gFuQVVfeXFMT2lsbWlsd3Z1MG1SaE1vb0dRTFFzVmpCc2UxcW1EX1VLNVBiVGp6bnlicEg4VDlGR3ZESzFHVkdmZjNwOEVfcEttTXhCQWNXbjRjV1NiYm5palZYTUFlUFctWjJRdnlxNmplVlp3RFE?oc=5",
+   "title": "See what the Raleigh Convention Center expansion will look like - Raleigh News & Observer",
+   "page_age": "2025-10-23"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSHk1emJ3bWxDaC1WSGY3WXdzeFptSmpGaXM0Q0NHeUIxaDE3czBLbnVlTUdlZnBjdFkwT3p6bkw3MFdKcTgyaWF6bGcwRWw3VW1femp4czAyM0Jpb2NtcW42UjdYU2tNZU1CYW94YkdKYkZsano3dHQ5WTVyTDc5bWVTbURjQlBwWFhWd1RR?oc=5",
+   "title": "Georgia Breaks Tourism Records for Third Year in a Row - Georgia Economic Development",
+   "page_age": "2025-09-26"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRFg2VnJybFQ3d0pRUXh4M25wMGtkN1RQWV82dVhXTUJEZWtHeVFEd09BeGxZMHZSc095cWZmcURTRlIwUGNhQlRjQ2VUQnY2RC01VURSWmp5ek1WS3ZUQ0FZRnZTMF83S0dEejQ5MWxFSE1fZEdvRC1CU3M1ejJJYU9zVQ?oc=5",
+   "title": "How Accounting Firm Aprio Helped an Employee Make Partner at 32 - Going Concern",
+   "page_age": "2018-09-18"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9vMGhqQjBwSEpIcUJOai1oV1JEMVhXWlZ5VTJwVGxBa1N4RUF3Tnh2VHozQ3lUdkZZWFlrejdHUlZyejVOZlpPWk5KODdTYjhWUFBSYVlteDhRSGlXQm1Ba3VxdC1SM1QzVEVWNlVpT1RrMWU0WjlveW9IdG0?oc=5",
+   "title": "Gregory Negas Pierce - Discover Atlanta",
+   "page_age": "2021-01-07"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYzZaZXdLeGxaR05JNjRxRVZXLU01M1Z4UVVpODBwYlVWTHZoUVhVd1I4ZVBvWUpEa1V0OEhBT1ZwdUJSSElOYU5LMlBTLVhEbjFtVVVrVXNIOW9FV2VfdkdoTmxjdDJ1NFdnYWRZbW1GMmx5QmkwUDFJZ0FiNWo1YUk3TXBHUktQVXRCVw?oc=5",
+   "title": "Ruth Crawford Obituary (2005) - Atlanta, GA - Atlanta Journal-Constitution - Legacy",
+   "page_age": "2005-10-04"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMmJNQS0xQkZyMFNQcktYNEh3VzNabzRIbExIbWNiQlh6UWJfN0o5aFFUOTloRjlKQ0c0NHNYZlduUElQRmlwUUI2MUk1d1RPR3VhXzdiRU1KeHY1clFGcmw0UzI2eU92MnREZkZzbWl2OVdMZldyaDNiTHY2cWZOdU13WjhhUy1nNVU4VkRxUko4Vndnb1RISkRPUm5DU2Yt?oc=5",
+   "title": "Capital Factory Founder and CEO Joshua Baer Dies in Laredo Plane Crash - Dallas Innovates",
+   "page_age": "2026-06-17"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaEEtQ0ZKczBFbVhPbUlRNml5RFZwdjVkME8yLWpOMUdzOHNZOE1vdldaN2dLaC0wcWRLNHdjMkdWZDN5RWkxaGVCNG16RmxUMjU4aU4tS281VmRNZHZuRG1QakZBSWpOX0lyc2N3OUEtb1hzdGI4eWc0WUtnY29uYw?oc=5",
+   "title": "Lynn Lefler Obituary - Gastonia, NC - Dignity Memorial",
+   "page_age": "2022-07-09"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNjlnd1ZXNHA1MlpYaE9mR1BUSGxYa1d2dDB6aDdvZHFXQjRjWnpVUzZNUGs0OHlXSHY0YldUYjg3RE5ZbHpfYzNLbVB3S21SLWNrQjZJRURZTUxtU1EyMlVmZ29CMGpuTjlSZzlGMUNnblRPbmphRHdLZlRUbVQtejdLd250emV1dzZxaWNMQ1d4X20ybEE?oc=5",
+   "title": "FIFA World Cup impact: Mixed financial results seen in Atlanta - FOX 5 Atlanta",
+   "page_age": "2026-07-07"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdWFBMkxKaExTejVOemhkcFc5WnU3bVJfRUJSMnpVVUJYOVJOMUJZYzFyUHFfQzkzSXpmd2o3RzRFQ0ZRZTlfSWxQMzlqc3Nnd1p1R1JicGphYWFQVjBQWFM5ZU90RmtudEppTDkwMFEwSlhDNkswUmpKTFVVNDFNRXVUeHFqOGNZOTYwX1A2MHk3RWg4NDF6MFJUZmxXc2c0Y1J5ZFhMRHQ3RUx6UW4yZkJDaTU4NWM?oc=5",
+   "title": "Invest Fest returns to Atlanta this year, but could move in future - The Atlanta Journal-Constitution",
+   "page_age": "2026-07-30"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE10cXgzdDhKOEJwdndNWmdVcjQ1WjJ1MW1FMk9tU1FWUGVzTkY2MUtIaTlTZVgxaFc3eDl6LVpwa0tTNTNITk11eW0zMWJmbkZxRldxakUyQVlyQ2dwOGxsTUNPWG05UmlXYjZBUjJwaVdwc0ZHUVZZbw?oc=5",
+   "title": "G20 summit to come to Atlanta, impacting traffic and bringing economic attention - The Atlanta Journal-Constitution",
+   "page_age": "2026-10-29"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNR0h1ZmUwSU5MT3Q3ODlBaV95cWNLcC1wdy13ZUZfUV9uMHVoTm8wbzJrTEZnb21LNDl4Mk5iZGdCWl9FbkpJOVZPYXQxZGNmQVBxOWFIWVZaaExHS2I3TkJ6c29Zdnl4d0JUOXgzV1ZhM2FCX2FONkNtV0dHOE5kMTdEcmtMNldXQWpiRUVaa0Rsc1ZhU3JQSVl2WUhvQlBDbEtZbVl5a2hObmVrSHhSbERvTW0zZ1JtXzMw?oc=5",
+   "title": "Atlanta Convention & Visitors Bureau Promotes Bruno Njiensi to Accounts Payable Manager - Discover Atlanta",
+   "page_age": "2026-01-20"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YVXJGd1V1U2JvOHoxY0tXdldFelhnUVlOaXRMbjJvX0hVODc3RmhyMUtCbkxJeFFQUGp1alRqMkZwdkhza0VnYTRNbFk3VEljZGZEV3VCYlR4YlhPeWc?oc=5",
+   "title": "Elliott Ferguson - National Zoo",
+   "page_age": "2024-01-03"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcHhya3hGczZZYWs2OGFCMWVXOERITmJ3ZkdBekdVV29DSE9FMzNPSlN3d3lTVEppODdfbXFiSXM1RTc5aUZ0OFVSUnFKZ1FydVpORmlxM3ExVzVZUnZCbnh3R05tc3lTU3FRMXFmaTNUcjEzdmRIb3FZTWZsVHFvdFp0SF8xbWg3QWN1ejhqN0xtSWZ5cS15cXkwY1RHaExvVDg1elRsZy1lX0U4dFUxQ09ubmpYOEhjNlZNQW5CdHlVYTZjNHp3d1BCeW9aTzR0UTFZMzc4RQ?oc=5",
+   "title": "Atlanta faces $10 billion loss amid coronavirus pandemic, reports show - 11Alive.com",
+   "page_age": "2020-10-07"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RRFdVd09vTVhHYnNiLXhfdXhtcUpaSUNWRzdJOFJ4MUxvQzJIU0dNdUhTcDVpRUtOZHR6VTBIUEhUWDQ4Y01FWnhDcXFpd0RLNmF4clZJMWw1OV8xQWlfc1JiVUl2dw?oc=5",
+   "title": "Robb Pitts - Fulton County (.gov)",
+   "page_age": "2019-10-21"
+  }
+ ],
+ "logs": [
+  [
+   "Searching: \"Josh Baer\" Atlanta Convention & Visitors Bureau",
+   null
+  ],
+  [
+   "1 new results",
+   {
+    "urls": [
+     "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVXpvVFhRbmppMnE3dTFyWmRwT21LemNZTnd0VElPYzBIMXJwQ2Uybl93Y2tUWTlsQUNQSHh2MjZsMFk0M2EtWWZMcmg1TWFvSTlTOGJCOWh1T2dLSTdVVmd5aXBqTmt4WEhXUFZEaE9TaUMtYXhWVGw3QXUxRS1mSTloMUZISzJtdGo0QnZkdEd1STlzLVI2SWc3c3c1NFVwRERHclJSdnJ1ZlVURVJMMmJVdw?oc=5"
+    ]
+   }
+  ],
+  [
+   "Searching: Atlanta Convention & Visitors Bureau",
+   null
+  ],
+  [
+   "13 new results",
+   {
+    "urls": [
+     "https://www.bizjournals.com/atlanta/news/2026/11/18/ford-fry-rocket-farm-restaurants-acvb-award.html",
+     "https://www.bizjournals.com/atlanta/news/2026/11/19/acvb-hall-of-fame-camille-russell-love.html",
+     "https://www.msn.com/en-us/news/us/momocon-2026-atlanta-s-biggest-anime-and-gaming-convention-expands-to-1-million-square-feet-memorial-day-weekend/ar-AA21QDhr",
+     "https://associationsnow.com/2025/09/atlanta-the-premier-convention-destination-for-accessible-connected-and-culturally-rich-events/",
+     "https://www.msn.com/en-us/travel/news/leaders-talk-world-cup-economic-impact-at-annual-atlanta-s-convention-and-visitor-s-bureau-meeting/ar-AA21vyuJ",
+     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOFdxdDNVOWp0aXFQMDJjd3VNOTdIWlJVSFNpb1ExWVM1dGZ0NENaOWsxQ0NQMmsyTjJtczM3Vk5RTjZfM3ppUXZZS2MxaGZiVXF4UFAweW9ydktMY1hTUVhYYmFqNDR1c0pjaFF1Qnk0MmtmTTVFYks2MC1KTjNSNDJPUlVZLXJvRktLMWQ0aVFBSzgxUU42OHpxUWFDYmNzMDUzYzNDN08?oc=5",
+     "https://news.google.com/rss/articles/CBMikwFBVV95cUxNelg4UkFKSTlaWXpCZ2ZNck53TGxOWlpOblJDRGRNbkIyS1lYQjk3ekpRZXBwcEhjX0NITkRrMXhzN1dCUDdBSUhOeHQ4anNvODBnNTE0T1F3dC1HX0xiWDloNHI0eUllX005Ry1DWUhjeWV4QjJsLUxiVGJZNXlBbm5PdTZwUHctck9uTE83RlBCREk?oc=5",
+     "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcDc1ZGRKMW1VTVpic3N5M0ZFQUFjNEs1dHp3eHZMRGVfZ2lvZ1diN0JfenZPbmx3WE5WcGVlcXVGYy1Qajk2NG9WdGMxX1hScDZkbWtOY0MyM2UwUDRRZ01GYmZXcTE0LVdldW5BQm5uNHBfMjZHSTdzZDgzWGRaVGtyd2hQeWp4Y0IxNVZn?oc=5",
+     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaG5XbVNIT0p4S0pEY1BDcDVQcVBNU252dzNxSWdwNmE3ZUhXZWVnRDJPSkY4eVhIX0wxSloxWkhLUG1meVRPRnItQ2t5cGZmYVEzRFlfUTNDTlNEaVprY0JDVlpmNVZSY1h5RXBTb3poOW5WNHdrMjFKNmtMRE1ZMG5pSVdFWngydkJWZE9ycGFIb0hzeF9kN2p1NnhvZ1llT2E3OXhmc0RYeC10Q3hOYVVoTlZCY0IxUXJB?oc=5",
+     "https://news.google.com/rss/articles/CBMinAFBVV95cUxQekZDWTVfdG1sVk9iZFZUNEtiTlk4ajlqblpKYnRpOHNrSWFOZHdnQ25ybnhuTXplYkZjR2VhQUtyeU8zcGVQTzk4cWp6MjlPNC1ZSTVyd1puOFRUY0dfbWVfSVVJdzJoalliSlg3RklPTHpqUHZBeThlMmF3TktaUkVvX1lhV3BhRmk4UjZpMWFVNlpOYnoyamUtMDE?oc=5",
+     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdzZaYllWUHJnQlVKMTFFWnl0aFI3Z1NIZEhxVXVQb1ppOG9mUGsxUHl2Tkl6NVdKVWtyMEhVbGQyNWZEZzI1RlVwVHRrSzNqTXp2ZGlERHNEX1EtdHg5YlQxaGZ2cWM4MWdScjhaTGMwVDlpc0F2ZDRMS3RUYVF1WnI3elBjS2RWMXJmamlJbFJwbWV0S0ptMU13RWk0SjdEb21KNzROTDRZT28?oc=5",
+     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZEVjX0ZMMGlFWmpkMWhDU2J0MEZBQTdlbGM2NEgtNWxVSGU5V0l3cElyVnNYelNwTlMxQy1ZTHNIb1R6ZFFhVHNCQk53U21zQjdvUGNMNm02aEZNd0xVcnc4SnRGM2hjV1BvRXQzVFNnYzlLRDRyaXBuc25CYkZJR1N0bFQwNXhlY09ITUZMeHBaR190T0xCSmJPZ3F0bjFtaGtfNzlwbk9FdjZoYncxaTROS3pHMGczTDR3VDdTeHNQM1XSAdcBQVVfeXFMTlp3T2RlVzE0YjNjTU1XUFhPSXVKUGducEZreUxfb25MX2N0YmVSZEY4V2tmTXZyNUlLSE1jVXdYdV8zZ3BDLXEyT0dDakpJYzNpWENHZi1CbUx4TXQwdFQtM05pMlQxRkZtbGNyQWtMMlVtdnlsSGYzalU3bXFwYS1zaWJRd2sza29GUlFfODQ5M2FQeDh5WEtma1FCMDhHUnFTSEU1b2lWUXNrSkJXSTNXN1k1dnhCZkdiY3VEMEtOSVdzTC1Wa255eU9rUGY4Y2JpRVJuc1k?oc=5",
+     "https://news.google.com/rss/articles/CBMijgFBVV95cUxObklfbklLVHJFWXRPbHplR2VhVkZxWWhmdWFralFmYmcwZjNsU1Mta2NMX3VrdDBoMVBQaV9pM21acy0zWGg2cjRFcWhiYV9LejJxaFc5ZHFLNEdlaF9EU0pkd1VObGlJc19vcGY2QzZrTFFsN2dYRWg0NGFhZGVUNHpmRUdzaVJpZFdFZV9n?oc=5"
+    ]
+   }
+  ],
+  [
+   "Searching: \"Josh Baer\" Atlanta Convention Visitors Bureau",
+   null
+  ],
+  [
+   "0 new results",
+   {
+    "urls": []
+   }
+  ],
+  [
+   "Searching: Atlanta Convention Visitors Bureau expansion news",
+   null
+  ],
+  [
+   "6 new results",
+   {
+    "urls": [
+     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNDVnZ0VIQkcxdUZGZzRXZGh5VHY1bTRGVmc0RjBMaHdIVnlkV1ZVdGRORGZMU3F6SDNUdnVEM3JDSUhmZ0MtbWNPN1JpY0NrZWlRNkRUcHpPU3FYU3Zval9KLVI3WWw2dko0ZU9FY2xuc2owTXRqcFVOdklWOEdocXg1SjBDSDVoTGtJRUdmRTFGdjRuYWJYUnlVMlRQMHRGLV94RDNMaTUxX1NSa0otTi1TYUQxM2Zy?oc=5",
+     "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUThtcXA4WUlaRFcyR0xRNHBaamVzbmtSVEFVS1l1cExRZmhSbUluVU9jUmdLTTdwSlViV01Gd1l1cjBsdzZpdlc0LUZ1TU9GNEZuZkxuMVF3R2laUFYxWmhUMVNjZGhjM0dDcG5wYndsd0NwczhuaVQwc2NuZ292N0FaYUxqcnVUS1JQUUlpMl9qUDdPcDVKUlRJWGtmZzhBV2c?oc=5",
+     "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNU2VwVXJRdXZybERhdU1uN09ZcERHSE9uYjNHV19xUUVLZk1mUDZnMy12QnVnQ21MZ2pnOW5xWWtscC1YU19URklvS0ZqMUtkMnZDSXZhdkVUblhMUlJWWEtFd0dEUE40RmUwd0REbmttWkFKeHlQVXZLa25rcGc1V3JLQWtYNzE5QWEwSXRobDhSaVNXenRjS2EzREdoaDcyS2VMZElwUnlsLUVhdHI3UFpGWE5GS2VnS3RaV3AtWGVhVloxS0NPejlkUHVzVnRjQW9DYXpmb0NPdHVZWEY2cHREMmoxTnFINnJReENlYlo?oc=5",
+     "https://news.google.com/rss/articles/CBMimgFBVV95cUxQN1dqRVljSUhWdVJ1NWhzNjl4eXhncFZEcl8zWFNVNTFhWTZZYmwwSTI4eGhlbkRNUEYxMDdXbHhNa29CT3BpcVVpUkVpc1ZJVnJ3U1ZZMkVRZFFkWmpWVzZBYnlNOHdFblJTN0U2TDllXzhNSGFLUW0xcGtzY1BYdG4wTnY5b1o3VmEwRHVndlBpbG5CV2d0aUdR?oc=5",
+     "https://news.google.com/rss/articles/CBMipgFBVV95cUxObUZtLWlLalNRdDBsS0NsMXJ4Y0tkQnN6Q1hZUFBmSFZZclJsVFNqcVloc19Ra18tb25PY2F3RFBmRnk3dGRoSmluUHNEUHpfYkp0WlNQOTZ2a3FuX2o2Mlg1bHQtbndQSlhGczZQS1VDQXJ5WG9JN2tSOU9ncXF0NkNldmVHOTA3WFNOSmhpVUtZTWdBaG5RVUJhWVAwNTJURlVwSWdR?oc=5",
+     "https://news.google.com/rss/articles/CBMibkFVX3lxTE9VNkhFWDZoMlU0MkIzdC1rYTZUemh6MFFmUW5xM1pVSUI2cy1Ycm91XzNQOWVqQ1VvSFpxOW1OWjEtMkFmcVN0cHl1dEt4Nmg4S2tpSElKUGQ0QzY4N3plbFVTWERRcW1sYWFzZnFn0gFuQVVfeXFMT2lsbWlsd3Z1MG1SaE1vb0dRTFFzVmpCc2UxcW1EX1VLNVBiVGp6bnlicEg4VDlGR3ZESzFHVkdmZjNwOEVfcEttTXhCQWNXbjRjV1NiYm5palZYTUFlUFctWjJRdnlxNmplVlp3RFE?oc=5"
+    ]
+   }
+  ],
+  [
+   "Searching: Atlanta Convention Visitors Bureau hiring accounting",
+   null
+  ],
+  [
+   "4 new results",
+   {
+    "urls": [
+     "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSHk1emJ3bWxDaC1WSGY3WXdzeFptSmpGaXM0Q0NHeUIxaDE3czBLbnVlTUdlZnBjdFkwT3p6bkw3MFdKcTgyaWF6bGcwRWw3VW1femp4czAyM0Jpb2NtcW42UjdYU2tNZU1CYW94YkdKYkZsano3dHQ5WTVyTDc5bWVTbURjQlBwWFhWd1RR?oc=5",
+     "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRFg2VnJybFQ3d0pRUXh4M25wMGtkN1RQWV82dVhXTUJEZWtHeVFEd09BeGxZMHZSc095cWZmcURTRlIwUGNhQlRjQ2VUQnY2RC01VURSWmp5ek1WS3ZUQ0FZRnZTMF83S0dEejQ5MWxFSE1fZEdvRC1CU3M1ejJJYU9zVQ?oc=5",
+     "https://news.google.com/rss/articles/CBMifEFVX3lxTE9vMGhqQjBwSEpIcUJOai1oV1JEMVhXWlZ5VTJwVGxBa1N4RUF3Tnh2VHozQ3lUdkZZWFlrejdHUlZyejVOZlpPWk5KODdTYjhWUFBSYVlteDhRSGlXQm1Ba3VxdC1SM1QzVEVWNlVpT1RrMWU0WjlveW9IdG0?oc=5",
+     "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYzZaZXdLeGxaR05JNjRxRVZXLU01M1Z4UVVpODBwYlVWTHZoUVhVd1I4ZVBvWUpEa1V0OEhBT1ZwdUJSSElOYU5LMlBTLVhEbjFtVVVrVXNIOW9FV2VfdkdoTmxjdDJ1NFdnYWRZbW1GMmx5QmkwUDFJZ0FiNWo1YUk3TXBHUktQVXRCVw?oc=5"
+    ]
+   }
+  ],
+  [
+   "Searching: \"Josh Baer\" accounting",
+   null
+  ],
+  [
+   "2 new results",
+   {
+    "urls": [
+     "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMmJNQS0xQkZyMFNQcktYNEh3VzNabzRIbExIbWNiQlh6UWJfN0o5aFFUOTloRjlKQ0c0NHNYZlduUElQRmlwUUI2MUk1d1RPR3VhXzdiRU1KeHY1clFGcmw0UzI2eU92MnREZkZzbWl2OVdMZldyaDNiTHY2cWZOdU13WjhhUy1nNVU4VkRxUko4Vndnb1RISkRPUm5DU2Yt?oc=5",
+     "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaEEtQ0ZKczBFbVhPbUlRNml5RFZwdjVkME8yLWpOMUdzOHNZOE1vdldaN2dLaC0wcWRLNHdjMkdWZDN5RWkxaGVCNG16RmxUMjU4aU4tS281VmRNZHZuRG1QakZBSWpOX0lyc2N3OUEtb1hzdGI4eWc0WUtnY29uYw?oc=5"
+    ]
+   }
+  ],
+  [
+   "Searching: Atlanta Convention Visitors Bureau finance",
+   null
+  ],
+  [
+   "7 new results",
+   {
+    "urls": [
+     "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNjlnd1ZXNHA1MlpYaE9mR1BUSGxYa1d2dDB6aDdvZHFXQjRjWnpVUzZNUGs0OHlXSHY0YldUYjg3RE5ZbHpfYzNLbVB3S21SLWNrQjZJRURZTUxtU1EyMlVmZ29CMGpuTjlSZzlGMUNnblRPbmphRHdLZlRUbVQtejdLd250emV1dzZxaWNMQ1d4X20ybEE?oc=5",
+     "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdWFBMkxKaExTejVOemhkcFc5WnU3bVJfRUJSMnpVVUJYOVJOMUJZYzFyUHFfQzkzSXpmd2o3RzRFQ0ZRZTlfSWxQMzlqc3Nnd1p1R1JicGphYWFQVjBQWFM5ZU90RmtudEppTDkwMFEwSlhDNkswUmpKTFVVNDFNRXVUeHFqOGNZOTYwX1A2MHk3RWg4NDF6MFJUZmxXc2c0Y1J5ZFhMRHQ3RUx6UW4yZkJDaTU4NWM?oc=5",
+     "https://news.google.com/rss/articles/CBMieEFVX3lxTE10cXgzdDhKOEJwdndNWmdVcjQ1WjJ1MW1FMk9tU1FWUGVzTkY2MUtIaTlTZVgxaFc3eDl6LVpwa0tTNTNITk11eW0zMWJmbkZxRldxakUyQVlyQ2dwOGxsTUNPWG05UmlXYjZBUjJwaVdwc0ZHUVZZbw?oc=5",
+     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNR0h1ZmUwSU5MT3Q3ODlBaV95cWNLcC1wdy13ZUZfUV9uMHVoTm8wbzJrTEZnb21LNDl4Mk5iZGdCWl9FbkpJOVZPYXQxZGNmQVBxOWFIWVZaaExHS2I3TkJ6c29Zdnl4d0JUOXgzV1ZhM2FCX2FONkNtV0dHOE5kMTdEcmtMNldXQWpiRUVaa0Rsc1ZhU3JQSVl2WUhvQlBDbEtZbVl5a2hObmVrSHhSbERvTW0zZ1JtXzMw?oc=5",
+     "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YVXJGd1V1U2JvOHoxY0tXdldFelhnUVlOaXRMbjJvX0hVODc3RmhyMUtCbkxJeFFQUGp1alRqMkZwdkhza0VnYTRNbFk3VEljZGZEV3VCYlR4YlhPeWc?oc=5",
+     "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcHhya3hGczZZYWs2OGFCMWVXOERITmJ3ZkdBekdVV29DSE9FMzNPSlN3d3lTVEppODdfbXFiSXM1RTc5aUZ0OFVSUnFKZ1FydVpORmlxM3ExVzVZUnZCbnh3R05tc3lTU3FRMXFmaTNUcjEzdmRIb3FZTWZsVHFvdFp0SF8xbWg3QWN1ejhqN0xtSWZ5cS15cXkwY1RHaExvVDg1elRsZy1lX0U4dFUxQ09ubmpYOEhjNlZNQW5CdHlVYTZjNHp3d1BCeW9aTzR0UTFZMzc4RQ?oc=5",
+     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RRFdVd09vTVhHYnNiLXhfdXhtcUpaSUNWRzdJOFJ4MUxvQzJIU0dNdUhTcDVpRUtOZHR6VTBIUEhUWDQ4Y01FWnhDcXFpd0RLNmF4clZJMWw1OV8xQWlfc1JiVUl2dw?oc=5"
+    ]
+   }
+  ],
+  [
+   "Research done \u2014 33 unique sources. Extracting structure\u2026",
+   null
+  ]
+ ]
+}

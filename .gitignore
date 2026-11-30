@@ -1,0 +1,14 @@
+.env
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+node_modules/
+frontend/dist/
+frontend/tsconfig.tsbuildinfo
+data/hookline.db*
+.DS_Store
+# Ad-hoc recordings from development/testing stay local; the curated demo recordings ship in
+# data/demo_cassettes/ (see `make record-demo`).
+data/llm_cache/
+.vscode/

@@ -1,0 +1,38 @@
+{
+ "result": {
+  "judgements": [
+   {
+    "signal_id": "s1",
+    "relevance": 0.9,
+    "specificity": 1.0,
+    "credibility": 0.9,
+    "sensitivity": "none",
+    "rationale": "Max Chan becoming CFO is a direct match for the target persona and fits the relevant signal type of a new finance leader in their first 90 days."
+   },
+   {
+    "signal_id": "s2",
+    "relevance": 0.4,
+    "specificity": 0.7,
+    "credibility": 0.9,
+    "sensitivity": "none",
+    "rationale": "Record financial performance indicates growth and high operational volume, but lacks a direct tie to accounts payable or finance systems."
+   },
+   {
+    "signal_id": "s3",
+    "relevance": 0.1,
+    "specificity": 0.8,
+    "credibility": 0.8,
+    "sensitivity": "none",
+    "rationale": "A corporate donation to an educational institute is a philanthropic initiative with no clear relevance to AP automation or a CFO's operational priorities."
+   },
+   {
+    "signal_id": "s4",
+    "relevance": 0.6,
+    "specificity": 0.9,
+    "credibility": 0.9,
+    "sensitivity": "caution",
+    "rationale": "Divesting assets involves restructuring and portfolio changes that can impact finance operations, but asset sales require tact when pitching automation."
+   }
+  ]
+ }
+}

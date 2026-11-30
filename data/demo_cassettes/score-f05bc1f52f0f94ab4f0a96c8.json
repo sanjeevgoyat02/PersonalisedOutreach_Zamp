@@ -1,0 +1,14 @@
+{
+ "result": {
+  "judgements": [
+   {
+    "signal_id": "s1",
+    "relevance": 0.0,
+    "specificity": 0.3,
+    "credibility": 0.9,
+    "sensitivity": "none",
+    "rationale": "A comment on agtech market valuations has no connection to accounts payable automation or the specific pain points of a CFO."
+   }
+  ]
+ }
+}

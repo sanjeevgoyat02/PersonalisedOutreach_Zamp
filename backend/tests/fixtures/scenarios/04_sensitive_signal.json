@@ -1,0 +1,112 @@
+{
+  "id": "sensitive_signal",
+  "label": "EC3 — Most recent news is sensitive (layoffs)",
+  "edge_case": "The freshest, highest-profile news is a 12% corporate layoff a week ago. A naive system would open with it. The process suppresses it, picks a safe, relevant angle, and warns the rep about timing.",
+  "as_of": "2026-11-25",
+  "prospect": {
+    "full_name": "Tom Becker",
+    "company": "Halcyon Retail",
+    "title": "CFO",
+    "company_domain": "halcyonretail.example",
+    "channel": "email"
+  },
+  "responses": {
+    "resolve": {
+      "_queries": ["Tom Becker CFO Halcyon Retail"],
+      "_sources": [{"url": "https://investors.halcyonretail.example/leadership", "title": "Leadership — Halcyon Retail Investors"}],
+      "status": "resolved",
+      "candidates": [
+        {
+          "id": "c1",
+          "full_name": "Tom Becker",
+          "title": "Chief Financial Officer",
+          "company": "Halcyon Retail",
+          "company_domain": "halcyonretail.example",
+          "location": "Charlotte, NC",
+          "evidence": "Investor relations leadership page",
+          "source_url": "https://investors.halcyonretail.example/leadership",
+          "confidence": 0.95
+        }
+      ],
+      "role_change": null,
+      "notes": null
+    },
+    "research": {
+      "_queries": ["Halcyon Retail news November 2026", "Tom Becker Halcyon earnings call", "Halcyon Retail shared services jobs"],
+      "_sources": [
+        {"url": "https://retaildive.example/2026/11/18/halcyon-cuts-corporate-staff", "title": "Halcyon Retail cuts 12% of corporate staff"},
+        {"url": "https://investors.halcyonretail.example/q3-2026-call", "title": "Q3 2026 earnings call transcript"},
+        {"url": "https://halcyonretail.example/careers/shared-services-ap-lead", "title": "Shared Services AP Lead"},
+        {"url": "https://retaildive.example/2026/11/18/halcyon-store-closures", "title": "Halcyon to close 14 stores"}
+      ],
+      "signals": [
+        {
+          "type": "layoffs",
+          "level": "company",
+          "summary": "Halcyon Retail laid off 12% of its corporate staff.",
+          "evidence_quote": "The company is eliminating roughly 12% of corporate roles.",
+          "source_url": "https://retaildive.example/2026/11/18/halcyon-cuts-corporate-staff",
+          "source_title": "Halcyon Retail cuts 12% of corporate staff",
+          "published_date": "2026-11-18"
+        },
+        {
+          "type": "exec_content",
+          "level": "person",
+          "summary": "On the Q3 earnings call Tom said Halcyon is consolidating finance operations into a shared services center in Charlotte during 2027.",
+          "evidence_quote": "We're bringing finance operations together into one shared services center in Charlotte.",
+          "source_url": "https://investors.halcyonretail.example/q3-2026-call",
+          "source_title": "Q3 2026 earnings call transcript",
+          "published_date": "2026-11-06"
+        },
+        {
+          "type": "hiring",
+          "level": "company",
+          "summary": "Halcyon is hiring a Shared Services AP Lead in Charlotte.",
+          "evidence_quote": "Lead the design of our centralized AP function",
+          "source_url": "https://halcyonretail.example/careers/shared-services-ap-lead",
+          "source_title": "Shared Services AP Lead",
+          "published_date": "2026-11-15"
+        },
+        {
+          "type": "press",
+          "level": "company",
+          "summary": "Halcyon announced it will close 14 underperforming stores.",
+          "evidence_quote": null,
+          "source_url": "https://retaildive.example/2026/11/18/halcyon-store-closures",
+          "source_title": "Halcyon to close 14 stores",
+          "published_date": "2026-11-18"
+        }
+      ],
+      "research_notes": "Company is mid-cost-reduction. Earnings call gives a constructive, forward-looking angle."
+    },
+    "score": {
+      "judgements": [
+        {"signal_id": "s1", "relevance": 0.4, "specificity": 0.8, "credibility": 0.9, "sensitivity": "avoid", "rationale": "Layoffs — never an opener for a vendor."},
+        {"signal_id": "s2", "relevance": 0.9, "specificity": 0.9, "credibility": 0.95, "sensitivity": "none", "rationale": "He owns a public finance-ops consolidation plan; AP is central to it."},
+        {"signal_id": "s3", "relevance": 0.85, "specificity": 0.8, "credibility": 0.9, "sensitivity": "none", "rationale": "Hiring someone to design centralized AP."},
+        {"signal_id": "s4", "relevance": 0.2, "specificity": 0.6, "credibility": 0.9, "sensitivity": "caution", "rationale": "Store closures are a tough topic and unrelated to AP."}
+      ]
+    },
+    "hook": {
+      "primary": {
+        "signal_ids": ["s2", "s3"],
+        "angle": "His plan to consolidate finance ops into a Charlotte shared services center in 2027",
+        "why_it_matters": "As CFO he committed to it on an earnings call; AP is usually the biggest piece to centralize.",
+        "bridge_to_offer": "Ask how AP will be designed in the new center — automation-first vs. people-first.",
+        "personalisation_level": "person",
+        "confidence": 0.85
+      },
+      "alternatives": []
+    },
+    "draft": {
+      "subject_lines": ["the Charlotte shared services build", "designing AP for shared services"],
+      "body": "Hi Tom,\n\nOn the Q3 call you mentioned bringing finance operations together into one shared services center in Charlotte, and I see you're hiring a Shared Services AP Lead to design the centralized AP function.\n\nWhen AP is being redesigned from scratch, it's the rare moment to decide which work should be done by people and which shouldn't exist at all.\n\nLedgerline's AP agents handle invoice capture, PO matching and exception routing, with every decision explained.\n\nIf it's useful, happy to share how other teams sequenced automation into a shared services build. Is AP design still open?\n\nJordan Reyes\nAccount Executive, Ledgerline",
+      "claims": [
+        {"text": "Consolidating finance ops into a shared services center in Charlotte", "signal_id": "s2"},
+        {"text": "Hiring a Shared Services AP Lead to design centralized AP", "signal_id": "s3"}
+      ],
+      "rep_notes": "Halcyon announced 12% corporate layoffs on Nov 18. The draft deliberately avoids it. Consider waiting 2–3 weeks before sending."
+    },
+    "qa": {"genericness": 2, "unsupported_claims": [], "tone_issues": [], "suggestion": null}
+  }
+}

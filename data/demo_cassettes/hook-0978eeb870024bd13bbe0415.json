@@ -1,0 +1,36 @@
+{
+ "result": {
+  "primary": {
+   "signal_ids": [
+    "s1"
+   ],
+   "angle": "Transitioning into the CFO chair at Goodyear with a fresh mandate to evaluate cost structures and operational efficiency.",
+   "why_it_matters": "As a new CFO settling in during the first 90 days, scrutinizing back-office overhead and scaling finance operations without adding headcount is usually a top priority.",
+   "bridge_to_offer": "How are you currently tackling invoice processing volume growth across your business units as you settle into the role?",
+   "personalisation_level": "person",
+   "confidence": 0.95
+  },
+  "alternatives": [
+   {
+    "signal_ids": [
+     "s2"
+    ],
+    "angle": "Navigating leadership changes at the executive level and ensuring financial operations remain streamlined.",
+    "why_it_matters": "Changes at the CEO and executive level often cascade down to pressure finance leaders to accelerate month-end close cycles and improve cash flow visibility.",
+    "bridge_to_offer": "Have recent executive shifts at Goodyear put any new focus on speeding up your AP workflows or month-end close?",
+    "personalisation_level": "company",
+    "confidence": 0.7
+   },
+   {
+    "signal_ids": [
+     "s3"
+    ],
+    "angle": "Managing high transaction volumes following recent quarterly sales performance.",
+    "why_it_matters": "Handling massive unit volumes and multi-billion dollar operations creates significant invoice and PO matching backlogs in the accounts payable department.",
+    "bridge_to_offer": "With Goodyear processing millions of tire units globally, are manual invoice exceptions and PO matching bottlenecks slowing down your team's month-end close?",
+    "personalisation_level": "company",
+    "confidence": 0.6
+   }
+  ]
+ }
+}

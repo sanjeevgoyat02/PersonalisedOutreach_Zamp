@@ -1,0 +1,16 @@
+{
+ "result": {
+  "subject_lines": [
+   "atlas seed round and ap capacity",
+   "scaling ap at atlas"
+  ],
+  "body": "David,\n\nAtlas raising $6 million in a seed funding round usually means vendor count and invoice volume are about to scale quickly.\n\nMost CFOs face a choice at this stage: hire more AP clerks to keep up with manual invoice extraction and matching, or automate the workflow so the team stays lean.\n\nCurious how you are thinking about scaling AP capacity at Atlas without adding manual headcount as transaction volume ramps up?\n\nJordan Reyes\nAccount Executive, Ledgerline",
+  "claims": [
+   {
+    "text": "Atlas raised $6 million in a seed funding round",
+    "signal_id": "s1"
+   }
+  ],
+  "rep_notes": null
+ }
+}

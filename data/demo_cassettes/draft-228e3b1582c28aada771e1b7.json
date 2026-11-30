@@ -1,0 +1,12 @@
+{
+ "result": {
+  "subject_lines": [
+   "invoice volume at summit",
+   "scaling ap without adding headcount",
+   "summit's ap workflow"
+  ],
+  "body": "Hi Michael,\n\nMost finance teams find that invoice volume scales much faster than headcount, which puts unnecessary pressure on month-end close speed and operational costs.\n\nAt Ledgerline, we build AI agents that take invoices from inbox to ERP\u2014handling capture, PO matching, approvals, and exceptions\u2014so AP teams can scale without adding clerks.\n\nAre you currently looking at ways to automate exception management at Summit as transaction volume grows?\n\nJordan Reyes\nAccount Executive, Ledgerline",
+  "claims": [],
+  "rep_notes": null
+ }
+}

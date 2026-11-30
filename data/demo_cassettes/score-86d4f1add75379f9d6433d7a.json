@@ -1,0 +1,38 @@
+{
+ "result": {
+  "judgements": [
+   {
+    "signal_id": "s1",
+    "relevance": 0.9,
+    "specificity": 0.9,
+    "credibility": 0.95,
+    "sensitivity": "caution",
+    "rationale": "Kelly Steckelberg joining as CFO is highly relevant for a first-90-days outreach regarding finance operations and efficiency."
+   },
+   {
+    "signal_id": "s2",
+    "relevance": 0.8,
+    "specificity": 0.9,
+    "credibility": 0.85,
+    "sensitivity": "avoid",
+    "rationale": "A fine for late financials highlights major reporting and back-office bottlenecks, but touching on compliance failures requires extreme care and is likely an avoid scenario."
+   },
+   {
+    "signal_id": "s3",
+    "relevance": 0.7,
+    "specificity": 0.9,
+    "credibility": 0.85,
+    "sensitivity": "avoid",
+    "rationale": "A massive workforce restructuring and layoffs make pitching automation tools sensitive, even though headcount reduction aligns with efficiency value props."
+   },
+   {
+    "signal_id": "s4",
+    "relevance": 0.3,
+    "specificity": 0.8,
+    "credibility": 0.85,
+    "sensitivity": "none",
+    "rationale": "Product launches for developer tools and AI agents are generally relevant to tech companies but have a weak connection to the CFO's accounts payable priorities."
+   }
+  ]
+ }
+}

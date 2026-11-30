@@ -1,0 +1,54 @@
+# Real, public people at real companies, prepared for the live demo (one-click on the New run page, and
+# `make demo` in the console). Every run does live research, so results can shift as news changes.
+# Verified live on 2026-11-30 with the cache OFF. LLM output varies run to run (identity resolution most of
+# all): re-run before the interview, then record cassettes with a fixed AS_OF and demo from those.
+
+- id: happy_path
+  label: Happy path — new CFO, first 90 days
+  expect: Person-level hook on his appointment; grounded draft ready for review.
+  prospect: {full_name: Jerome Rouquet, title: CFO, company: Goodyear}
+
+- id: ec1_wrong_job
+  label: EC1 — Name matches, job doesn't
+  expect: >-
+    Pauses instead of guessing: there's no confirmable CFO called David Kim at an "Atlas" (live runs have found
+    either nothing, or only a law-firm attorney — both pause).
+  prospect: {full_name: David Kim, title: CFO, company: Atlas}
+
+- id: ec1_unverifiable
+  label: EC1 — Can't confirm who this is
+  expect: Nothing public matches and "Summit" alone is ambiguous → pauses instead of guessing a company.
+  prospect: {full_name: Michael Lee, title: CFO, company: Summit}
+
+- id: ec2_moved
+  label: EC2 — Stale CRM, prospect changed jobs
+  expect: Detects the move from Enbridge to Suncor CFO, retargets research, flags "update CRM".
+  prospect: {full_name: Max Chan, title: EVP, company: Enbridge}
+
+- id: ec2_not_a_buyer
+  label: EC2 — Left the buying seat
+  expect: Detects he left the Snowflake CFO role for a board seat → do not send, "find his replacement".
+  prospect: {full_name: Mike Scarpelli, title: CFO, company: Snowflake}
+
+- id: ec3_layoffs
+  label: EC3 — Freshest news is layoffs
+  expect: >-
+    Canva's 22% layoffs are held back from the draft. If nothing else usable turns up, the process recommends
+    not sending at all for now ("bad timing") — both outcomes are correct.
+  prospect: {full_name: Kelly Steckelberg, title: CFO, company: Canva}
+
+- id: ec4_thin
+  label: EC4 — Thin public footprint
+  expect: >-
+    A real accounting manager with almost no personal press. The draft leans on company news or an honest
+    role-level angle (flagged LOW_SIGNAL when nothing is strong) instead of faking personal detail.
+  prospect:
+    full_name: Josh Baer
+    title: Senior Accounting Manager
+    company: Atlanta Convention & Visitors Bureau
+    company_domain: discoveratlanta.com
+
+- id: bonus_competitor
+  label: Bonus — Works at a competitor
+  expect: Stopped at intake in milliseconds, before any research spend.
+  prospect: {full_name: Chen Amit, title: CEO, company: Tipalti}

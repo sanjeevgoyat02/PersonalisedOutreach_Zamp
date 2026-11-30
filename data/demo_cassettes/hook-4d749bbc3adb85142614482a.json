@@ -1,0 +1,24 @@
+{
+ "result": {
+  "primary": {
+   "signal_ids": [
+    "s4"
+   ],
+   "angle": "Canva recently launched MCP to let developers embed AI design tools into agents, scaling automation across external apps.",
+   "why_it_matters": "As CFO, when engineering and product teams ship AI agent initiatives, finance operations like accounts payable face a similar pressure to automate back-office workflows as invoice volumes grow.",
+   "bridge_to_offer": "Are you seeing finance automation keep pace with the AI feature rollouts on the product side, or is AP still heavily manual?",
+   "personalisation_level": "company",
+   "confidence": 0.75
+  },
+  "alternatives": [
+   {
+    "signal_ids": [],
+    "angle": "Scaling hyper-growth companies often leads to invoice volume outpacing the AP headcount.",
+    "why_it_matters": "CFOs at fast-scaling design platforms like Canva typically focus on protecting margins and speeding up month-end close without constantly adding headcount in finance operations.",
+    "bridge_to_offer": "Would it be worth a brief comparison of notes on how other high-growth teams handle invoice extraction and PO matching without expanding the AP team?",
+    "personalisation_level": "role",
+    "confidence": 0.65
+   }
+  ]
+ }
+}

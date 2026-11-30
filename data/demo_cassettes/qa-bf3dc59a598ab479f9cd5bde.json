@@ -1,0 +1,14 @@
+{
+ "result": {
+  "genericness": 5,
+  "unsupported_claims": [
+   "you're likely managing how invoice volume scales faster than headcount",
+   "as transaction volume grows at Summit"
+  ],
+  "sensitive_mentions": [],
+  "tone_issues": [
+   "presumptuous"
+  ],
+  "suggestion": "Since there are no verified signals, remove assumptions about their invoice volume scaling and focus purely on a relevant pain point for CFOs."
+ }
+}

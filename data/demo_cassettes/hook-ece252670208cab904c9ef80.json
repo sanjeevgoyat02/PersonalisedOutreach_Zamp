@@ -1,0 +1,26 @@
+{
+ "result": {
+  "primary": {
+   "signal_ids": [
+    "s1"
+   ],
+   "angle": "Navigating the first 90 days as the new CFO at Suncor Energy.",
+   "why_it_matters": "As a newly appointed CFO stepping into a massive organization like Suncor Energy, evaluating financial operations and identifying bottlenecks in back-office workflows like accounts payable is a top priority during the transition period.",
+   "bridge_to_offer": "When coming into a new leadership role, streamlining invoice processing and scaling AP without adding headcount often comes up early\u2014curious if modernizing AP is on your radar for your first few months?",
+   "personalisation_level": "person",
+   "confidence": 0.95
+  },
+  "alternatives": [
+   {
+    "signal_ids": [
+     "s2"
+    ],
+    "angle": "Scaling financial operations following record cash flow and earnings.",
+    "why_it_matters": "Record adjusted funds and robust free cash flow at Suncor point to growth and scaling, which inevitably increases invoice volume and vendor transaction complexity for the finance team.",
+    "bridge_to_offer": "With Suncor posting record funds from operations recently, transaction volumes across the business are likely growing. Do your current AP workflows keep pace smoothly, or does volume growth create month-end close backlogs?",
+    "personalisation_level": "company",
+    "confidence": 0.75
+   }
+  ]
+ }
+}

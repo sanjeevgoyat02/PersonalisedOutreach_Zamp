@@ -1,0 +1,148 @@
+{
+ "result": {
+  "status": "resolved",
+  "candidates": [
+   {
+    "id": "c1",
+    "full_name": "Josh Baer",
+    "title": "Senior Accounting Manager",
+    "company": "Atlanta Convention & Visitors Bureau",
+    "company_domain": "discoveratlanta.com",
+    "location": "Atlanta",
+    "evidence": "Atlanta Convention & Visitors Bureau Hires Josh Baer as Senior Accounting Manager",
+    "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVXpvVFhRbmppMnE3dTFyWmRwT21LemNZTnd0VElPYzBIMXJwQ2Uybl93Y2tUWTlsQUNQSHh2MjZsMFk0M2EtWWZMcmg1TWFvSTlTOGJCOWh1T2dLSTdVVmd5aXBqTmt4WEhXUFZEaE9TaUMtYXhWVGw3QXUxRS1mSTloMUZISzJtdGo0QnZkdEd1STlzLVI2SWc3c3c1NFVwRERHclJSdnJ1ZlVURVJMMmJVdw?oc=5",
+    "confidence": 1.0
+   }
+  ],
+  "role_change": null,
+  "notes": "Found exact match for Josh Baer as Senior Accounting Manager at Atlanta Convention & Visitors Bureau."
+ },
+ "sources": [
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVXpvVFhRbmppMnE3dTFyWmRwT21LemNZTnd0VElPYzBIMXJwQ2Uybl93Y2tUWTlsQUNQSHh2MjZsMFk0M2EtWWZMcmg1TWFvSTlTOGJCOWh1T2dLSTdVVmd5aXBqTmt4WEhXUFZEaE9TaUMtYXhWVGw3QXUxRS1mSTloMUZISzJtdGo0QnZkdEd1STlzLVI2SWc3c3c1NFVwRERHclJSdnJ1ZlVURVJMMmJVdw?oc=5",
+   "title": "Atlanta Convention & Visitors Bureau Hires Josh Baer as Senior Accounting Manager - Discover Atlanta",
+   "page_age": "2024-11-08"
+  },
+  {
+   "url": "https://www.msn.com/en-us/money/general/josh-baer-austin-startup-leader-and-ut-instructor-dies-in-laredo-plane-crash/ar-AA25TqBl",
+   "title": "Josh Baer, Austin startup leader and UT instructor, dies in Laredo plane crash",
+   "page_age": "2026-06-17"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcmtRQ3Q3MmtCNXBmdjFoczB5Q0xXSm8wYVRHUVh0OGFyUkN5b0lZUEZrd2hodTNZSU81V3k4Q1U0ckprQnNDdlk0dkYxR19DcHlCWnFqaU5HVkRMVUNDekdMaHN1NDNWNmJ3RGk5WUF2Q1NBOXZoMk1OUm0yaGd2Nm1GaVpqZjY5U0t5cnM3VkZURnNvM2tiMzJhU211YnRmdXAw?oc=5",
+   "title": "'He Was the First to Believe in Us': Austin Remembers Josh Baer - KEYE",
+   "page_age": "2026-10-27"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQalRXQzRHMHZ5cUZYcFhiWXBlU3FyaXdtRFhHY2RZREhyZzMwYmVBV3U5M3FJb0t2MGtndGdZTHVHeTFITUlya01oRUpfT2pJZzMzOWN4TDUtOUIzT1FwQlBTVlVPbUtYQktCcDMtOFpVd0QxUHNENUJxckg5eDBYMngtM1dETWlTR1pwVmVCX0lqUm9BdlJLbkxLZWQ0REhFLUJob3FNU1BNQQ?oc=5",
+   "title": "Joshua Baer honored with Legacy Award months after death left hole in Austin tech scene - The Business Journals",
+   "page_age": "2026-10-07"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOXRpM3dfX0hVNVpMTFdLWUFZY2NIdjFzSkN0Snc4WnEzNUQwV1dNMVA5bGtmNWhDWERQTVFDc1dvV1RMM25jT0lUblB2TlpQcUJ4OWF6OUxpcF92elZiWlBrX1c5NFpNNHFTQ0lZNFpBYlFQNVRZNUxiTURiX1RLT1JnWUhncnRKMjNrejR0bXBCblNYMllZOFg3XzhQVmFRWk9YN01Xem9RMmpQNlE?oc=5",
+   "title": "'Unusual vibration' felt before plane crash that killed Austin tech leader Joshua Baer, NTSB says - KUT",
+   "page_age": "2026-07-10"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaS05a05wWnlPY0pySDZJblQxNXNKY2RfMWtWZXl5SG1RdTVPa0dHMHdCQUVxTVduQV9NczZ1UEw3Nndva2lxbVlkcmZXWXA4aGlGRlN3MWZCQVNSSzlfeVZyVkt0ZVVOX2FWMWktQ3Mwd1FnY2t2eVE1RmRiRG5pX0JRbG01UElEd3Fmdm9WOHpGWVEtMHVGWDExdzdQUk4xdUVfLWZMTmczZ9IBrwFBVV95cUxNTEM3aGZzc19YbGxBMXRVbjg3YXloaXF4RDQ2b24tME5FTVJaUi1jOC01TktZNlNCczlRT29lSlZ3QWd4Ql9FTG1pbC1GNHdjYjFiN3VhR1A4LUNLRFQ4UmJvbmxMSHJVdlZZSGoySU5LdzY3MXpQdmlMQXdxaDI4cXdfOU9ZX2VUdUV5VnNOOTBRS3piZERZRExCWDlJdTZVVUN4MU5FQ1JuanoxOVpF?oc=5",
+   "title": "Joshua Baer, godfather of Austin\u2019s startup scene, dies in plane crash - KXAN Austin",
+   "page_age": "2026-06-17"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVnlUYkg5bjc4Zm5HdVRJY1VwU2EyeU5uLThVVm9sNEV0OUd5dXd3R2FWRE9IcHpFOHRCX0hoalZQdEt4akV2NmJiblVGME5JVjk4YWhTWTdvS29fTWp4eEJzUTRBZkV2a3U2RjRTTjhuS1NKZjdYWEN0WmJQWnVDTG4zRXJPWHBrNDRtTEZFbEdfdTc2ZzFoOWN5SzE3VTlDWE1jVmJLc3RMNTJRS0FISWxoZFIzYlIyMGZoUmtwei0?oc=5",
+   "title": "What people remember matters more than net worth - Austin American-Statesman",
+   "page_age": "2026-07-07"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa1g0Tkl5TG13RmNPazhQckg1azZielFPdzhJZVJUVkVyT25kMVQ3M2o5TWgwdEctTGtNVWprcC0tY3JCaGtVYlJPbW4yLTRSVEdMd3MzVUtGeF9jZEVSMFduQTV0RGx3YXR4N2g0emk4RGdqY1czUWd5eFV2SWVvMW53Y01MSzl1Q29WMU1n?oc=5",
+   "title": "Former Texas Tribune board member killed in Laredo plane crash - The Texas Tribune",
+   "page_age": "2026-06-17"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORkQ5ZmFTY3pHSW9QdXJjdFpsSXEtTmMyNHp1bVd2ajN4MjNFTlV3anJZTTRuSlRPLWhhcnVDMC1vYWt0cTZaUXJMMkx6R2Uwa09wdDMzVUVMcVVQNXJVNUVfQWlzWEx5Y1hmRTE3R3VKYkZnVTJvWkhUZjhUY1ItSEJDU21fME15WE40aHl6Mnk0S3V0MTNGdnFqYXhBcXhPeHdFNWxxX0RRdE5RaWl6X3dSem9YTG1TZUE?oc=5",
+   "title": "How Joshua Baer Helped Bring AI To The U.S. Army And Changed Austin - Forbes",
+   "page_age": "2026-06-18"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOek51NXFvWXlCSDZHbGZsbzlQNEVFbE5YU2xPNmQ3eHZBVEdWYk1vbUtpNjFwN3N5UkNqelJXMVd0TlVHMk04Rmg0M293YmNiRmYwZDZmNjFqM21vLXNpYW4xa0I3T1FVQU4tMlVUNHdyRTI0M0J5d0JlZEtnUnJmVEZISVZjOUlhN0c3NHBlWk1yX2JINXJWcDRqSFk1U1Y1ellNU0drWQ?oc=5",
+   "title": "Journal Profile: Josh Baer's background primed him to build Capital Factory into entrepreneurial powerhouse - The Business Journals",
+   "page_age": "2020-05-01"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONVJJMUlsMHk1ckNmNGZRVkpVV1cyX0ZDTXNmOVlrNmNnZ1Z4Wk8tMzc2OFFRcWZzUEtSZHRjcjVKY2JXc3BKbXRUb09BNkxfZ2c1WHEtVTl5UXAxcmhRUXNDTjJBaHczaElRR2F2VThaNmEwUFMxVGNOMzhfU2cyZ3E5QzVqZDdTeEx1bFVJOENGNDM3ZFBoY0hBVUlXUTlkR2hGSWxpNndTMkdURjhpU003N1R6Z09ZZE16RzBGNmM0RHZBY003MDVmSlpTc1o2MFNZeW5R?oc=5",
+   "title": "$200 million expansion of Von Braun Center part of funding from Huntsville\u2019s new tax district - AL.com",
+   "page_age": "2026-07-09"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcUVJTUMtU3B3QWREeHBGSEY5SWZ0TTNCV0V5blh5aTBvRHlwWURTOFlzVjNhemxidjl3a3ZHV1lDd3RmWE5Qb2R5c1RHSFMzVG9IMFRKTG1pYkNnUE1PZFlqMTlaLVAwWi1HMDlHblpxTW5IU2FfY0xMYm1iakJUMEtROVRQRTZoTGxQSHJXR0taX1VSQWpYeXZYUUZHMXJKUHRZeHNXeG00WHdmZ3NXc0hfOXZkS0IxdWxZbC1RNTQzLWExamJXSFozZ1NvSW5PRWpFczY3UTVGZVHSAe8BQVVfeXFMTlM0eG5yWlhKMURfS2xwbXQ1VndiWDZCaXJ1amF3ZUdhSHRPT0d0V0Zzb0hPVmUtS2pkd2ZPSElaR3BpdWxpR0RWM2JkTXBTczhUcWdZTi1LaWdXNDFqTy05X1NzRmtLNldaal9MTm5QZlhpUjZiV0hIbENMWDFKYWIyeXhSdE9TVHRDVXQ1SHdycTA5V1lKdnhoZFFSOW1RdVl2X05pWXd3UW9PajlCLXhvXzZJY2dUTHRMN0MwUV9udEd5TUh4NWM1U0c3TEJ6aWdIS25ubC11V0FfcWdXU09STVAycmFZQy1nb09GazA?oc=5",
+   "title": "Gwinnett Commissioners approve funding for Gas South Arena renovations - WSB-TV",
+   "page_age": "2025-07-23"
+  }
+ ],
+ "logs": [
+  [
+   "[resolve_plan] Pacing to stay within the free-tier limit (14 calls/min) \u2014 waiting 2s",
+   null
+  ],
+  [
+   "Searching: \"Josh Baer\" Atlanta Convention & Visitors Bureau",
+   null
+  ],
+  [
+   "1 new results",
+   {
+    "urls": [
+     "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVXpvVFhRbmppMnE3dTFyWmRwT21LemNZTnd0VElPYzBIMXJwQ2Uybl93Y2tUWTlsQUNQSHh2MjZsMFk0M2EtWWZMcmg1TWFvSTlTOGJCOWh1T2dLSTdVVmd5aXBqTmt4WEhXUFZEaE9TaUMtYXhWVGw3QXUxRS1mSTloMUZISzJtdGo0QnZkdEd1STlzLVI2SWc3c3c1NFVwRERHclJSdnJ1ZlVURVJMMmJVdw?oc=5"
+    ]
+   }
+  ],
+  [
+   "Searching: \"Josh Baer\"",
+   null
+  ],
+  [
+   "8 new results",
+   {
+    "urls": [
+     "https://www.msn.com/en-us/money/general/josh-baer-austin-startup-leader-and-ut-instructor-dies-in-laredo-plane-crash/ar-AA25TqBl",
+     "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcmtRQ3Q3MmtCNXBmdjFoczB5Q0xXSm8wYVRHUVh0OGFyUkN5b0lZUEZrd2hodTNZSU81V3k4Q1U0ckprQnNDdlk0dkYxR19DcHlCWnFqaU5HVkRMVUNDekdMaHN1NDNWNmJ3RGk5WUF2Q1NBOXZoMk1OUm0yaGd2Nm1GaVpqZjY5U0t5cnM3VkZURnNvM2tiMzJhU211YnRmdXAw?oc=5",
+     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQalRXQzRHMHZ5cUZYcFhiWXBlU3FyaXdtRFhHY2RZREhyZzMwYmVBV3U5M3FJb0t2MGtndGdZTHVHeTFITUlya01oRUpfT2pJZzMzOWN4TDUtOUIzT1FwQlBTVlVPbUtYQktCcDMtOFpVd0QxUHNENUJxckg5eDBYMngtM1dETWlTR1pwVmVCX0lqUm9BdlJLbkxLZWQ0REhFLUJob3FNU1BNQQ?oc=5",
+     "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOXRpM3dfX0hVNVpMTFdLWUFZY2NIdjFzSkN0Snc4WnEzNUQwV1dNMVA5bGtmNWhDWERQTVFDc1dvV1RMM25jT0lUblB2TlpQcUJ4OWF6OUxpcF92elZiWlBrX1c5NFpNNHFTQ0lZNFpBYlFQNVRZNUxiTURiX1RLT1JnWUhncnRKMjNrejR0bXBCblNYMllZOFg3XzhQVmFRWk9YN01Xem9RMmpQNlE?oc=5",
+     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaS05a05wWnlPY0pySDZJblQxNXNKY2RfMWtWZXl5SG1RdTVPa0dHMHdCQUVxTVduQV9NczZ1UEw3Nndva2lxbVlkcmZXWXA4aGlGRlN3MWZCQVNSSzlfeVZyVkt0ZVVOX2FWMWktQ3Mwd1FnY2t2eVE1RmRiRG5pX0JRbG01UElEd3Fmdm9WOHpGWVEtMHVGWDExdzdQUk4xdUVfLWZMTmczZ9IBrwFBVV95cUxNTEM3aGZzc19YbGxBMXRVbjg3YXloaXF4RDQ2b24tME5FTVJaUi1jOC01TktZNlNCczlRT29lSlZ3QWd4Ql9FTG1pbC1GNHdjYjFiN3VhR1A4LUNLRFQ4UmJvbmxMSHJVdlZZSGoySU5LdzY3MXpQdmlMQXdxaDI4cXdfOU9ZX2VUdUV5VnNOOTBRS3piZERZRExCWDlJdTZVVUN4MU5FQ1JuanoxOVpF?oc=5",
+     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVnlUYkg5bjc4Zm5HdVRJY1VwU2EyeU5uLThVVm9sNEV0OUd5dXd3R2FWRE9IcHpFOHRCX0hoalZQdEt4akV2NmJiblVGME5JVjk4YWhTWTdvS29fTWp4eEJzUTRBZkV2a3U2RjRTTjhuS1NKZjdYWEN0WmJQWnVDTG4zRXJPWHBrNDRtTEZFbEdfdTc2ZzFoOWN5SzE3VTlDWE1jVmJLc3RMNTJRS0FISWxoZFIzYlIyMGZoUmtwei0?oc=5",
+     "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa1g0Tkl5TG13RmNPazhQckg1azZielFPdzhJZVJUVkVyT25kMVQ3M2o5TWgwdEctTGtNVWprcC0tY3JCaGtVYlJPbW4yLTRSVEdMd3MzVUtGeF9jZEVSMFduQTV0RGx3YXR4N2g0emk4RGdqY1czUWd5eFV2SWVvMW53Y01MSzl1Q29WMU1n?oc=5",
+     "https://news.google.com/rss/articles/CBMiugFBVV95cUxORkQ5ZmFTY3pHSW9QdXJjdFpsSXEtTmMyNHp1bVd2ajN4MjNFTlV3anJZTTRuSlRPLWhhcnVDMC1vYWt0cTZaUXJMMkx6R2Uwa09wdDMzVUVMcVVQNXJVNUVfQWlzWEx5Y1hmRTE3R3VKYkZnVTJvWkhUZjhUY1ItSEJDU21fME15WE40aHl6Mnk0S3V0MTNGdnFqYXhBcXhPeHdFNWxxX0RRdE5RaWl6X3dSem9YTG1TZUE?oc=5"
+    ]
+   }
+  ],
+  [
+   "Searching: \"Josh Baer\" job change",
+   null
+  ],
+  [
+   "1 new results",
+   {
+    "urls": [
+     "https://news.google.com/rss/articles/CBMipwFBVV95cUxOek51NXFvWXlCSDZHbGZsbzlQNEVFbE5YU2xPNmQ3eHZBVEdWYk1vbUtpNjFwN3N5UkNqelJXMVd0TlVHMk04Rmg0M293YmNiRmYwZDZmNjFqM21vLXNpYW4xa0I3T1FVQU4tMlVUNHdyRTI0M0J5d0JlZEtnUnJmVEZISVZjOUlhN0c3NHBlWk1yX2JINXJWcDRqSFk1U1Y1ellNU0drWQ?oc=5"
+    ]
+   }
+  ],
+  [
+   "Searching: Atlanta Convention & Visitors Bureau funding acquisitions expansion",
+   null
+  ],
+  [
+   "2 new results",
+   {
+    "urls": [
+     "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONVJJMUlsMHk1ckNmNGZRVkpVV1cyX0ZDTXNmOVlrNmNnZ1Z4Wk8tMzc2OFFRcWZzUEtSZHRjcjVKY2JXc3BKbXRUb09BNkxfZ2c1WHEtVTl5UXAxcmhRUXNDTjJBaHczaElRR2F2VThaNmEwUFMxVGNOMzhfU2cyZ3E5QzVqZDdTeEx1bFVJOENGNDM3ZFBoY0hBVUlXUTlkR2hGSWxpNndTMkdURjhpU003N1R6Z09ZZE16RzBGNmM0RHZBY003MDVmSlpTc1o2MFNZeW5R?oc=5",
+     "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcUVJTUMtU3B3QWREeHBGSEY5SWZ0TTNCV0V5blh5aTBvRHlwWURTOFlzVjNhemxidjl3a3ZHV1lDd3RmWE5Qb2R5c1RHSFMzVG9IMFRKTG1pYkNnUE1PZFlqMTlaLVAwWi1HMDlHblpxTW5IU2FfY0xMYm1iakJUMEtROVRQRTZoTGxQSHJXR0taX1VSQWpYeXZYUUZHMXJKUHRZeHNXeG00WHdmZ3NXc0hfOXZkS0IxdWxZbC1RNTQzLWExamJXSFozZ1NvSW5PRWpFczY3UTVGZVHSAe8BQVVfeXFMTlM0eG5yWlhKMURfS2xwbXQ1VndiWDZCaXJ1amF3ZUdhSHRPT0d0V0Zzb0hPVmUtS2pkd2ZPSElaR3BpdWxpR0RWM2JkTXBTczhUcWdZTi1LaWdXNDFqTy05X1NzRmtLNldaal9MTm5QZlhpUjZiV0hIbENMWDFKYWIyeXhSdE9TVHRDVXQ1SHdycTA5V1lKdnhoZFFSOW1RdVl2X05pWXd3UW9PajlCLXhvXzZJY2dUTHRMN0MwUV9udEd5TUh4NWM1U0c3TEJ6aWdIS25ubC11V0FfcWdXU09STVAycmFZQy1nb09GazA?oc=5"
+    ]
+   }
+  ],
+  [
+   "Research done \u2014 12 unique sources. Extracting structure\u2026",
+   null
+  ]
+ ]
+}

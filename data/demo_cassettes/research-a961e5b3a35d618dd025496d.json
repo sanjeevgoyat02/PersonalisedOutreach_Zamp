@@ -1,0 +1,451 @@
+{
+ "result": {
+  "signals": [
+   {
+    "type": "leadership_change",
+    "level": "person",
+    "summary": "Canva hired former Zoom CFO Kelly Steckelberg as its chief financial officer.",
+    "evidence_quote": "Canva hires former Zoom CFO Kelly Steckelberg to run finance",
+    "source_url": "https://www.nbcnewyork.com/news/business/money-report/canva-hires-former-zoom-cfo-kelly-steckelberg-to-run-finance-ahead-of-expected-ipo/5996467/",
+    "source_title": "Canva hires former Zoom CFO Kelly Steckelberg to run finance ahead of expected IPO",
+    "published_date": "2024-11-18"
+   },
+   {
+    "type": "legal",
+    "level": "company",
+    "summary": "Canva was fined $792,000 for lodging its FY24 financials 11 months late.",
+    "evidence_quote": "Canva smacked with $792,000 in fines for lodging FY24 financials 11 months late",
+    "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWWtvXzRXa21yRGYxVVFHS0pleUs1ZlJQNTNMZ0d6bnZyVGRwNzRGaElQY3NtWi1fMy1YdV9VenVhSWYwcU9fdERxRWNORlBRczF2OW1JMUZIU1ZYemY2OVZXcXFBZFN1TVJhZmlINWd6WWhCMnZqc2FvTG14dUM5Vm5HVUhKcGh6a19zTU9BLUFqWk91MnZzb2dIQVQwc1UyX1JXNzcyRElqYk8tRUttclRNNA?oc=5",
+    "source_title": "Canva smacked with $792,000 in fines for lodging FY24 financials 11 months late - Startup Daily",
+    "published_date": "2026-05-06"
+   },
+   {
+    "type": "layoffs",
+    "level": "company",
+    "summary": "Canva announced its first major workforce restructuring, cutting 1,271 employees or 22% of its global workforce.",
+    "evidence_quote": "Canva Fires 1,271 Employees In Biggest-Ever Restructuring",
+    "source_url": "https://www.msn.com/en-in/news/other/canva-fires-1271-employees-in-biggest-ever-restructuring-offers-six-months-salary-free-macbooks-and-linkedin-premium/ar-AA2gKCSf",
+    "source_title": "Canva Fires 1,271 Employees In Biggest-Ever Restructuring; Offers Six Months' Salary, Free MacBooks And LinkedIn Premium",
+    "published_date": "2026-11-04"
+   },
+   {
+    "type": "product_launch",
+    "level": "company",
+    "summary": "Canva made MCP generally available to developers to add AI-powered design tools to apps and agents.",
+    "evidence_quote": "Canva makes MCP generally available to developers",
+    "source_url": "https://www.financialexpress.com/life/technology/canva-makes-mcp-generally-available-to-developers-what-it-means-for-you/4392768/",
+    "source_title": "Canva makes MCP generally available to developers: What it means for you",
+    "published_date": "2026-11-24"
+   }
+  ],
+  "research_notes": "Kelly Steckelberg joined Canva as CFO in November 2024 from Zoom. In November 2026, Canva executed a large restructuring and layoffs of 1,271 employees due to slowing growth."
+ },
+ "sources": [
+  {
+   "url": "https://www.theaustralian.com.au/business/technology/canva-poaches-zoom-cfo-kelly-steckelberg-to-take-company-public/news-story/2b72ee82cb12dd81578ceacca2f50a11",
+   "title": "Canva poaches Zoom CFO Kelly Steckelberg as IPO speculation heats up",
+   "page_age": "2024-11-19"
+  },
+  {
+   "url": "https://www.nbcnewyork.com/news/business/money-report/canva-hires-former-zoom-cfo-kelly-steckelberg-to-run-finance-ahead-of-expected-ipo/5996467/",
+   "title": "Canva hires former Zoom CFO Kelly Steckelberg to run finance ahead of expected IPO",
+   "page_age": "2024-11-18"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWWtvXzRXa21yRGYxVVFHS0pleUs1ZlJQNTNMZ0d6bnZyVGRwNzRGaElQY3NtWi1fMy1YdV9VenVhSWYwcU9fdERxRWNORlBRczF2OW1JMUZIU1ZYemY2OVZXcXFBZFN1TVJhZmlINWd6WWhCMnZqc2FvTG14dUM5Vm5HVUhKcGh6a19zTU9BLUFqWk91MnZzb2dIQVQwc1UyX1JXNzcyRElqYk8tRUttclRNNA?oc=5",
+   "title": "Canva smacked with $792,000 in fines for lodging FY24 financials 11 months late - Startup Daily",
+   "page_age": "2026-05-06"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNlhwbUhBbUk0OWwwaXNfWUZKd0QzYkJUR2o1Yy1mUVZjUVBDdnZ1Z1RMRjVZQlVwd09hcXRidnRXcC1LZTZ2S3EtT01CdDA3ZjhGWnJtQ2d4NkVRWERFdER6S09PSnhGY2VtSWp0bTA1d1BLSjdTdlRBVjN2Q2tyNkVITmRQRlN1THBUMGx0ZVRobWpKalFIbEdObEFHbjIwN0dyY0FDUEZFaDBhV0VqWnFR?oc=5",
+   "title": "Canva Hires Former Zoom CFO Steckelberg in Move Signaling IPO - Bloomberg.com",
+   "page_age": "2024-11-18"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc3NtQk45Q0xvdUctVHpCTUFBTS1FZHd6MjY2MDN2NTA4enBycVhUVUlUbDlEZl9oR21yajJxNnNXb3Zmd0RyVmtRdk1paG1GeEdkUlZYdWFBVDhJNlQ1b2tTQ0haMnRXSXVjZ1lmZ0lQbC1FcUo0UFBJekRfTVN1SFlTWm02MWc?oc=5",
+   "title": "Canva gets Kelly Steckelberg as new CFO - HR Katha",
+   "page_age": "2024-11-21"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSW9jaW5oSHdsSnI3UlM5VmpHSEJBMjZoY0czQ3RFLUdSZ2FubUlsM1lQWHZfZlNzeDNlajlxM2swRGFOeDVWdDVINURic3FrNVdwUjg3VHV2emNmOTBWU2JkVG5QTXN0ZDRGc3VkV0xGeDJGTzMwVWlLT012S3pMeDAwSDd3NlI4bFRJSnVXUkVCd2dCM3J4eERuV1UwckMwMEdQQ0NaWnpBT05NenNibUk3SFlOaEdmQkhaV3VUZGJlQQ?oc=5",
+   "title": "CFOs On the Move: Week ending Nov. 22 - CFO.com",
+   "page_age": "2024-11-22"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBNX0lISkhRRkdFWEI2alFYbUswVElTZXk5dWFxUWZORGNQOWhIa1VMU0JMclp3OHlfb2hrRVZaaG1RWm9SamdUOXBwSEpZT00?oc=5",
+   "title": "Who is the CFO of Canva in 2026? Kelly Steckelberg's Bio - Clay",
+   "page_age": "2024-07-19"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObGhJQlBobGxQZk9ya3ZEUk5xOEhrbVZsM0F4N0tMcUQzMnE5MjdvOUtOZ0lRZjhMZUpQY25WZzFfcmZ4a0hId0hpMjJVVTFULXZSLVhIOFFOUl9OZ2xQaUcxSGQ2MzNWU3E2clRZZXBpbDJiczFKZGZmNkxhNWRXdmJZdC0wbVZkLS1wNUtmNk9hMjY2Q1JLMUFjYkwxajZ0QkxFYU55Y0tVVTBnWEZCMHVxRW0teGF0ZmJvOXF3ajLSAcYBQVVfeXFMUDhfZHREX2FQOE11TURubk1ZWHdQckJFU3hxaGlGMUN2blFUSUdHVkNBckJZWlVYUnJoMjlGcUE3bi1FUU9LQkxoLXlvRnlnTTJ1VUFSZ3dRamx6dWJhQVVnZXdiLVBPQWZuTHNOam5kTV9kWmxwRXgxM2VKWC1MV1dVUmZmZmVteS1HeDNQS0FYTm8tVG4teUZIQmEtdm1Tb3F6Yk9IaWJNOVMtRl8tOEJhTFN5V2lJMXp2NjdsZmEza2VkVGhn?oc=5",
+   "title": "Canva appoints former zoom exec, Kelly Steckelberg as CFO - cfo.economictimes.indiatimes.com",
+   "page_age": "2024-11-19"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNenRjNEdwWm9oeXhVNi11eGhSWGs5R0hrX3NsU3JldThLQzdDbVJ3cTZNSWoyZDlnd2loMDg2TzNEcDRqdV83MTRXV19DQmZfQy1yelRXQjVTQy16OWtfM1hxT29GbWthaHBHM2dRYkVJOUVETkxrT1ZrS3RYNmZuU0l0S3RQcE84UndGQkxxNnN0TTF0dy1VMi1Ud3FGbGdEbmF5S0o5YjFqaWliZERsc09iT0V2Q2tYQjFXVA?oc=5",
+   "title": "Canva poaches former Zoom finance boss Kelly Steckelberg as IPO plans loom - The Nightly",
+   "page_age": "2024-11-18"
+  },
+  {
+   "url": "https://finance.yahoo.com/technology/ai/articles/canva-layoffs-show-leaders-narrate-115513803.html",
+   "title": "Canva Layoffs Show How Leaders Narrate AI Era Restructuring",
+   "page_age": "2026-11-30"
+  },
+  {
+   "url": "https://www.msn.com/en-in/news/other/canva-fires-1271-employees-in-biggest-ever-restructuring-offers-six-months-salary-free-macbooks-and-linkedin-premium/ar-AA2gKCSf",
+   "title": "Canva Fires 1,271 Employees In Biggest-Ever Restructuring; Offers Six Months' Salary, Free MacBooks And LinkedIn Premium",
+   "page_age": "2026-11-04"
+  },
+  {
+   "url": "https://www.msn.com/en-in/news/other/canva-announces-layoffs-after-hardest-year-over-1200-employees-to-face-job-cuts-or-relocation/ar-AA2gHFfj",
+   "title": "Canva announces layoffs after \u2018hardest year\u2019, over 1,200 employees to face job cuts or relocation",
+   "page_age": "2026-11-03"
+  },
+  {
+   "url": "https://www.news18.com/world/six-months-salary-macbook-and-more-why-canva-ceo-has-drawn-praise-for-layoffs-ws-lrt-10415046.html",
+   "title": "Six Months' Salary, MacBook, And More: Why Canva CEO Has Drawn Praise For Layoffs",
+   "page_age": "2026-11-05"
+  },
+  {
+   "url": "https://www.zeebiz.com/trending/news-canva-layoff-from-free-macbooks-to-linkedin-premium-to-6-months-salary-and-more-for-terminated-employees-405179",
+   "title": "Canva to lay off 1,271 employees; free MacBooks, LinkedIn Premium, 6 months' salary in spotlight",
+   "page_age": "2026-11-05"
+  },
+  {
+   "url": "https://www.indiatvnews.com/technology/news/canva-lays-off-1271-employees-and-cuts-22-per-cent-workforce-in-major-restructuring-2026-11-05-1058720",
+   "title": "Canva lays off 1271 employees and cuts 22 per cent workforce in major restructuring",
+   "page_age": "2026-11-04"
+  },
+  {
+   "url": "https://www.financialexpress.com/life/technology/canva-makes-mcp-generally-available-to-developers-what-it-means-for-you/4392768/",
+   "title": "Canva makes MCP generally available to developers: What it means for you",
+   "page_age": "2026-11-24"
+  },
+  {
+   "url": "https://www.news9live.com/technology/artificial-intelligence/cyber-monday-ai-deals-2026-ai-subscription-discounts-offers-3028916",
+   "title": "Cyber Monday 2026: AI deals on Grok, ElevenLabs, Runway, Canva and more",
+   "page_age": "2026-11-29"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcE4xZV9mX2VDUGs5LVlMbWtKRjVocGl0NlJzaXhKTlJJLXdfeHlVQnN1MXBsRXdvZldTTnRwc0FCLUVfQ3Vra0ZGZ0hMbWRyQXdQY0JPdmk4N05hVTVZSmtaYkRSQm1LZnU1a0k0UVM4ZFBTN3JXSXY0NHBENXphaTdrWjE2U3lfeV9kQ0QzTXFyZw?oc=5",
+   "title": "Canva adds an AI \u2018off\u2019 button - The Verge",
+   "page_age": "2026-11-19"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWGRocGEwcllhcnV1Q1lKc1RmVG90dG1tUERrSFhOcWhmZEJFR1VlSGdqdWZpU09ZR2F2MW1tTnplcTN2aDBsRkpmLV96WklwNWxqSzVOYlB5LTR0WmFSVGlKSnF0TVU4WDlCaG1FaXRvY0k3MW9kWkdiUlRMdlFWWFNLMkpJMDB5LXV5TjVwT3NxQ05rbVlBTA?oc=5",
+   "title": "Tech layoffs November update: Job cuts hit workers at Amazon, Angi, Block, Canva, and Squarespace - Fast Company",
+   "page_age": "2026-11-06"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeGcxQ1Fla1pwMXRXbmxFT1Y1TmRvMVhFQ0taX1NJZW9zOVhjZDVDYWkwbl9KZXRxN0JSNEI3Njl1LU9EQTNzRjIyaG5MXzg5QWktUlEyNzlJNklLTms5dDlmc3B5WFJCa0gwX3dnM3A4SUdubnItVEt6dTlIamZjS0FCSk1ZQ3dsYzQyTklLYThueWg3RzJxeE8xTjNCaU4xdGh3QS16N0t6TXNrLWxObWFKaw?oc=5",
+   "title": "Canva backer Blackbird names Wong co-CEO as co-founder shifts role - AFR",
+   "page_age": "2026-11-29"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSDlXYW5NNHBHWGwxZ1h2U3ktN1g4RTlLaWJMaWRuMnJtYW91QlJ6OC1yeEdLRGtoeVI4OXBSRXAxRTZTVmlTeGZEcWo1SHlVREZTZjJ0YTBrUHZGbEZQZm9tMmY1Y0VTUlQ5THFKanpKOFozMTNHTkdyTEtXMTdob3F4VTlwaXFWN3Nkb2N1UQ?oc=5",
+   "title": "Canva lays off over 1,200 people amid slowing growth - TechCrunch",
+   "page_age": "2026-11-04"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeFJvNmdhVUZrdk9SMTlDTDF4a24xMkplQVhOZGF0cnRnYXJRS0lpaG80M2plVjZjOWJIRTNEZG9rZVdPUmt5UnVkYzlpZ3NFRDNoRTBfNVE2cUE3eTUxVzlUazlvUTdxNlZRcGJUS2NTT1Q5R0RDb3BncFh5aWE1X3o4a0lvemRSUnNMd0RpejA?oc=5",
+   "title": "\u2018A master class in how to handle layoffs\u2019: Canva is restructuring 22% of its workforce, and LinkedIn is applauding the exit package - Fortune",
+   "page_age": "2026-11-06"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxOblhPdHNseXdVSEZEZFJBcUJBNS1aVEprajFXaGNORnRGcUY3ZGJ2NTJvdFNzU1JhLW9xei1fSmhQWUxDRXBmWTc3UU1RZ3c3SnZ6ZGIzZTdiYmgwZXFNNVNaWGJTcG9nX01XTjZqak1iQU9tRFRIODJlQ296R1M1NHhreUNHcWdMaV9UQnpGX3U1eFVfMmNqYlYybGVSSUhKUjQxXzRhcG9tVjFFZ1Vwbkp0QTRXdlFwQVhnNENFUjZHV2NBWTJKMnpOazR5NVlzVTc5ZmNsbjFQYnRmcmVtOWx4RUtJdnBxS013YkJkdEN2ZUVOY3pDZ2d0YzBRNkdsUWt5N0pfbzZmWjl4NVk2OUFFV0FtTWg3Unh3WWpLcUJTNDBodGVyemhLY2VXT2NhVmJQclZpSEVUSzdQd1o4ZVhQMGx5MnVmRkhmY2NkYk1DemdHS2JtSFJjVkF5UFNrVmc?oc=5",
+   "title": "Canva Craft vs ChatGPT: I tested both free AI image generators with 5 prompts to see which is better - TechRadar",
+   "page_age": "2026-11-14"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYSTR5Mzc3akc3eDlncXZjaVY2Q3BCbUhvTy1QRm03TVIwbFd6ZjV3bXhlejZwaWVTOGpCaDM2Q2pIVlpXUFlsdGhwUmFXV21VMURTM2x0bzdBckE?oc=5",
+   "title": "Canva announces major job cuts after 'our hardest year yet' - BBC",
+   "page_age": "2026-11-04"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2023-11-21/zoom-cfo-on-expanding-the-platform-ai-tools-video",
+   "title": "Zoom CFO on Expanding the Platform, AI Tools",
+   "page_age": "2023-11-20"
+  },
+  {
+   "url": "https://www.bizjournals.com/phoenix/bizwomen/news/latest-news/2023/10/highest-paid-women-executives-bay-area.html",
+   "title": "The 5 highest-paid women executives in the Bay Area",
+   "page_age": "2023-10-08"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRkZkd1lRekFZNTFVV0FSS2lIWDVPelhHTVBYNXVCS3B2dVl2U3ZhU3NtRUcwczROSG95TzFaTklvaUg1cjdSNUxBOFRZOEU3OFZQZ1BzdmVDS0UxdVRwaFRoU1F1eFNQMTZ2RFkxRHpxTWYxVHk3OXY1YlZvYXBWaHA4RXRVLV9lOUZVdi1VbUNNVnJoZGpWalB1aFFyWHZ1Tkx0VW5DVk0wSVd3VGVYNnFmUHNUUVVZNVZuRE1sb1hkUQ?oc=5",
+   "title": "Zoom CFO Kelly Steckelberg Discusses Her Outlook on a Post-COVID World - MarketScale",
+   "page_age": "2026-04-03"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYW51UGtBNVNwNVVhRlgzUE5ncWg0VkRXRnFGV2h0bnBlX1VUWG1WMmV3bkh3czRGWjlnRmpkRjNNSFZweGZzWDVKOGdoM2FaclN4dnZXdnh4RXVTazBWZkFTem9ZWGh2dTRGajdNSVpadnZjRDJDaHlKeFNadExsY2ItQy14MVJVd0l3ME1YWkx5LU5YS1cxLVBPTdIBoAFBVV95cUxQRElJOC0xUjBRbFpIUWVVMlVPTFBlc21CYk9BZFNJMnpsMFo3LTZSYURWaXVtTzJOOE5rNm10QlZLZDN6eXJwR29PbzRHbkJlV0ZaSm1IZXhLVkc3YkRIOHl1M0FiT1RwOFlBSjBIbjV1ejRzMndZRTNoSzVValVxYnh6VnNheHNVWTRaRm85VF9iaWdxLXpVWk5SVVZoVzNC?oc=5",
+   "title": "Canva hires former Zoom CFO Kelly Steckelberg to run finance ahead of expected IPO - CNBC",
+   "page_age": "2024-11-18"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxON3k1U3cxZEV2bG90SGFFNnFTT20tZWowOXR3alhidU83TllNbVJoSkp2d05CUThWLVVDM1BEck16bTZ3Zk8wQ0JZekI4dDdyTHBwU0NWS3Fya0tfMHBrbm1RZ3hJVVc5OTZFNXByUkpnUElxUmR6QzNvcmxIdWF1QTB5eWJhSVhDa3ZMMDlWbkJFTmZGYS1VVU9qT2tDYVFzaDFMX3FB?oc=5",
+   "title": "Longtime Zoom Video CFO to step down - CFO Dive",
+   "page_age": "2024-08-22"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1vZWxmVDlSQUtVX3lLYVB0bG1TRjR4UjlEclpfUU80cGRaSGVHdUljSGV5M1ZYOF91SmlsX21WbHhrUEtkekx0aUlILWJ6Y2ZuQzVSRUtYX3AxdU1sb3c?oc=5",
+   "title": "Kelly Steckelberg - Forbes",
+   "page_age": "2020-10-13"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbmJWMEhHQ0ZLSXpFSWo2Tk5hd1hhSjZ5NG91d2RnamF5bldzNU9VLVRQSGhSUTJpbWtoUm1RNjRoWHU0U0NqZDBNdmtiNXRhTXQ3ejBqOGM0WnRTc2VKT1Vjel82UVhzWHhySC0xYWNBZlNORmNHdVdwdzJYMndWMzIwQktKc09VVzZ2XzE0UlJCSTF5WjZHMWlqem5jUjZjSHA5bERkLWh3QTRxWHBMMGpqWEhWY0dkQ2tlb2lxQjZZZw?oc=5",
+   "title": "Canva finally gets a new CFO as IPO plans loom, hiring Zoom\u2019s US-based finance boss - Startup Daily",
+   "page_age": "2024-11-19"
+  },
+  {
+   "url": "https://www.aol.com/articles/biggest-accounts-payable-automation-challenges-153007000.html",
+   "title": "Biggest accounts payable automation challenges and how to overcome them in 2026",
+   "page_age": "2026-08-21"
+  },
+  {
+   "url": "https://www.dqindia.com/opinion/improving-efficiency-and-supplier-relations-through-accounts-payable-automation-11033269",
+   "title": "Improving efficiency and supplier relations through accounts payable automation",
+   "page_age": "2026-01-26"
+  },
+  {
+   "url": "https://cxotoday.com/media-coverage/cygnet-one-launches-agentic-ai-platform-for-accounts-payable/",
+   "title": "Cygnet.One Launches Agentic AI Platform for Accounts Payable",
+   "page_age": "2026-08-19"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcnQyX0VSTExZRGlDNlAxMnJvczQ0X2x2dy1keUNzbTBOUE9Uc0lKVy1QQVVPdVZPVlNmS3JYRXRLdEFCejlDSldmdExJQ3ZQX0tKVlF3aTJsUlVFV3BrMXB2Z0c3ampQTnRuRlcxUGFJUVNQMXBrMmRvczZicm5pelJDQ3VfVGZsMzFfdGZqakdWSVNMTk11NjU4N3VsU3BJd09KZQ?oc=5",
+   "title": "EY transforms its global finance operations with innovative apps and AI-driven agents using Power Platform - Microsoft",
+   "page_age": "2025-11-21"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YdGNEbWJ4YUxXcVRBSm9KZlVhZTQ4Q0ZraTR3RlViUzM3N0c3UUpHSEtXYldEYVQ2d21VYWMtSHhMTHJ3QngwZGlrNEQxaHg5aVFMbFc1dWVQWV9UbENqbnpZamw1Rmo4Y3pKM0ZFSS1TVnVwRkkwaFBGMTI4LUU?oc=5",
+   "title": "The Most Difficult States to Get a Mortgage in - Stacker",
+   "page_age": "2023-04-12"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMDlNa3dyUUhSb0publNiNUNuTW16VHp1NEVVbkxKNEE3aFRGNTdhZWxTcGpMQjFwajRUc28xNGs2RjVNekxJZUdzbm96VUhsQWJNSWNEWlJrS3BSQmJfT3l3eExNR0k1SWtubE9rUm9TaE1HMWZYWkN0TTZkREZfMDFUQ05SejV5UnB3cTFPV1R2WV9XSWl0UkgyWU91VDlELXZaUHJzZDQ?oc=5",
+   "title": "Weel launches accounts payable tool to streamline workflows - Accounting Times",
+   "page_age": "2025-06-09"
+  },
+  {
+   "url": "https://www.firstpost.com/tech/canva-layoffs-is-the-company-preparing-to-cut-jobs-again-in-november-14057316.html",
+   "title": "Canva layoffs: Is the company preparing to cut jobs again in November?",
+   "page_age": "2026-11-02"
+  },
+  {
+   "url": "https://finance.yahoo.com/technology/articles/canva-restructure-operations-affecting-22-173444903.html",
+   "title": "Canva to restructure operations, affecting 22% of workforce as growth slows",
+   "page_age": "2026-11-04"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMWJCY2RjRkVDVGVibndkYWhocVlIWDdLYVZKQ0VzbjZ5Y1BOSDFPaTJlQUU2Tmd0d2s2OWVmdW1Hd0RhQXZnSmRuSTFMakFSbkZfdjUyV0tyVDNwY2NNME1ycnlLdHg0Vk5uUDFZeWt1dW4zQ2xpcVNvZUs2MkMydEVtWGxjTTZGU0U3VTNqcmw2cDRjSUVsV25vVjlENmlTMVRhSDlYM2EtVEtaLXlESVNzb2VWR1lRdnpnNUIzNVc5RXlpZ0o3RVV0Z3FhRU1reFJz?oc=5",
+   "title": "Billionaire Couple-Led Canva Plans Job Cuts As Part Of Business Overhaul Amid Slowdown - Forbes",
+   "page_age": "2026-11-04"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxON2xvLW4xZElZUEZTRllJcTdSUFJCUFJ5UnRNeXJZdzBkdzR0cE1JVDNkYW5QTWRobFFNZ2ZXemgzMjNrcER2eUFLOXpyX1ZDN0QtUkJjejVaRWg4NVlCejAxNjRTcXVmb3ZlOXNBZ3lRV2FmdE9VQmxCYW96cU1vZDB6OEl4SDhJVXNGeXhfakZ4WDNrMFpJMlY2aFBqYV92ZWtfdnhWUUtFQWhXbUcwaGszMkJkM3cybTRrRGFNTkdjUnhuWkMtMQ?oc=5",
+   "title": "Canva job cuts surface as staff fear wider restructure - Capital Brief",
+   "page_age": "2026-11-03"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUFZ5em1WNFlydGhHcE9nVk9hTU56ZkVud3FVYjBIYzAtbG52MGpZVzk4WVh5dnlaYjQ1RVFPcHJmZHQ2aHFmSWg0V1A5TEc4b3RWNGpqdWU0VkdDUW9ud0J4SGJtZHQ3bE9IS1dFTkZzbjVmYmJZVHZUTTVoc0hLYnhZMDdoQQ?oc=5",
+   "title": "Canva cuts 22% of workforce as growth slows and AI pressure builds - Yahoo Finance Australia",
+   "page_age": "2026-11-04"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdVpDdTQ4bmJiVUVKU2VTV1E5aDVib1hXa3cyVjVxTWduaFpFUmlkQmVVQWNjR1lXaDFoQml0Rlhzc3pBQ3VHa0xoanRnZm1TVDM3d3JYRkVSbVZkUm91aTdvR3NZVkRzaFY1MldsOG1WNnVFalNWY2F5WVJHalgyRGpjUDdyeEJ6X1RRUnJDcktyeDNmWW9KMm5kdW14bjVDMkpMZURjOA?oc=5",
+   "title": "Qantas to cut 850 Australian jobs and outsource work to India under AI-driven overhaul - The Guardian",
+   "page_age": "2026-11-09"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeHB2VURsR1ZYV2ZYRERQUkdlMVRXVXEtWTE2Qk9WdEF0TkhoMDFzNzI0bjR6MzN2eHVKX2ZuT0lONnhTelZMV0VoM0RCZ2NGSHg5VU9MZjFnTUpud1Z3ZDk4UzRhOHBFRXgzQzJsUUE1NEVqelhFZm1VODdDQkdnb0JMT2dQRlUzZUpsWGxvUXowSlQ5Mnd2UUVSYVFaQ1hJczYzSzEtdlo2bGdueTRPME5UVk93RGt3bEFwRU50dHBybmItWFpGMVd3?oc=5",
+   "title": "Canva layoffs in November? Company reportedly weighs job cuts or hiring freeze - People Matters - HR News",
+   "page_age": "2026-11-02"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTGUyVEcwQW1VT2FVMW9WVlV2cjdscUI1bTNzSmc5WXVuMVB6Yl9zZ0h3UWN2Z2dqalZYNzBvMDUtSE83VGtOWV9qRWNONGx1ajJHUk9TVlJ2aFF6WDE3Y0swR2NuNExneHBhak5HVnpRdjJFZEtaVzFENFEwSzQxS1MzWklRejFIeS1STmF3dWhoRGd5VWRJOHFnR3RfOW93UGJDX1JsY3FFa3BYN0hDR0VjXzRESG5pSi11dVlIcXBxODFvUXZqaGUyZ0RaMkJzcjJUM0pMTDQxc2dkZUVPRGtB?oc=5",
+   "title": "Canva steps up US public market preparations with IPO-focused hiring push - Capital Brief",
+   "page_age": "2026-09-07"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOXVsZlJvamVCcnhMbEdjTUJjS1FZa29acTdBS3d4Nkt3eWQ2VENQSVV1eWdTR2lOZnR5UGVJV2pYMUV6VlRyMU1ZWmxwZ3NrN2s1TjVYNlY5V1E2QXpHRHRoa0dYYkdsWklKd18yQTFRWnAzTE4wUzd0V2E0LU1lekRvaHRjQ2hoazZyTldKQWJLVnUtUllxUXBadlZhdzZY?oc=5",
+   "title": "Canva announces layoffs, job changes for about 22% of workforce - The Straits Times",
+   "page_age": "2026-11-04"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Nay1URkFWZERycHhFbnpFWUNUeFd5TmZURk9RYXZzRHBDbHJnUU5uYlVFVW9CNi1tckNtMUp0Ym1OUUhGLU8tTGNGMDZSWHpxLXpHRWYxNURaOXRWM1VWbXFUSQ?oc=5",
+   "title": "Canva Number of Employees 2026 | Employee Count & Headcount Data - Revelio Labs",
+   "page_age": "2026-06-05"
+  },
+  {
+   "url": "https://www.etnownews.com/trending-news/canva-layoffs-2026-1271-employees-lose-their-jobs-but-get-6-months-salary-free-macbooks-and-10000-to-start-their-own-business-article-156477622",
+   "title": "Canva Layoffs 2026: 1,271 employees lose their jobs, but get 6 months' salary, free MacBooks and $10,000 to start their own business",
+   "page_age": "2026-11-06"
+  },
+  {
+   "url": "https://www.moneycontrol.com/technology/canva-layoffs-2026-design-giant-cuts-1-271-jobs-reduces-22-of-workforce-amid-restructuring-article-14068684.html",
+   "title": "Canva layoffs 2026: Design giant cuts 1,271 jobs, reduces 22% of workforce amid restructuring",
+   "page_age": "2026-11-03"
+  },
+  {
+   "url": "https://indianexpress.com/article/technology/canva-lays-off-1271-employees-but-its-severance-package-is-getting-everyone-talking-10951362/",
+   "title": "6 months\u2019 salary, free MacBooks, and career support: Why Canva\u2019s layoffs stand out",
+   "page_age": "2026-11-04"
+  },
+  {
+   "url": "https://www.rswebsols.com/news/report-suggests-canvas-layoffs-in-2026-could-surpass-1271-initially-announced-job-cuts/",
+   "title": "Report Suggests Canva\u2019s Layoffs in 2026 Could Surpass 1,271 Initially Announced Job Cuts",
+   "page_age": "2026-11-23"
+  },
+  {
+   "url": "https://www.ibtimes.co.uk/canva-restructures-1271-employees-growth-slows-1830341",
+   "title": "Canva Layoffs 2026: 1,271 Employees Affected as Company Announces Major Restructuring Amid 'Hardest Year Yet'",
+   "page_age": "2026-11-05"
+  },
+  {
+   "url": "https://thenextweb.com/news/canva-restructure-1271-jobs-22-percent-layoffs",
+   "title": "Canva\u2019s first job cuts affect 22% of staff in its \u2018hardest moment\u2019",
+   "page_age": "2026-11-04"
+  },
+  {
+   "url": "https://www.thehindu.com/sci-tech/technology/canva-to-cut-about-22-of-staff-as-growth-slowdown-triggers-restructuring/article71663792.ece",
+   "title": "Canva to cut about 22% of staff as growth slowdown triggers restructuring",
+   "page_age": "2026-11-03"
+  }
+ ],
+ "logs": [
+  [
+   "Searching: \"Kelly Steckelberg\" Canva",
+   null
+  ],
+  [
+   "9 new results",
+   {
+    "urls": [
+     "https://www.theaustralian.com.au/business/technology/canva-poaches-zoom-cfo-kelly-steckelberg-to-take-company-public/news-story/2b72ee82cb12dd81578ceacca2f50a11",
+     "https://www.nbcnewyork.com/news/business/money-report/canva-hires-former-zoom-cfo-kelly-steckelberg-to-run-finance-ahead-of-expected-ipo/5996467/",
+     "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWWtvXzRXa21yRGYxVVFHS0pleUs1ZlJQNTNMZ0d6bnZyVGRwNzRGaElQY3NtWi1fMy1YdV9VenVhSWYwcU9fdERxRWNORlBRczF2OW1JMUZIU1ZYemY2OVZXcXFBZFN1TVJhZmlINWd6WWhCMnZqc2FvTG14dUM5Vm5HVUhKcGh6a19zTU9BLUFqWk91MnZzb2dIQVQwc1UyX1JXNzcyRElqYk8tRUttclRNNA?oc=5",
+     "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNlhwbUhBbUk0OWwwaXNfWUZKd0QzYkJUR2o1Yy1mUVZjUVBDdnZ1Z1RMRjVZQlVwd09hcXRidnRXcC1LZTZ2S3EtT01CdDA3ZjhGWnJtQ2d4NkVRWERFdER6S09PSnhGY2VtSWp0bTA1d1BLSjdTdlRBVjN2Q2tyNkVITmRQRlN1THBUMGx0ZVRobWpKalFIbEdObEFHbjIwN0dyY0FDUEZFaDBhV0VqWnFR?oc=5",
+     "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc3NtQk45Q0xvdUctVHpCTUFBTS1FZHd6MjY2MDN2NTA4enBycVhUVUlUbDlEZl9oR21yajJxNnNXb3Zmd0RyVmtRdk1paG1GeEdkUlZYdWFBVDhJNlQ1b2tTQ0haMnRXSXVjZ1lmZ0lQbC1FcUo0UFBJekRfTVN1SFlTWm02MWc?oc=5",
+     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSW9jaW5oSHdsSnI3UlM5VmpHSEJBMjZoY0czQ3RFLUdSZ2FubUlsM1lQWHZfZlNzeDNlajlxM2swRGFOeDVWdDVINURic3FrNVdwUjg3VHV2emNmOTBWU2JkVG5QTXN0ZDRGc3VkV0xGeDJGTzMwVWlLT012S3pMeDAwSDd3NlI4bFRJSnVXUkVCd2dCM3J4eERuV1UwckMwMEdQQ0NaWnpBT05NenNibUk3SFlOaEdmQkhaV3VUZGJlQQ?oc=5",
+     "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBNX0lISkhRRkdFWEI2alFYbUswVElTZXk5dWFxUWZORGNQOWhIa1VMU0JMclp3OHlfb2hrRVZaaG1RWm9SamdUOXBwSEpZT00?oc=5",
+     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObGhJQlBobGxQZk9ya3ZEUk5xOEhrbVZsM0F4N0tMcUQzMnE5MjdvOUtOZ0lRZjhMZUpQY25WZzFfcmZ4a0hId0hpMjJVVTFULXZSLVhIOFFOUl9OZ2xQaUcxSGQ2MzNWU3E2clRZZXBpbDJiczFKZGZmNkxhNWRXdmJZdC0wbVZkLS1wNUtmNk9hMjY2Q1JLMUFjYkwxajZ0QkxFYU55Y0tVVTBnWEZCMHVxRW0teGF0ZmJvOXF3ajLSAcYBQVVfeXFMUDhfZHREX2FQOE11TURubk1ZWHdQckJFU3hxaGlGMUN2blFUSUdHVkNBckJZWlVYUnJoMjlGcUE3bi1FUU9LQkxoLXlvRnlnTTJ1VUFSZ3dRamx6dWJhQVVnZXdiLVBPQWZuTHNOam5kTV9kWmxwRXgxM2VKWC1MV1dVUmZmZmVteS1HeDNQS0FYTm8tVG4teUZIQmEtdm1Tb3F6Yk9IaWJNOVMtRl8tOEJhTFN5V2lJMXp2NjdsZmEza2VkVGhn?oc=5",
+     "https://news.google.com/rss/articles/CBMivAFBVV95cUxNenRjNEdwWm9oeXhVNi11eGhSWGs5R0hrX3NsU3JldThLQzdDbVJ3cTZNSWoyZDlnd2loMDg2TzNEcDRqdV83MTRXV19DQmZfQy1yelRXQjVTQy16OWtfM1hxT29GbWthaHBHM2dRYkVJOUVETkxrT1ZrS3RYNmZuU0l0S3RQcE84UndGQkxxNnN0TTF0dy1VMi1Ud3FGbGdEbmF5S0o5YjFqaWliZERsc09iT0V2Q2tYQjFXVA?oc=5"
+    ]
+   }
+  ],
+  [
+   "Searching: Canva",
+   null
+  ],
+  [
+   "15 new results",
+   {
+    "urls": [
+     "https://finance.yahoo.com/technology/ai/articles/canva-layoffs-show-leaders-narrate-115513803.html",
+     "https://www.msn.com/en-in/news/other/canva-fires-1271-employees-in-biggest-ever-restructuring-offers-six-months-salary-free-macbooks-and-linkedin-premium/ar-AA2gKCSf",
+     "https://www.msn.com/en-in/news/other/canva-announces-layoffs-after-hardest-year-over-1200-employees-to-face-job-cuts-or-relocation/ar-AA2gHFfj",
+     "https://www.news18.com/world/six-months-salary-macbook-and-more-why-canva-ceo-has-drawn-praise-for-layoffs-ws-lrt-10415046.html",
+     "https://www.zeebiz.com/trending/news-canva-layoff-from-free-macbooks-to-linkedin-premium-to-6-months-salary-and-more-for-terminated-employees-405179",
+     "https://www.indiatvnews.com/technology/news/canva-lays-off-1271-employees-and-cuts-22-per-cent-workforce-in-major-restructuring-2026-11-05-1058720",
+     "https://www.financialexpress.com/life/technology/canva-makes-mcp-generally-available-to-developers-what-it-means-for-you/4392768/",
+     "https://www.news9live.com/technology/artificial-intelligence/cyber-monday-ai-deals-2026-ai-subscription-discounts-offers-3028916",
+     "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcE4xZV9mX2VDUGs5LVlMbWtKRjVocGl0NlJzaXhKTlJJLXdfeHlVQnN1MXBsRXdvZldTTnRwc0FCLUVfQ3Vra0ZGZ0hMbWRyQXdQY0JPdmk4N05hVTVZSmtaYkRSQm1LZnU1a0k0UVM4ZFBTN3JXSXY0NHBENXphaTdrWjE2U3lfeV9kQ0QzTXFyZw?oc=5",
+     "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWGRocGEwcllhcnV1Q1lKc1RmVG90dG1tUERrSFhOcWhmZEJFR1VlSGdqdWZpU09ZR2F2MW1tTnplcTN2aDBsRkpmLV96WklwNWxqSzVOYlB5LTR0WmFSVGlKSnF0TVU4WDlCaG1FaXRvY0k3MW9kWkdiUlRMdlFWWFNLMkpJMDB5LXV5TjVwT3NxQ05rbVlBTA?oc=5",
+     "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeGcxQ1Fla1pwMXRXbmxFT1Y1TmRvMVhFQ0taX1NJZW9zOVhjZDVDYWkwbl9KZXRxN0JSNEI3Njl1LU9EQTNzRjIyaG5MXzg5QWktUlEyNzlJNklLTms5dDlmc3B5WFJCa0gwX3dnM3A4SUdubnItVEt6dTlIamZjS0FCSk1ZQ3dsYzQyTklLYThueWg3RzJxeE8xTjNCaU4xdGh3QS16N0t6TXNrLWxObWFKaw?oc=5",
+     "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSDlXYW5NNHBHWGwxZ1h2U3ktN1g4RTlLaWJMaWRuMnJtYW91QlJ6OC1yeEdLRGtoeVI4OXBSRXAxRTZTVmlTeGZEcWo1SHlVREZTZjJ0YTBrUHZGbEZQZm9tMmY1Y0VTUlQ5THFKanpKOFozMTNHTkdyTEtXMTdob3F4VTlwaXFWN3Nkb2N1UQ?oc=5",
+     "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeFJvNmdhVUZrdk9SMTlDTDF4a24xMkplQVhOZGF0cnRnYXJRS0lpaG80M2plVjZjOWJIRTNEZG9rZVdPUmt5UnVkYzlpZ3NFRDNoRTBfNVE2cUE3eTUxVzlUazlvUTdxNlZRcGJUS2NTT1Q5R0RDb3BncFh5aWE1X3o4a0lvemRSUnNMd0RpejA?oc=5",
+     "https://news.google.com/rss/articles/CBMi4gJBVV95cUxOblhPdHNseXdVSEZEZFJBcUJBNS1aVEprajFXaGNORnRGcUY3ZGJ2NTJvdFNzU1JhLW9xei1fSmhQWUxDRXBmWTc3UU1RZ3c3SnZ6ZGIzZTdiYmgwZXFNNVNaWGJTcG9nX01XTjZqak1iQU9tRFRIODJlQ296R1M1NHhreUNHcWdMaV9UQnpGX3U1eFVfMmNqYlYybGVSSUhKUjQxXzRhcG9tVjFFZ1Vwbkp0QTRXdlFwQVhnNENFUjZHV2NBWTJKMnpOazR5NVlzVTc5ZmNsbjFQYnRmcmVtOWx4RUtJdnBxS013YkJkdEN2ZUVOY3pDZ2d0YzBRNkdsUWt5N0pfbzZmWjl4NVk2OUFFV0FtTWg3Unh3WWpLcUJTNDBodGVyemhLY2VXT2NhVmJQclZpSEVUSzdQd1o4ZVhQMGx5MnVmRkhmY2NkYk1DemdHS2JtSFJjVkF5UFNrVmc?oc=5",
+     "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYSTR5Mzc3akc3eDlncXZjaVY2Q3BCbUhvTy1QRm03TVIwbFd6ZjV3bXhlejZwaWVTOGpCaDM2Q2pIVlpXUFlsdGhwUmFXV21VMURTM2x0bzdBckE?oc=5"
+    ]
+   }
+  ],
+  [
+   "Searching: Canva funding expansion acquisitions 2026",
+   null
+  ],
+  [
+   "0 new results",
+   {
+    "urls": []
+   }
+  ],
+  [
+   "Searching: \"Kelly Steckelberg\" CFO",
+   null
+  ],
+  [
+   "7 new results",
+   {
+    "urls": [
+     "https://www.bloomberg.com/news/videos/2023-11-21/zoom-cfo-on-expanding-the-platform-ai-tools-video",
+     "https://www.bizjournals.com/phoenix/bizwomen/news/latest-news/2023/10/highest-paid-women-executives-bay-area.html",
+     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRkZkd1lRekFZNTFVV0FSS2lIWDVPelhHTVBYNXVCS3B2dVl2U3ZhU3NtRUcwczROSG95TzFaTklvaUg1cjdSNUxBOFRZOEU3OFZQZ1BzdmVDS0UxdVRwaFRoU1F1eFNQMTZ2RFkxRHpxTWYxVHk3OXY1YlZvYXBWaHA4RXRVLV9lOUZVdi1VbUNNVnJoZGpWalB1aFFyWHZ1Tkx0VW5DVk0wSVd3VGVYNnFmUHNUUVVZNVZuRE1sb1hkUQ?oc=5",
+     "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYW51UGtBNVNwNVVhRlgzUE5ncWg0VkRXRnFGV2h0bnBlX1VUWG1WMmV3bkh3czRGWjlnRmpkRjNNSFZweGZzWDVKOGdoM2FaclN4dnZXdnh4RXVTazBWZkFTem9ZWGh2dTRGajdNSVpadnZjRDJDaHlKeFNadExsY2ItQy14MVJVd0l3ME1YWkx5LU5YS1cxLVBPTdIBoAFBVV95cUxQRElJOC0xUjBRbFpIUWVVMlVPTFBlc21CYk9BZFNJMnpsMFo3LTZSYURWaXVtTzJOOE5rNm10QlZLZDN6eXJwR29PbzRHbkJlV0ZaSm1IZXhLVkc3YkRIOHl1M0FiT1RwOFlBSjBIbjV1ejRzMndZRTNoSzVValVxYnh6VnNheHNVWTRaRm85VF9iaWdxLXpVWk5SVVZoVzNC?oc=5",
+     "https://news.google.com/rss/articles/CBMipgFBVV95cUxON3k1U3cxZEV2bG90SGFFNnFTT20tZWowOXR3alhidU83TllNbVJoSkp2d05CUThWLVVDM1BEck16bTZ3Zk8wQ0JZekI4dDdyTHBwU0NWS3Fya0tfMHBrbm1RZ3hJVVc5OTZFNXByUkpnUElxUmR6QzNvcmxIdWF1QTB5eWJhSVhDa3ZMMDlWbkJFTmZGYS1VVU9qT2tDYVFzaDFMX3FB?oc=5",
+     "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1vZWxmVDlSQUtVX3lLYVB0bG1TRjR4UjlEclpfUU80cGRaSGVHdUljSGV5M1ZYOF91SmlsX21WbHhrUEtkekx0aUlILWJ6Y2ZuQzVSRUtYX3AxdU1sb3c?oc=5",
+     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbmJWMEhHQ0ZLSXpFSWo2Tk5hd1hhSjZ5NG91d2RnamF5bldzNU9VLVRQSGhSUTJpbWtoUm1RNjRoWHU0U0NqZDBNdmtiNXRhTXQ3ejBqOGM0WnRTc2VKT1Vjel82UVhzWHhySC0xYWNBZlNORmNHdVdwdzJYMndWMzIwQktKc09VVzZ2XzE0UlJCSTF5WjZHMWlqem5jUjZjSHA5bERkLWh3QTRxWHBMMGpqWEhWY0dkQ2tlb2lxQjZZZw?oc=5"
+    ]
+   }
+  ],
+  [
+   "Searching: Canva finance automation accounts payable",
+   null
+  ],
+  [
+   "6 new results",
+   {
+    "urls": [
+     "https://www.aol.com/articles/biggest-accounts-payable-automation-challenges-153007000.html",
+     "https://www.dqindia.com/opinion/improving-efficiency-and-supplier-relations-through-accounts-payable-automation-11033269",
+     "https://cxotoday.com/media-coverage/cygnet-one-launches-agentic-ai-platform-for-accounts-payable/",
+     "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcnQyX0VSTExZRGlDNlAxMnJvczQ0X2x2dy1keUNzbTBOUE9Uc0lKVy1QQVVPdVZPVlNmS3JYRXRLdEFCejlDSldmdExJQ3ZQX0tKVlF3aTJsUlVFV3BrMXB2Z0c3ampQTnRuRlcxUGFJUVNQMXBrMmRvczZicm5pelJDQ3VfVGZsMzFfdGZqakdWSVNMTk11NjU4N3VsU3BJd09KZQ?oc=5",
+     "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YdGNEbWJ4YUxXcVRBSm9KZlVhZTQ4Q0ZraTR3RlViUzM3N0c3UUpHSEtXYldEYVQ2d21VYWMtSHhMTHJ3QngwZGlrNEQxaHg5aVFMbFc1dWVQWV9UbENqbnpZamw1Rmo4Y3pKM0ZFSS1TVnVwRkkwaFBGMTI4LUU?oc=5",
+     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMDlNa3dyUUhSb0publNiNUNuTW16VHp1NEVVbkxKNEE3aFRGNTdhZWxTcGpMQjFwajRUc28xNGs2RjVNekxJZUdzbm96VUhsQWJNSWNEWlJrS3BSQmJfT3l3eExNR0k1SWtubE9rUm9TaE1HMWZYWkN0TTZkREZfMDFUQ05SejV5UnB3cTFPV1R2WV9XSWl0UkgyWU91VDlELXZaUHJzZDQ?oc=5"
+    ]
+   }
+  ],
+  [
+   "Searching: Canva hiring finance operations",
+   null
+  ],
+  [
+   "10 new results",
+   {
+    "urls": [
+     "https://www.firstpost.com/tech/canva-layoffs-is-the-company-preparing-to-cut-jobs-again-in-november-14057316.html",
+     "https://finance.yahoo.com/technology/articles/canva-restructure-operations-affecting-22-173444903.html",
+     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMWJCY2RjRkVDVGVibndkYWhocVlIWDdLYVZKQ0VzbjZ5Y1BOSDFPaTJlQUU2Tmd0d2s2OWVmdW1Hd0RhQXZnSmRuSTFMakFSbkZfdjUyV0tyVDNwY2NNME1ycnlLdHg0Vk5uUDFZeWt1dW4zQ2xpcVNvZUs2MkMydEVtWGxjTTZGU0U3VTNqcmw2cDRjSUVsV25vVjlENmlTMVRhSDlYM2EtVEtaLXlESVNzb2VWR1lRdnpnNUIzNVc5RXlpZ0o3RVV0Z3FhRU1reFJz?oc=5",
+     "https://news.google.com/rss/articles/CBMiyAFBVV95cUxON2xvLW4xZElZUEZTRllJcTdSUFJCUFJ5UnRNeXJZdzBkdzR0cE1JVDNkYW5QTWRobFFNZ2ZXemgzMjNrcER2eUFLOXpyX1ZDN0QtUkJjejVaRWg4NVlCejAxNjRTcXVmb3ZlOXNBZ3lRV2FmdE9VQmxCYW96cU1vZDB6OEl4SDhJVXNGeXhfakZ4WDNrMFpJMlY2aFBqYV92ZWtfdnhWUUtFQWhXbUcwaGszMkJkM3cybTRrRGFNTkdjUnhuWkMtMQ?oc=5",
+     "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUFZ5em1WNFlydGhHcE9nVk9hTU56ZkVud3FVYjBIYzAtbG52MGpZVzk4WVh5dnlaYjQ1RVFPcHJmZHQ2aHFmSWg0V1A5TEc4b3RWNGpqdWU0VkdDUW9ud0J4SGJtZHQ3bE9IS1dFTkZzbjVmYmJZVHZUTTVoc0hLYnhZMDdoQQ?oc=5",
+     "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdVpDdTQ4bmJiVUVKU2VTV1E5aDVib1hXa3cyVjVxTWduaFpFUmlkQmVVQWNjR1lXaDFoQml0Rlhzc3pBQ3VHa0xoanRnZm1TVDM3d3JYRkVSbVZkUm91aTdvR3NZVkRzaFY1MldsOG1WNnVFalNWY2F5WVJHalgyRGpjUDdyeEJ6X1RRUnJDcktyeDNmWW9KMm5kdW14bjVDMkpMZURjOA?oc=5",
+     "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeHB2VURsR1ZYV2ZYRERQUkdlMVRXVXEtWTE2Qk9WdEF0TkhoMDFzNzI0bjR6MzN2eHVKX2ZuT0lONnhTelZMV0VoM0RCZ2NGSHg5VU9MZjFnTUpud1Z3ZDk4UzRhOHBFRXgzQzJsUUE1NEVqelhFZm1VODdDQkdnb0JMT2dQRlUzZUpsWGxvUXowSlQ5Mnd2UUVSYVFaQ1hJczYzSzEtdlo2bGdueTRPME5UVk93RGt3bEFwRU50dHBybmItWFpGMVd3?oc=5",
+     "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTGUyVEcwQW1VT2FVMW9WVlV2cjdscUI1bTNzSmc5WXVuMVB6Yl9zZ0h3UWN2Z2dqalZYNzBvMDUtSE83VGtOWV9qRWNONGx1ajJHUk9TVlJ2aFF6WDE3Y0swR2NuNExneHBhak5HVnpRdjJFZEtaVzFENFEwSzQxS1MzWklRejFIeS1STmF3dWhoRGd5VWRJOHFnR3RfOW93UGJDX1JsY3FFa3BYN0hDR0VjXzRESG5pSi11dVlIcXBxODFvUXZqaGUyZ0RaMkJzcjJUM0pMTDQxc2dkZUVPRGtB?oc=5",
+     "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOXVsZlJvamVCcnhMbEdjTUJjS1FZa29acTdBS3d4Nkt3eWQ2VENQSVV1eWdTR2lOZnR5UGVJV2pYMUV6VlRyMU1ZWmxwZ3NrN2s1TjVYNlY5V1E2QXpHRHRoa0dYYkdsWklKd18yQTFRWnAzTE4wUzd0V2E0LU1lekRvaHRjQ2hoazZyTldKQWJLVnUtUllxUXBadlZhdzZY?oc=5",
+     "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Nay1URkFWZERycHhFbnpFWUNUeFd5TmZURk9RYXZzRHBDbHJnUU5uYlVFVW9CNi1tckNtMUp0Ym1OUUhGLU8tTGNGMDZSWHpxLXpHRWYxNURaOXRWM1VWbXFUSQ?oc=5"
+    ]
+   }
+  ],
+  [
+   "Searching: Canva earnings growth 2026",
+   null
+  ],
+  [
+   "7 new results",
+   {
+    "urls": [
+     "https://www.etnownews.com/trending-news/canva-layoffs-2026-1271-employees-lose-their-jobs-but-get-6-months-salary-free-macbooks-and-10000-to-start-their-own-business-article-156477622",
+     "https://www.moneycontrol.com/technology/canva-layoffs-2026-design-giant-cuts-1-271-jobs-reduces-22-of-workforce-amid-restructuring-article-14068684.html",
+     "https://indianexpress.com/article/technology/canva-lays-off-1271-employees-but-its-severance-package-is-getting-everyone-talking-10951362/",
+     "https://www.rswebsols.com/news/report-suggests-canvas-layoffs-in-2026-could-surpass-1271-initially-announced-job-cuts/",
+     "https://www.ibtimes.co.uk/canva-restructures-1271-employees-growth-slows-1830341",
+     "https://thenextweb.com/news/canva-restructure-1271-jobs-22-percent-layoffs",
+     "https://www.thehindu.com/sci-tech/technology/canva-to-cut-about-22-of-staff-as-growth-slowdown-triggers-restructuring/article71663792.ece"
+    ]
+   }
+  ],
+  [
+   "Research done \u2014 54 unique sources. Extracting structure\u2026",
+   null
+  ]
+ ]
+}

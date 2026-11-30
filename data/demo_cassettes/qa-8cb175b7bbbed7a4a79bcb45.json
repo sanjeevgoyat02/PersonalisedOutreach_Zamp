@@ -1,0 +1,12 @@
+{
+ "result": {
+  "genericness": 3,
+  "unsupported_claims": [
+   "invoice handling usually scales faster than headcount",
+   "Manual tasks like PO matching and exception handling end up slowing down the month-end close"
+  ],
+  "sensitive_mentions": [],
+  "tone_issues": [],
+  "suggestion": "Tie the signal about the internal promotion directly to Josh's role as Senior Accounting Manager to make the personalization feel less like a formulaic pivot."
+ }
+}

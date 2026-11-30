@@ -1,0 +1,26 @@
+{
+ "result": {
+  "primary": {
+   "signal_ids": [
+    "s1"
+   ],
+   "angle": "Atlas just closed its $6 million seed round, which typically means transaction volume and vendor count are about to scale sharply.",
+   "why_it_matters": "As CFO, David is on the hook for keeping finance operations lean without bottlenecking growth or adding headcount to the AP team just to process more invoices.",
+   "bridge_to_offer": "Curious how you're thinking about scaling AP capacity at Atlas without adding manual headcount as transaction volume ramps up?",
+   "personalisation_level": "company",
+   "confidence": 0.85
+  },
+  "alternatives": [
+   {
+    "signal_ids": [
+     "s1"
+    ],
+    "angle": "Post-seed funding focus usually shifts to operational efficiency and preparing systems for scale.",
+    "why_it_matters": "Month-end close speed and invoice backlog often become immediate pain points when a company accelerates hiring and vendor onboarding after a new funding round.",
+    "bridge_to_offer": "Are invoice processing bottlenecks starting to impact your month-end close timeline yet?",
+    "personalisation_level": "company",
+    "confidence": 0.7
+   }
+  ]
+ }
+}

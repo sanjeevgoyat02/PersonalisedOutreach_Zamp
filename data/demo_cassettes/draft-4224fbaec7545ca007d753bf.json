@@ -1,0 +1,12 @@
+{
+ "result": {
+  "subject_lines": [
+   "scaling ap at summit",
+   "invoice volume and headcount at summit",
+   "ap processing at summit"
+  ],
+  "body": "Hi Michael,\n\nAs CFO, you're likely managing how invoice volume scales faster than headcount, which often puts pressure on month-end close speed and operational costs.\n\nAt Ledgerline, we build AI agents that take invoices from inbox to ERP\u2014handling capture, PO matching, approvals and exceptions\u2014so AP teams scale without adding headcount.\n\nWe work with teams running NetSuite, SAP, Oracle, and Dynamics to cut manual extraction and coding without a rip-and-replace.\n\nOpen to a 15-minute comparison of notes on how you're handling invoice processing exceptions as transaction volume grows at Summit?\n\nJordan Reyes\nAccount Executive, Ledgerline",
+  "claims": [],
+  "rep_notes": null
+ }
+}

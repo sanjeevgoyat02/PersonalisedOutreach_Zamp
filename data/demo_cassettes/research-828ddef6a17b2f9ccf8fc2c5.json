@@ -1,0 +1,439 @@
+{
+ "result": {
+  "signals": [
+   {
+    "type": "leadership_change",
+    "level": "person",
+    "summary": "Max Chan has been appointed as the Chief Financial Officer of Suncor Energy, effective January 4, 2027.",
+    "evidence_quote": "Suncor Energy Inc. Appoints Max Chan as Chief Financial Officer",
+    "source_url": "https://www.marketscreener.com/news/suncor-energy-inc-appoints-max-chan-as-chief-financial-officer-effective-january-4-2027-ce7851dade8eff20",
+    "source_title": "Suncor Energy Inc. Appoints Max Chan as Chief Financial Officer, Effective January 4, 2027",
+    "published_date": "2026-11-23"
+   },
+   {
+    "type": "earnings",
+    "level": "company",
+    "summary": "Suncor Energy reported record third-quarter adjusted funds from operations of $6.7 billion and free funds flow of $5.2 billion in 2026.",
+    "evidence_quote": "record third-quarter adjusted funds from operations of $6.7 billion",
+    "source_url": "https://finance.yahoo.com/energy/articles/suncor-energy-su-said-q3-001409683.html",
+    "source_title": "What Suncor Energy (SU) Said on Its Q3 Earnings Call",
+    "published_date": "2026-11-07"
+   },
+   {
+    "type": "partnership",
+    "level": "company",
+    "summary": "Suncor Energy made a $25 million donation to the Northern Alberta Institute of Technology to expand skilled trades education.",
+    "evidence_quote": "committing $25 million to the Northern Alberta Institute of Technology",
+    "source_url": "https://www.play1037.ca/2026/11/27/suncor-makes-record-25m-donation-to-nait-for-skilled-trades-training/",
+    "source_title": "Suncor makes record $25M donation to NAIT for skilled trades training",
+    "published_date": "2026-11-26"
+   },
+   {
+    "type": "expansion",
+    "level": "company",
+    "summary": "Ithaca Energy agreed to buy Suncor Energy's stakes in oil projects offshore Newfoundland and Labrador for up to $1.11 billion.",
+    "evidence_quote": "Ithaca Energy agreed to buy Suncor Energy's stakes",
+    "source_url": "https://www.rigzone.com/news/suncor_sells_assets_off_canadian_east_coast_to_ithaca-05-oct-2026-184771-article/",
+    "source_title": "Suncor Sells Assets off Canadian East Coast to Ithaca",
+    "published_date": "2026-10-05"
+   }
+  ],
+  "research_notes": "Max Chan transitions from Enbridge to Suncor Energy to take over the CFO role ahead of a 2027 CEO transition."
+ },
+ "sources": [
+  {
+   "url": "https://uk.finance.yahoo.com/news/suncor-energy-tsx-su-names-161047829.html",
+   "title": "Suncor Energy (TSX:SU) Names Max Chan As Chief Financial Officer Starting January 2027",
+   "page_age": "2026-11-27"
+  },
+  {
+   "url": "https://www.marketscreener.com/news/suncor-energy-inc-appoints-max-chan-as-chief-financial-officer-effective-january-4-2027-ce7851dade8eff20",
+   "title": "Suncor Energy Inc. Appoints Max Chan as Chief Financial Officer, Effective January 4, 2027",
+   "page_age": "2026-11-23"
+  },
+  {
+   "url": "https://www.msn.com/en-us/news/other/suncor-names-enbridge-veteran-max-chan-cfo-ahead-of-ceo-transition/ar-AA2i51uu",
+   "title": "Suncor names Enbridge veteran Max Chan CFO ahead of CEO transition",
+   "page_age": "2026-11-23"
+  },
+  {
+   "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/suncor-energy-stock-max-chan-named-cfo-effective-january-4/70564539",
+   "title": "Suncor Energy stock: Max Chan named CFO effective January 4",
+   "page_age": "2026-11-28"
+  },
+  {
+   "url": "https://energynews.pro/en/suncor-names-enbridges-max-chan-chief-financial-officer-ahead-of-rich-kruger-succession",
+   "title": "Suncor Names Enbridge's Max Chan Chief Financial Officer Ahead of Rich Kruger Succession",
+   "page_age": "2026-11-24"
+  },
+  {
+   "url": "https://boereport.com/2026/11/23/suncor-energy-announces-appointment-of-chief-financial-officer/",
+   "title": "Suncor Energy announces appointment of Chief Financial Officer",
+   "page_age": "2026-11-23"
+  },
+  {
+   "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/suncor-energy-stock-max-chan-named-chief-financial-officer/70553925",
+   "title": "Suncor Energy stock: Max Chan named chief financial officer",
+   "page_age": "2026-11-25"
+  },
+  {
+   "url": "https://www.reuters.com/business/energy/suncor-energy-names-max-chan-chief-financial-officer-2026-11-23/",
+   "title": "Suncor appoints Enbridge executive Max Chan as CFO",
+   "page_age": "2026-11-23"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTi05Tk9ZYzBwQ1d4RHV1Wm1RZ3pqZ3RadXlMc1VpWUcwaGo3aURka2Nmd0ttZXk1ODFWWm5sNXNxWnMyWThIV0k2OUVPRHNPcnFnRkh1eVJVLVhDZGFRUlYtTzRrWXh6SnRWV3pRTXYwOHBEQXdnc3hiUHVacUNZY2J3dEZJNW9NSm9lUXIzTjhWdw?oc=5",
+   "title": "Suncor names former Enbridge executive Max Chan CFO - Drilling Contractor",
+   "page_age": "2026-11-24"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORW5pX21iSGZxM0x3U2VzaG1LZmdvUUczMUp5SHEySmZWUkpvYjJIMHliQTgtS21NVGJNOGhZdG5ZNTI4Tkx2UTZXMFpQSExjOUdGQ3ZENTN0UW1ZZGgySzl2SVZVYmQ5aV9sSGdwNUF5R1JVcndMX0VoYm9rdXMwRWZTY1JPal91Rmc5WFVVQmFhN2d6REZibG05ankySmZFeERzRkxJSmloRmV3RU80cENB?oc=5",
+   "title": "Suncor Energy names Max Chan as chief financial officer - Investing.com",
+   "page_age": "2026-11-23"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWEJmZkI3QlJ5ZGxKMzFtZUNvOGZNQXplT2lwUDRJbGlUSlR2elRwQnViZS10ZENtM05yLVh2eUNlTDJWSVA2MEk2RXhsWWZNdjJSX2c0N21SYjJjTUZacG1uckpJLVpxSTJ2cUlnbUZoaUNQNWVOLU56N0pBcjhSTnc4MA?oc=5",
+   "title": "Energy Executive Appointments in November 2026 - Energy Digital",
+   "page_age": "2026-11-25"
+  },
+  {
+   "url": "https://www.qcintel.com/article/suncor-shuts-process-unit-at-sarnia-refinery-78458.html",
+   "title": "Suncor shuts process unit at Sarnia refinery",
+   "page_age": "2026-11-12"
+  },
+  {
+   "url": "https://energiesmedia.com/suncor-energy-q3-results-report/",
+   "title": "Suncor Energy schedules Q3 2026 financial results release for November 3 with analyst webcast the following day",
+   "page_age": "2026-10-26"
+  },
+  {
+   "url": "https://www.msn.com/en-us/money/other/suncor-s-record-q3-cash-flow-fuels-optimism-is-the-stock-a-buy-now/ar-AA2i3b0K",
+   "title": "Suncor's record Q3 cash flow fuels optimism: Is the stock a buy now?",
+   "page_age": "2026-11-23"
+  },
+  {
+   "url": "https://www.play1037.ca/2026/11/27/suncor-makes-record-25m-donation-to-nait-for-skilled-trades-training/",
+   "title": "Suncor makes record $25M donation to NAIT for skilled trades training",
+   "page_age": "2026-11-26"
+  },
+  {
+   "url": "https://finance.yahoo.com/energy/articles/suncor-energy-su-said-q3-001409683.html",
+   "title": "What Suncor Energy (SU) Said on Its Q3 Earnings Call",
+   "page_age": "2026-11-07"
+  },
+  {
+   "url": "https://www.forbes.com/sites/greatspeculations/2025/07/23/suncor-energy-from-sand-to-profits/",
+   "title": "Suncor Energy: From Sand To Profits",
+   "page_age": "2025-07-23"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQXY5R1RhUFVkb25ORTZzcm95ZlFDeFF2NlZKVWhLMFJHRTdoa3NsYTR0XzlvUU1CSFdibDNuMUZzMUVXWWVtUTNtQm9QNHFMVWcyOXJBUmV1S3lVcWd1VVRxMWp4VFAyYTVkZDA5cmpjNmhidzZMS1I4X2RPMWV2QVU0VF9vN3dYdXRCMFV1Q3lwd2NXVGdJcnFya0ZrNTQ?oc=5",
+   "title": "Should Value Investors Buy Suncor Energy (SU) Stock? - Yahoo Finance",
+   "page_age": "2026-11-27"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE82TzdZN29wY3JmWnZHV0lhU3JRWk5BUlB4UDRIM3pfZHU3WThwYkNxdW1VcWNoSkMyU0lVSnVCck9NQm0wakxIeVRJenRfQzdsVUtBdzRDb2t3UHFFUkhWQTRRM2pndjdYbHpDMnZyT19fZTZCTWF0Vw?oc=5",
+   "title": "Suncor gifts $25M to NAIT, supporting new training facility - Edmonton Journal",
+   "page_age": "2026-11-25"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWmtnVk9JWDNFVTk4R0hJSUdXZ1pwMlR3YVRmYWt4YXZzeGk5Z21RaGRUQjN0aUxJTFNzZFdZYVFNVzJVT2JDdDcyQ0xXSVlSV3N3bzM4Vm9Vc0diOG5GUGhZTl9qamdjN1pVWUJVWjZvZEtIQklJREEyWTFzOFRaa0cxVnZBZVRLQ29wSlZJWWVieDY2NzN3eExtY0NvMXZES0R5Ty1CbDk?oc=5",
+   "title": "Suncor Energy tops profit estimates on higher oil prices, margins - Reuters",
+   "page_age": "2026-11-03"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTVN4THc5SFk2WGN2cExLLTNDdmxRaWYwbDhIMmxSaWhEWTlZWTBXWmNzM1ZCcUFTcmlndzVWUXUtTnhWa3NfRC1NdGdERTBaOU1LRzNhRjNkUi04eklXNFJObmJFT1RkX1ZTTGZsOUg4dU55QXNaYlEyQWVlVDZrWmxRLXdCa01sWUlj?oc=5",
+   "title": "Suncor Energy (TSX:SU) Names Max Chan As Chief Financial Officer Starting January 2027 - Yahoo Finance",
+   "page_age": "2026-11-27"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTlA2MkRtdXZuOHk5SFhYSV9OXy1NaklWSGVDYWFnd3Zjb0RkTTZGMGNzMlROUTRrVjVBU09WU2hPYXBpandrQXl3VTVYU1UyRHp5OWdPTV9rTVI3WW1zX2FqMGU4STdJdE9NWS1XM2wwN3pKa2tJRFBVYzhSWm9IX3V3OVZJX3F5cGR1ZXFmOTZja1hERWlZNDYtZWlRekhaS3NQSzE2Zw?oc=5",
+   "title": "Suncor appoints Enbridge executive Max Chan as CFO - Reuters",
+   "page_age": "2026-11-23"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRURycGZvSGRUTkp4LUhkdkVYM0RNSkZnc0dwZzRLTUtxRmVTdEhLYlVqTTBRbldGbFZPWE8zckFjemFPaE5TTEwzX1VUSlZXWnRCYV9qckVNWUxaRW5CRlFzbXVPOFdTYy1fcHZBMGc4Skk2YklscDQxZktGYmFJZkk3QVdKRUVsOEo1V2M5cm1FRVJwU3NtQkI1czhpOHZnWGNLTTQ3NFdCdDZ3QVA0d3BIXzhwcTAwYUE?oc=5",
+   "title": "Suncor Energy Inc. stock rises Wednesday, outperforms market - MarketWatch",
+   "page_age": "2026-11-25"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUWpjYWpaXzBsUjVvajJyV0pKcnFNMjFBaThsNzN1Y2JudDhPSkpxR25Mcm5wbkV3TDk1bU5ybjRyNnNReHgzVHlvM0UyTW5UdkgwU3ZMY0RTdU42aGlLa1hBNzFfbVM0SjBYX1kwX0NpY2hDczZiQmdNSXVyN0JDbDd6YnhQYmo5QUxr?oc=5",
+   "title": "Will Suncor Energy stock maintain its neutral trend amid resistance at C$92.13? - Traders Union",
+   "page_age": "2026-11-25"
+  },
+  {
+   "url": "https://www.ainvest.com/news/suncor-ran-42-80-52-weeks-cfo-inherits-63-version-2611/",
+   "title": "Suncor Ran From $42 to $80 in 52 Weeks. Its New CFO Inherits the $63 Version.",
+   "page_age": "2026-11-23"
+  },
+  {
+   "url": "https://drillingcontractor.org/suncor-names-former-enbridge-executive-max-chan-cfo-81243",
+   "title": "Suncor names former Enbridge executive Max Chan CFO",
+   "page_age": "2026-11-24"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRzljR21qNVp4c1F5REEtTjctbk55dk9UZkZzel9WWkRqazBjdXJpczQ0MDVWSnkxSVlreVdFV0RfR2lmVF9MSm4waHVFMHpCWjFnSl95TkVDai1fcnB5WFNDTWt6VWl3RkNRSzBsN0c1d3Zzbl9CWUs2c2diLU0tcGlDd3NFRjRGdWZJWFF3?oc=5",
+   "title": "Suncor appoints Max Chan as new CFO ahead of 2027 leadership transition - CCentral",
+   "page_age": "2026-11-23"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/investing/markets/stocks/SU-T/pressreleases/8632313/suncor-energy-reports-third-quarter-2026-results/",
+   "title": "Suncor Energy reports third quarter 2026 results",
+   "page_age": "2026-11-03"
+  },
+  {
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-11/70025103-suncor-energy-inc-suncor-energy-reports-third-quarter-2026-results-296.htm",
+   "title": "Suncor Energy Inc.: Suncor Energy reports third quarter 2026 results",
+   "page_age": "2026-03-11"
+  },
+  {
+   "url": "https://finance.yahoo.com/energy/articles/suncor-energy-su-q3-2026-214925017.html",
+   "title": "Suncor Energy (SU) Q3 2026 Earnings Call Transcript",
+   "page_age": "2026-11-04"
+  },
+  {
+   "url": "https://www.msn.com/en-us/money/other/suncor-energy-su-q3-earnings-and-revenues-surpass-estimates/ar-AA2gHdNk",
+   "title": "Suncor Energy (SU) Q3 earnings and revenues surpass estimates",
+   "page_age": "2026-11-03"
+  },
+  {
+   "url": "https://energynow.ca/2026/11/shareholder-priority-canadas-energy-giants-prioritize-shareholder-returns-as-canadian-natural-suncor-and-tourmaline-report-strong-q3-results/",
+   "title": "SHAREHOLDER PRIORITY: Canada\u2019s Energy Giants Prioritize Shareholder Returns as Canadian Natural, Suncor and Tourmaline Report Strong Q3 Results",
+   "page_age": "2026-11-07"
+  },
+  {
+   "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/suncor-energy-stock-heads-into-q3-results-and-november-4-webcast/70450853",
+   "title": "Suncor Energy stock heads into Q3 results and November 4 webcast",
+   "page_age": "2026-11-03"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPak5zLU9tM19sUU82cS1BaGoxNkdxR25GaXFXRXZSenZ1SnV3ck55TVM4S0lCalgwbUJsTDgwOGs1eHE0R05GRW9nMWlNb3BmblJGaF9VdTN1a2N5dGlXeDBFZC1Xb1QxbUNXTG1tNHVhRmJyaXhnazFvbVdTWEllcm5vOTNCZ0ItVjVKRUwtMUY3TXhqdnJnajk2VlJzU1dHX0hWbGhGNU1tQQ?oc=5",
+   "title": "Q3 2026 Earnings Calls: Suncor Continues Strong Execution - RBN Energy",
+   "page_age": "2026-11-04"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTW9rMHRuWmJtSkctUnpqR2dqYmRwSWwxV29xLUlpRkVEbTlZdWhHY3pqZUYtNkpNdXBUS2hMWjVfaFNsTzByNFZqTk9lZjczcE1ONFdkR1pVamk3UlhGTkZ1UVBBc1Vob2JCMVlfNGhPcHlwQVc4M2NodFhaNWNGQjdkMHJadFExV0lZY1lGZklmUE1hRTRIcw?oc=5",
+   "title": "Suncor Energy reports second quarter 2026 results - Yahoo Finance",
+   "page_age": "2026-08-04"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNV054M19YQURsUjBYUG51ejdPQi1YcjhWVklVa3ZHZDBHTU5VMnhNRU1ZbDIwVGxodDF1amJjTE5PaTQ0R3BiMzBhaTQ5V2NOa0lDeUFXczJJUmFvTFhDdnFzMXpzOFJ5bGlBWFBFREtyVGlhWm5jYmlKTzBMcHdCSWxaZWphVTc0QlZWM2tPTDFoRmhoV200Yw?oc=5",
+   "title": "More than $2 billion went to Suncor shareholders through dividends and buybacks in one quarter. - Stock Titan",
+   "page_age": "2026-11-03"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRkktSE1SVzhhdVZvdVZfdkpxVmhWMlVQaHg4aUxqSXNjQjFTTGY4N3NybEN5d3NSeHRuMlh4ZWVFcXlrSlZ0M1M3bnRVMDFXckRRdDRXWjNHRElMdXZPOVcwMEpjdHdVZzZKdzhnNkVlanEyT2R3Yi1seUpqb1ozOE96V1FWY2g3Uk5mZGZhSENZYjREQjhIdXpMWUNCTVJuM0x5N09CekdvTWV2VERKTUFMb0pNNGRIVXFZYTBIUEljNldrcTVLQW5kb1d3ejY3WlQzdU02RjNHY1U?oc=5",
+   "title": "Suncor Energy Sets August 4 Date for Q2 2026 Results Release - The Globe and Mail",
+   "page_age": "2026-07-22"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSWw1d3RVaUNWb3liYy16RFBaSVV4RlM3UkVzT0lCUGl5OFNzYlJKTTZJV3ZzRzR3SjhtSk5qSU5mRTVLaEtoVGsyTHNwSFdFcG00MlpLVExUU3o4cHJqWXFWck1LZkFGS3BlYmRDTGJ4bW9sREZ0aEVaV0hrbkh3Y1VWRXNfZHk2cmdVNDcySS1NcEwxSUE3RA?oc=5",
+   "title": "Suncor Energy to release second quarter 2026 financial results - Yahoo Finance",
+   "page_age": "2026-07-21"
+  },
+  {
+   "url": "https://www.nasdaq.com/press-release/suncor-energy-reports-third-quarter-2026-results-2026-11-03",
+   "title": "Suncor Energy reports third quarter 2026 results",
+   "page_age": "2026-11-03"
+  },
+  {
+   "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/suncor-energy-stock-ithaca-targets-h1-2027-asset-deal-close/70531050",
+   "title": "Suncor Energy stock: Ithaca targets H1 2027 asset deal close",
+   "page_age": "2026-11-18"
+  },
+  {
+   "url": "https://www.rigzone.com/news/suncor_sells_assets_off_canadian_east_coast_to_ithaca-05-oct-2026-184771-article/",
+   "title": "Suncor Sells Assets off Canadian East Coast to Ithaca",
+   "page_age": "2026-10-05"
+  },
+  {
+   "url": "https://ca.finance.yahoo.com/news/canadian-natural-resources-vs-suncor-000000207.html",
+   "title": "Canadian Natural Resources vs. Suncor: The Dividend Stock I\u2019d Own Through 2026",
+   "page_age": "2026-10-27"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNc2o5aklxd1ZXZHphQVlkSkNMUFFMSGJRMTlONlhVcmY5SjNrWV9qWllFYzJ2Y1ZwcDNmNjRzMWppTlhwWmtuYUI2N1RkWEVKYk9lNHZwU3JQRDVhN2dpcFVvTFllWjRzQjBXVzJ5TXBIQk1HUjFaNDZjcTN0d1Y1M0hBUl8wQ2h6cnJsczBkMEE3b3BtN3ViM2RQaS04eE51RjJpVXdLMEtYR1E3a2xuYm1TMUdsMjNTZ1JfdjZ0eUtkME5NazlyWVg4eTBUNzgxMm5LUm82ak13V2RXS09YMi1NaWE1cXh3Rk1KTUN3Ni11ekxX?oc=5",
+   "title": "Ithaca Energy to acquire Terra Nova, White Rose stakes offshore Canada from Suncor - Offshore Magazine",
+   "page_age": "2026-10-06"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaEVWQTZCZUxqNmdfU3FlRWJZaUtZQ1NpTDViTWN6ZGlDeXNsWHBSSHVLSGh2aUZELTJwbWdUeGxLQ2Y0bUI4MFlIcV96LXptLVdnY0lJazFnZVhwNXhwTjNVNWg0cl9KbzFtZXltSjJnR09oVVBpSWNIa255NUs5cjJwYWtETnVq?oc=5",
+   "title": "Ithaca Energy Agrees $860 Million Acquisition of Suncor Canadian Offshore Assets - Yahoo Finance UK",
+   "page_age": "2026-10-05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRG1DLU5IeGhDRHF5MDFNd3BjNmhGaE03dmVpUUd3ZzJMVk1IUW5LSGc2X25fT0ozWFVzMjIxMEtTMUtNa0l1V2Etam44cFROeXFaMW1lNUczOExSZ3lXR2UtbmV4Zl93VkN0LVctdHdzenloRzRxcElxblhJUUVUUFBSUnRfVklBX05ralgzZVQ5RFpwMlNaYi12ajRmQkt5WUNuVy1kTQ?oc=5",
+   "title": "Suncor Reveals Expansion Plans as Key Oilsands Mine Enters its Last Decade - EnergyNow",
+   "page_age": "2026-11-25"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLUt3d3F6OHZNN1IwSkRoZ0FHQzlpT2FLX21CcmNpRzczX0lDdF9Wa29tZTdST2s0MnZrYkd0WnV4T1JpUTJEeUg3WGVxTmZ0SWYyNW13RGpfcmpIc1NxWE9VNWlySWVxaVpXR1B0QkJxYklndWNmLUJRb0I3SDhpN3RxcWdlUElwZF85UFd1VnI1SUk0cjQ4R0ptSHJyOS1ZRWtz?oc=5",
+   "title": "Ithaca Energy Buys Suncor Energy\u2019s Canadian Oil Assets for $860M - Offshore Engineer Magazine",
+   "page_age": "2026-10-05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQY2xBdzB2Zmp4a1Jpb19rTm9SZ1Q4bERwQzg3MWJ6M2VqQnZtZGVlaG8ybjlsUmpoWUg1ai16bnFPenBtYVQ5NVZpcVVqY2xQVHpuLUtqRzQwcU11YUNDck1wdkgwODBsTHJoSHZBeFNzSUJKTFlucDhWdldNM2ROOVBVZmRWbWZKWURyeVJnQjNhUnJ0aU5RM2ttMXg4REgxNDZXYVRiekxmNUpRVGpXQS1EcHhCbTFuRjJPWTJpSmhaVnlzeHl1Wg?oc=5",
+   "title": "$860M play for offshore oil assets powers Ithaca\u2019s entry into Canadian energy game - Offshore Energy",
+   "page_age": "2026-10-05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSVBKUFh2Tko4OHBvMEV0RjlSbVBmVE14Q090Y1RyaGpzbjlUZ1dNck52aDVCeGJZUEhGUUJsWjcwNk11VkNLLVZnZGNNRE9VN2dSRVk4M3FJcVZfYk0wcUs5WEVQTVk0cGJBaWlrcy11NHowNG5JNlRpeFRPS0pOUF9oUVRMWGxtbTFoTDNUZGtETjFobkhtM1RoMkxLMU9BanNtOWdycmM1UFBOdXFJdjFfM1R4d2NlQ0REQ01nODdET2oxeDdRVmU3RzQ?oc=5",
+   "title": "Ithaca Energy Expands Into Canada With $860M Suncor Offshore Assets Deal - TradingView",
+   "page_age": "2026-10-06"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZFk5empjWWtGdTJqWmxsQUYySl91SGV5ejRNT0NkN0VldHpTVUltb0hLT2hXZU83WkNYLVZENkh3NWY3UjduSmU2cURXNnozbEpGcE9xa3gzTGhRWVBwRm5TVDdVMU9KaHF5OGRZOUpNTlI0ZDZYRFQ5TV9ja1BLSFV4SEUwU1djM2N5NGdkSXVERmJJSG55S2tB?oc=5",
+   "title": "Canada oil sands brace for potential mega merger wave - World Oil",
+   "page_age": "2026-02-23"
+  },
+  {
+   "url": "https://ccentral.ca/suncor-appoints-max-chan-new-cfo-ahead-2027-leadership-transition",
+   "title": "Suncor appoints Max Chan as new CFO ahead of 2027 leadership transition",
+   "page_age": "2026-11-23"
+  },
+  {
+   "url": "https://www.miningweekly.com/article/suncor-appoints-enbridge-executive-max-chan-as-cfo-2026-11-24",
+   "title": "Suncor appoints Enbridge executive Max Chan as CFO",
+   "page_age": "2026-11-23"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQd2FRZGk0X09CbEVMN3ZOZl9pdk1LbnlDZFhsZ0pIc042dnhzVGh6Q3lHTWJTQ0JlcUM1U1VLNlgtaHdUdWtybzFfYk5mcUdud3dPRlU4cGg1cVcyOWpJeGs2QkNKR3VuQ3lCVmlKSmFiV2tsVHpncFIyVkViZ1I0SWlSMHlLLUZBYl9Od2hBTktkcU5JQWdKRWg4QWlLMjVaME1qbFNEMEFQMW1UaXNJUW9kdDhINkxWdF9aUUI1TW5TSm8?oc=5",
+   "title": "Suncor Energy names Max Chan as chief financial officer - TradingView",
+   "page_age": "2026-11-23"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBOenNiMURhenRCQWdPdDd6V2lQVkVJYlgyOVBaVEZYRjFyY09Fa1dhdDJ1RWMyVndrVW5vMUkxaTNtMFRUX1pQZjdMbU03ak4zOWhiWVVSX3J0ZEJxTTF3Yl93?oc=5",
+   "title": "Love Me, Bat Boy - Eugene Weekly",
+   "page_age": "2026-11-05"
+  }
+ ],
+ "logs": [
+  [
+   "[research_plan] Pacing to stay within the free-tier limit (14 calls/min) \u2014 waiting 21s",
+   null
+  ],
+  [
+   "Searching: \"Max Chan\" Suncor Energy",
+   null
+  ],
+  [
+   "11 new results",
+   {
+    "urls": [
+     "https://uk.finance.yahoo.com/news/suncor-energy-tsx-su-names-161047829.html",
+     "https://www.marketscreener.com/news/suncor-energy-inc-appoints-max-chan-as-chief-financial-officer-effective-january-4-2027-ce7851dade8eff20",
+     "https://www.msn.com/en-us/news/other/suncor-names-enbridge-veteran-max-chan-cfo-ahead-of-ceo-transition/ar-AA2i51uu",
+     "https://www.ad-hoc-news.de/boerse/news/corporate-news/suncor-energy-stock-max-chan-named-cfo-effective-january-4/70564539",
+     "https://energynews.pro/en/suncor-names-enbridges-max-chan-chief-financial-officer-ahead-of-rich-kruger-succession",
+     "https://boereport.com/2026/11/23/suncor-energy-announces-appointment-of-chief-financial-officer/",
+     "https://www.ad-hoc-news.de/boerse/news/corporate-news/suncor-energy-stock-max-chan-named-chief-financial-officer/70553925",
+     "https://www.reuters.com/business/energy/suncor-energy-names-max-chan-chief-financial-officer-2026-11-23/",
+     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTi05Tk9ZYzBwQ1d4RHV1Wm1RZ3pqZ3RadXlMc1VpWUcwaGo3aURka2Nmd0ttZXk1ODFWWm5sNXNxWnMyWThIV0k2OUVPRHNPcnFnRkh1eVJVLVhDZGFRUlYtTzRrWXh6SnRWV3pRTXYwOHBEQXdnc3hiUHVacUNZY2J3dEZJNW9NSm9lUXIzTjhWdw?oc=5",
+     "https://news.google.com/rss/articles/CBMisgFBVV95cUxORW5pX21iSGZxM0x3U2VzaG1LZmdvUUczMUp5SHEySmZWUkpvYjJIMHliQTgtS21NVGJNOGhZdG5ZNTI4Tkx2UTZXMFpQSExjOUdGQ3ZENTN0UW1ZZGgySzl2SVZVYmQ5aV9sSGdwNUF5R1JVcndMX0VoYm9rdXMwRWZTY1JPal91Rmc5WFVVQmFhN2d6REZibG05ankySmZFeERzRkxJSmloRmV3RU80cENB?oc=5",
+     "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWEJmZkI3QlJ5ZGxKMzFtZUNvOGZNQXplT2lwUDRJbGlUSlR2elRwQnViZS10ZENtM05yLVh2eUNlTDJWSVA2MEk2RXhsWWZNdjJSX2c0N21SYjJjTUZacG1uckpJLVpxSTJ2cUlnbUZoaUNQNWVOLU56N0pBcjhSTnc4MA?oc=5"
+    ]
+   }
+  ],
+  [
+   "Searching: Suncor Energy",
+   null
+  ],
+  [
+   "13 new results",
+   {
+    "urls": [
+     "https://www.qcintel.com/article/suncor-shuts-process-unit-at-sarnia-refinery-78458.html",
+     "https://energiesmedia.com/suncor-energy-q3-results-report/",
+     "https://www.msn.com/en-us/money/other/suncor-s-record-q3-cash-flow-fuels-optimism-is-the-stock-a-buy-now/ar-AA2i3b0K",
+     "https://www.play1037.ca/2026/11/27/suncor-makes-record-25m-donation-to-nait-for-skilled-trades-training/",
+     "https://finance.yahoo.com/energy/articles/suncor-energy-su-said-q3-001409683.html",
+     "https://www.forbes.com/sites/greatspeculations/2025/07/23/suncor-energy-from-sand-to-profits/",
+     "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQXY5R1RhUFVkb25ORTZzcm95ZlFDeFF2NlZKVWhLMFJHRTdoa3NsYTR0XzlvUU1CSFdibDNuMUZzMUVXWWVtUTNtQm9QNHFMVWcyOXJBUmV1S3lVcWd1VVRxMWp4VFAyYTVkZDA5cmpjNmhidzZMS1I4X2RPMWV2QVU0VF9vN3dYdXRCMFV1Q3lwd2NXVGdJcnFya0ZrNTQ?oc=5",
+     "https://news.google.com/rss/articles/CBMieEFVX3lxTE82TzdZN29wY3JmWnZHV0lhU3JRWk5BUlB4UDRIM3pfZHU3WThwYkNxdW1VcWNoSkMyU0lVSnVCck9NQm0wakxIeVRJenRfQzdsVUtBdzRDb2t3UHFFUkhWQTRRM2pndjdYbHpDMnZyT19fZTZCTWF0Vw?oc=5",
+     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWmtnVk9JWDNFVTk4R0hJSUdXZ1pwMlR3YVRmYWt4YXZzeGk5Z21RaGRUQjN0aUxJTFNzZFdZYVFNVzJVT2JDdDcyQ0xXSVlSV3N3bzM4Vm9Vc0diOG5GUGhZTl9qamdjN1pVWUJVWjZvZEtIQklJREEyWTFzOFRaa0cxVnZBZVRLQ29wSlZJWWVieDY2NzN3eExtY0NvMXZES0R5Ty1CbDk?oc=5",
+     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTVN4THc5SFk2WGN2cExLLTNDdmxRaWYwbDhIMmxSaWhEWTlZWTBXWmNzM1ZCcUFTcmlndzVWUXUtTnhWa3NfRC1NdGdERTBaOU1LRzNhRjNkUi04eklXNFJObmJFT1RkX1ZTTGZsOUg4dU55QXNaYlEyQWVlVDZrWmxRLXdCa01sWUlj?oc=5",
+     "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTlA2MkRtdXZuOHk5SFhYSV9OXy1NaklWSGVDYWFnd3Zjb0RkTTZGMGNzMlROUTRrVjVBU09WU2hPYXBpandrQXl3VTVYU1UyRHp5OWdPTV9rTVI3WW1zX2FqMGU4STdJdE9NWS1XM2wwN3pKa2tJRFBVYzhSWm9IX3V3OVZJX3F5cGR1ZXFmOTZja1hERWlZNDYtZWlRekhaS3NQSzE2Zw?oc=5",
+     "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRURycGZvSGRUTkp4LUhkdkVYM0RNSkZnc0dwZzRLTUtxRmVTdEhLYlVqTTBRbldGbFZPWE8zckFjemFPaE5TTEwzX1VUSlZXWnRCYV9qckVNWUxaRW5CRlFzbXVPOFdTYy1fcHZBMGc4Skk2YklscDQxZktGYmFJZkk3QVdKRUVsOEo1V2M5cm1FRVJwU3NtQkI1czhpOHZnWGNLTTQ3NFdCdDZ3QVA0d3BIXzhwcTAwYUE?oc=5",
+     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUWpjYWpaXzBsUjVvajJyV0pKcnFNMjFBaThsNzN1Y2JudDhPSkpxR25Mcm5wbkV3TDk1bU5ybjRyNnNReHgzVHlvM0UyTW5UdkgwU3ZMY0RTdU42aGlLa1hBNzFfbVM0SjBYX1kwX0NpY2hDczZiQmdNSXVyN0JDbDd6YnhQYmo5QUxr?oc=5"
+    ]
+   }
+  ],
+  [
+   "Searching: \"Max Chan\" Enbridge Suncor",
+   null
+  ],
+  [
+   "3 new results",
+   {
+    "urls": [
+     "https://www.ainvest.com/news/suncor-ran-42-80-52-weeks-cfo-inherits-63-version-2611/",
+     "https://drillingcontractor.org/suncor-names-former-enbridge-executive-max-chan-cfo-81243",
+     "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRzljR21qNVp4c1F5REEtTjctbk55dk9UZkZzel9WWkRqazBjdXJpczQ0MDVWSnkxSVlreVdFV0RfR2lmVF9MSm4waHVFMHpCWjFnSl95TkVDai1fcnB5WFNDTWt6VWl3RkNRSzBsN0c1d3Zzbl9CWUs2c2diLU0tcGlDd3NFRjRGdWZJWFF3?oc=5"
+    ]
+   }
+  ],
+  [
+   "Searching: Suncor Energy financial results earnings 2026",
+   null
+  ],
+  [
+   "11 new results",
+   {
+    "urls": [
+     "https://www.theglobeandmail.com/investing/markets/stocks/SU-T/pressreleases/8632313/suncor-energy-reports-third-quarter-2026-results/",
+     "https://www.finanznachrichten.de/nachrichten-2026-11/70025103-suncor-energy-inc-suncor-energy-reports-third-quarter-2026-results-296.htm",
+     "https://finance.yahoo.com/energy/articles/suncor-energy-su-q3-2026-214925017.html",
+     "https://www.msn.com/en-us/money/other/suncor-energy-su-q3-earnings-and-revenues-surpass-estimates/ar-AA2gHdNk",
+     "https://energynow.ca/2026/11/shareholder-priority-canadas-energy-giants-prioritize-shareholder-returns-as-canadian-natural-suncor-and-tourmaline-report-strong-q3-results/",
+     "https://www.ad-hoc-news.de/boerse/news/corporate-news/suncor-energy-stock-heads-into-q3-results-and-november-4-webcast/70450853",
+     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPak5zLU9tM19sUU82cS1BaGoxNkdxR25GaXFXRXZSenZ1SnV3ck55TVM4S0lCalgwbUJsTDgwOGs1eHE0R05GRW9nMWlNb3BmblJGaF9VdTN1a2N5dGlXeDBFZC1Xb1QxbUNXTG1tNHVhRmJyaXhnazFvbVdTWEllcm5vOTNCZ0ItVjVKRUwtMUY3TXhqdnJnajk2VlJzU1dHX0hWbGhGNU1tQQ?oc=5",
+     "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTW9rMHRuWmJtSkctUnpqR2dqYmRwSWwxV29xLUlpRkVEbTlZdWhHY3pqZUYtNkpNdXBUS2hMWjVfaFNsTzByNFZqTk9lZjczcE1ONFdkR1pVamk3UlhGTkZ1UVBBc1Vob2JCMVlfNGhPcHlwQVc4M2NodFhaNWNGQjdkMHJadFExV0lZY1lGZklmUE1hRTRIcw?oc=5",
+     "https://news.google.com/rss/articles/CBMimAFBVV95cUxNV054M19YQURsUjBYUG51ejdPQi1YcjhWVklVa3ZHZDBHTU5VMnhNRU1ZbDIwVGxodDF1amJjTE5PaTQ0R3BiMzBhaTQ5V2NOa0lDeUFXczJJUmFvTFhDdnFzMXpzOFJ5bGlBWFBFREtyVGlhWm5jYmlKTzBMcHdCSWxaZWphVTc0QlZWM2tPTDFoRmhoV200Yw?oc=5",
+     "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRkktSE1SVzhhdVZvdVZfdkpxVmhWMlVQaHg4aUxqSXNjQjFTTGY4N3NybEN5d3NSeHRuMlh4ZWVFcXlrSlZ0M1M3bnRVMDFXckRRdDRXWjNHRElMdXZPOVcwMEpjdHdVZzZKdzhnNkVlanEyT2R3Yi1seUpqb1ozOE96V1FWY2g3Uk5mZGZhSENZYjREQjhIdXpMWUNCTVJuM0x5N09CekdvTWV2VERKTUFMb0pNNGRIVXFZYTBIUEljNldrcTVLQW5kb1d3ejY3WlQzdU02RjNHY1U?oc=5",
+     "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSWw1d3RVaUNWb3liYy16RFBaSVV4RlM3UkVzT0lCUGl5OFNzYlJKTTZJV3ZzRzR3SjhtSk5qSU5mRTVLaEtoVGsyTHNwSFdFcG00MlpLVExUU3o4cHJqWXFWck1LZkFGS3BlYmRDTGJ4bW9sREZ0aEVaV0hrbkh3Y1VWRXNfZHk2cmdVNDcySS1NcEwxSUE3RA?oc=5"
+    ]
+   }
+  ],
+  [
+   "Searching: Suncor Energy expansion acquisitions 2026",
+   null
+  ],
+  [
+   "11 new results",
+   {
+    "urls": [
+     "https://www.nasdaq.com/press-release/suncor-energy-reports-third-quarter-2026-results-2026-11-03",
+     "https://www.ad-hoc-news.de/boerse/news/corporate-news/suncor-energy-stock-ithaca-targets-h1-2027-asset-deal-close/70531050",
+     "https://www.rigzone.com/news/suncor_sells_assets_off_canadian_east_coast_to_ithaca-05-oct-2026-184771-article/",
+     "https://ca.finance.yahoo.com/news/canadian-natural-resources-vs-suncor-000000207.html",
+     "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNc2o5aklxd1ZXZHphQVlkSkNMUFFMSGJRMTlONlhVcmY5SjNrWV9qWllFYzJ2Y1ZwcDNmNjRzMWppTlhwWmtuYUI2N1RkWEVKYk9lNHZwU3JQRDVhN2dpcFVvTFllWjRzQjBXVzJ5TXBIQk1HUjFaNDZjcTN0d1Y1M0hBUl8wQ2h6cnJsczBkMEE3b3BtN3ViM2RQaS04eE51RjJpVXdLMEtYR1E3a2xuYm1TMUdsMjNTZ1JfdjZ0eUtkME5NazlyWVg4eTBUNzgxMm5LUm82ak13V2RXS09YMi1NaWE1cXh3Rk1KTUN3Ni11ekxX?oc=5",
+     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaEVWQTZCZUxqNmdfU3FlRWJZaUtZQ1NpTDViTWN6ZGlDeXNsWHBSSHVLSGh2aUZELTJwbWdUeGxLQ2Y0bUI4MFlIcV96LXptLVdnY0lJazFnZVhwNXhwTjNVNWg0cl9KbzFtZXltSjJnR09oVVBpSWNIa255NUs5cjJwYWtETnVq?oc=5",
+     "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRG1DLU5IeGhDRHF5MDFNd3BjNmhGaE03dmVpUUd3ZzJMVk1IUW5LSGc2X25fT0ozWFVzMjIxMEtTMUtNa0l1V2Etam44cFROeXFaMW1lNUczOExSZ3lXR2UtbmV4Zl93VkN0LVctdHdzenloRzRxcElxblhJUUVUUFBSUnRfVklBX05ralgzZVQ5RFpwMlNaYi12ajRmQkt5WUNuVy1kTQ?oc=5",
+     "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLUt3d3F6OHZNN1IwSkRoZ0FHQzlpT2FLX21CcmNpRzczX0lDdF9Wa29tZTdST2s0MnZrYkd0WnV4T1JpUTJEeUg3WGVxTmZ0SWYyNW13RGpfcmpIc1NxWE9VNWlySWVxaVpXR1B0QkJxYklndWNmLUJRb0I3SDhpN3RxcWdlUElwZF85UFd1VnI1SUk0cjQ4R0ptSHJyOS1ZRWtz?oc=5",
+     "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQY2xBdzB2Zmp4a1Jpb19rTm9SZ1Q4bERwQzg3MWJ6M2VqQnZtZGVlaG8ybjlsUmpoWUg1ai16bnFPenBtYVQ5NVZpcVVqY2xQVHpuLUtqRzQwcU11YUNDck1wdkgwODBsTHJoSHZBeFNzSUJKTFlucDhWdldNM2ROOVBVZmRWbWZKWURyeVJnQjNhUnJ0aU5RM2ttMXg4REgxNDZXYVRiekxmNUpRVGpXQS1EcHhCbTFuRjJPWTJpSmhaVnlzeHl1Wg?oc=5",
+     "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSVBKUFh2Tko4OHBvMEV0RjlSbVBmVE14Q090Y1RyaGpzbjlUZ1dNck52aDVCeGJZUEhGUUJsWjcwNk11VkNLLVZnZGNNRE9VN2dSRVk4M3FJcVZfYk0wcUs5WEVQTVk0cGJBaWlrcy11NHowNG5JNlRpeFRPS0pOUF9oUVRMWGxtbTFoTDNUZGtETjFobkhtM1RoMkxLMU9BanNtOWdycmM1UFBOdXFJdjFfM1R4d2NlQ0REQ01nODdET2oxeDdRVmU3RzQ?oc=5",
+     "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZFk5empjWWtGdTJqWmxsQUYySl91SGV5ejRNT0NkN0VldHpTVUltb0hLT2hXZU83WkNYLVZENkh3NWY3UjduSmU2cURXNnozbEpGcE9xa3gzTGhRWVBwRm5TVDdVMU9KaHF5OGRZOUpNTlI0ZDZYRFQ5TV9ja1BLSFV4SEUwU1djM2N5NGdkSXVERmJJSG55S2tB?oc=5"
+    ]
+   }
+  ],
+  [
+   "Searching: \"Max Chan\"",
+   null
+  ],
+  [
+   "4 new results",
+   {
+    "urls": [
+     "https://ccentral.ca/suncor-appoints-max-chan-new-cfo-ahead-2027-leadership-transition",
+     "https://www.miningweekly.com/article/suncor-appoints-enbridge-executive-max-chan-as-cfo-2026-11-24",
+     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQd2FRZGk0X09CbEVMN3ZOZl9pdk1LbnlDZFhsZ0pIc042dnhzVGh6Q3lHTWJTQ0JlcUM1U1VLNlgtaHdUdWtybzFfYk5mcUdud3dPRlU4cGg1cVcyOWpJeGs2QkNKR3VuQ3lCVmlKSmFiV2tsVHpncFIyVkViZ1I0SWlSMHlLLUZBYl9Od2hBTktkcU5JQWdKRWg4QWlLMjVaME1qbFNEMEFQMW1UaXNJUW9kdDhINkxWdF9aUUI1TW5TSm8?oc=5",
+     "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBOenNiMURhenRCQWdPdDd6V2lQVkVJYlgyOVBaVEZYRjFyY09Fa1dhdDJ1RWMyVndrVW5vMUkxaTNtMFRUX1pQZjdMbU03ak4zOWhiWVVSX3J0ZEJxTTF3Yl93?oc=5"
+    ]
+   }
+  ],
+  [
+   "Research done \u2014 53 unique sources. Extracting structure\u2026",
+   null
+  ]
+ ]
+}

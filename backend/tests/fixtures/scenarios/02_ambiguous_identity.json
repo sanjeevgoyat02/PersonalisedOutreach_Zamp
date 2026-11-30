@@ -1,0 +1,306 @@
+{
+ "id": "ambiguous_identity",
+ "label": "EC1 — Ambiguous identity (common name, shared company name)",
+ "edge_case": "Two+ plausible 'Daniel Kim at Atlas' matches. The process pauses and asks the rep instead of guessing. In the demo, pick Atlas Robotics (c1) — mock research is recorded for that candidate.",
+ "as_of": "2026-11-25",
+ "prospect": {
+  "full_name": "Daniel Kim",
+  "company": "Atlas",
+  "title": "Finance Director",
+  "channel": "email"
+ },
+ "responses": {
+  "resolve": {
+   "_queries": [
+    "Daniel Kim Finance Director Atlas",
+    "Atlas company Daniel Kim finance"
+   ],
+   "_sources": [
+    {
+     "url": "https://atlasrobotics.example/team",
+     "title": "Our team — Atlas Robotics"
+    },
+    {
+     "url": "https://atlashome.example/press/new-finance-director",
+     "title": "Atlas Home Goods appoints Finance Director"
+    },
+    {
+     "url": "https://atlascapital.example/people/daniel-kim",
+     "title": "Daniel Kim — Atlas Capital Partners"
+    }
+   ],
+   "status": "ambiguous",
+   "candidates": [
+    {
+     "id": "c1",
+     "full_name": "Daniel Kim",
+     "title": "Director of Finance",
+     "company": "Atlas Robotics",
+     "company_domain": "atlasrobotics.example",
+     "location": "Austin, TX",
+     "evidence": "Team page lists Daniel Kim, Director of Finance",
+     "source_url": "https://atlasrobotics.example/team",
+     "confidence": 0.55
+    },
+    {
+     "id": "c2",
+     "full_name": "Daniel Kim",
+     "title": "Finance Director",
+     "company": "Atlas Home Goods",
+     "company_domain": "atlashome.example",
+     "location": "Columbus, OH",
+     "evidence": "Press release announcing Daniel Kim as Finance Director (2024)",
+     "source_url": "https://atlashome.example/press/new-finance-director",
+     "confidence": 0.5
+    },
+    {
+     "id": "c3",
+     "full_name": "Daniel Kim",
+     "title": "FP&A Manager",
+     "company": "Atlas Capital Partners",
+     "company_domain": "atlascapital.example",
+     "location": "New York, NY",
+     "evidence": "People page; title doesn't match the rep's input",
+     "source_url": "https://atlascapital.example/people/daniel-kim",
+     "confidence": 0.2
+    }
+   ],
+   "role_change": null,
+   "notes": "At least three companies named Atlas have a finance person named Daniel Kim."
+  },
+  "research": {
+   "_queries": [
+    "Atlas Robotics acquisition 2026",
+    "Atlas Robotics Daniel Kim",
+    "Atlas Robotics careers accounting"
+   ],
+   "_sources": [
+    {
+     "url": "https://atlasrobotics.example/news/atlas-acquires-kraft-mechatronik",
+     "title": "Atlas Robotics acquires Kraft Mechatronik"
+    },
+    {
+     "url": "https://atlasrobotics.example/careers/senior-ap-accountant",
+     "title": "Senior AP Accountant (multi-entity)"
+    }
+   ],
+   "signals": [
+    {
+     "type": "expansion",
+     "level": "company",
+     "summary": "Atlas Robotics acquired Kraft Mechatronik GmbH, adding a German entity.",
+     "evidence_quote": "The acquisition establishes Atlas's first European entity.",
+     "source_url": "https://atlasrobotics.example/news/atlas-acquires-kraft-mechatronik",
+     "source_title": "Atlas Robotics acquires Kraft Mechatronik",
+     "published_date": "2026-10-02"
+    },
+    {
+     "type": "exec_content",
+     "level": "person",
+     "summary": "In the acquisition announcement Daniel said the goal is to run both companies' finance operations on one ERP by Q2 2027.",
+     "evidence_quote": "Our goal is one ERP and one finance operation by Q2 2027.",
+     "source_url": "https://atlasrobotics.example/news/atlas-acquires-kraft-mechatronik",
+     "source_title": "Atlas Robotics acquires Kraft Mechatronik",
+     "published_date": "2026-10-02"
+    },
+    {
+     "type": "hiring",
+     "level": "company",
+     "summary": "Atlas Robotics is hiring a Senior AP Accountant with multi-entity, multi-currency experience.",
+     "evidence_quote": "Experience with multi-entity, multi-currency AP required",
+     "source_url": "https://atlasrobotics.example/careers/senior-ap-accountant",
+     "source_title": "Senior AP Accountant (multi-entity)",
+     "published_date": "2026-11-05"
+    }
+   ],
+   "research_notes": null
+  },
+  "score": {
+   "judgements": [
+    {
+     "signal_id": "s1",
+     "relevance": 0.7,
+     "specificity": 0.8,
+     "credibility": 0.9,
+     "sensitivity": "none",
+     "rationale": "New foreign entity = new vendors, currencies and AP complexity."
+    },
+    {
+     "signal_id": "s2",
+     "relevance": 0.9,
+     "specificity": 0.9,
+     "credibility": 0.9,
+     "sensitivity": "none",
+     "rationale": "He publicly owns a finance integration deadline."
+    },
+    {
+     "signal_id": "s3",
+     "relevance": 0.8,
+     "specificity": 0.75,
+     "credibility": 0.9,
+     "sensitivity": "none",
+     "rationale": "Multi-entity AP hiring confirms the pain."
+    }
+   ]
+  },
+  "hook": {
+   "primary": {
+    "signal_ids": [
+     "s2",
+     "s3"
+    ],
+    "angle": "His one-ERP-by-Q2-2027 goal after the Kraft Mechatronik acquisition",
+    "why_it_matters": "He owns integrating two finance operations across two countries on a public deadline.",
+    "bridge_to_offer": "Ask how AP will be consolidated — it's usually the messiest part of a finance integration.",
+    "personalisation_level": "person",
+    "confidence": 0.85
+   },
+   "alternatives": []
+  },
+  "draft": {
+   "subject_lines": [
+    "one ERP by Q2",
+    "AP after the Kraft Mechatronik deal"
+   ],
+   "body": "Hi Daniel,\n\nIn the Kraft Mechatronik announcement you set a goal of one ERP and one finance operation by Q2 2027, and I see you're hiring a multi-entity, multi-currency AP accountant to help get there.\n\nIn most integrations AP is the messiest piece: two vendor masters, German and US invoice formats, and approval chains that don't map cleanly.\n\nLedgerline's AP agents read invoices in any format, match them to POs across entities and explain every decision, so the new ERP starts with clean AP instead of inherited exceptions.\n\nHow are you planning to handle AP during the transition?\n\nJordan Reyes\nAccount Executive, Ledgerline",
+   "claims": [
+    {
+     "text": "Goal of one ERP and one finance operation by Q2 2027",
+     "signal_id": "s2"
+    },
+    {
+     "text": "Hiring a multi-entity, multi-currency AP accountant",
+     "signal_id": "s3"
+    },
+    {
+     "text": "Kraft Mechatronik acquisition",
+     "signal_id": "s1"
+    }
+   ],
+   "rep_notes": "Identity confirmed by you (Atlas Robotics). Double-check before sending."
+  },
+  "qa": {
+   "genericness": 1,
+   "unsupported_claims": [],
+   "tone_issues": [],
+   "suggestion": null
+  },
+  "research@c2": {
+   "_queries": [
+    "Atlas Home Goods 2026 news",
+    "Atlas Home Goods distribution center",
+    "Atlas Home Goods careers finance"
+   ],
+   "_sources": [
+    {
+     "url": "https://atlashome.example/press/second-distribution-center",
+     "title": "Atlas Home Goods opens second distribution center"
+    },
+    {
+     "url": "https://atlashome.example/careers/ap-specialist",
+     "title": "Accounts Payable Specialist — Atlas Home Goods"
+    },
+    {
+     "url": "https://atlashome.example/press/new-finance-director",
+     "title": "Atlas Home Goods appoints Finance Director"
+    }
+   ],
+   "signals": [
+    {
+     "type": "expansion",
+     "level": "company",
+     "summary": "Atlas Home Goods opened a second distribution center in Indianapolis and added 140 new suppliers.",
+     "evidence_quote": "The Indianapolis site brings 140 new regional suppliers onto our roster.",
+     "source_url": "https://atlashome.example/press/second-distribution-center",
+     "source_title": "Atlas Home Goods opens second distribution center",
+     "published_date": "2026-09-22"
+    },
+    {
+     "type": "hiring",
+     "level": "company",
+     "summary": "Atlas Home Goods is hiring an Accounts Payable Specialist to handle growing supplier invoice volume.",
+     "evidence_quote": "Process high volumes of supplier invoices across two distribution centers",
+     "source_url": "https://atlashome.example/careers/ap-specialist",
+     "source_title": "Accounts Payable Specialist — Atlas Home Goods",
+     "published_date": "2026-10-28"
+    },
+    {
+     "type": "leadership_change",
+     "level": "person",
+     "summary": "Daniel Kim was appointed Finance Director of Atlas Home Goods.",
+     "evidence_quote": "Atlas Home Goods today announced Daniel Kim as Finance Director.",
+     "source_url": "https://atlashome.example/press/new-finance-director",
+     "source_title": "Atlas Home Goods appoints Finance Director",
+     "published_date": "2024-03-04"
+    }
+   ],
+   "research_notes": "Little personal footprint beyond the 2024 appointment; company signals are recent."
+  },
+  "score@c2": {
+   "judgements": [
+    {
+     "signal_id": "s1",
+     "relevance": 0.8,
+     "specificity": 0.8,
+     "credibility": 0.9,
+     "sensitivity": "none",
+     "rationale": "140 new suppliers lands directly on AP."
+    },
+    {
+     "signal_id": "s2",
+     "relevance": 0.85,
+     "specificity": 0.7,
+     "credibility": 0.9,
+     "sensitivity": "none",
+     "rationale": "Hiring AP to keep up with invoice volume is our core pain."
+    },
+    {
+     "signal_id": "s3",
+     "relevance": 0.3,
+     "specificity": 0.5,
+     "credibility": 0.9,
+     "sensitivity": "none",
+     "rationale": "Old appointment news; not a hook."
+    }
+   ]
+  },
+  "hook@c2": {
+   "primary": {
+    "signal_ids": [
+     "s1",
+     "s2"
+    ],
+    "angle": "140 new suppliers from the Indianapolis site, and an AP hire to absorb them",
+    "why_it_matters": "As Finance Director he owns how supplier growth hits the AP team's workload.",
+    "bridge_to_offer": "Ask whether new-supplier invoices are being absorbed by headcount or by process.",
+    "personalisation_level": "company",
+    "confidence": 0.75
+   },
+   "alternatives": []
+  },
+  "draft@c2": {
+   "subject_lines": [
+    "140 new suppliers",
+    "indianapolis + the AP hire"
+   ],
+   "body": "Hi Daniel,\n\nI saw the Indianapolis distribution center brought 140 new suppliers onto Atlas's roster, and that you're now hiring an AP Specialist for the extra invoice volume.\n\nNew suppliers usually mean new invoice formats and more PO mismatches, and hiring tends to be the first fix.\n\nLedgerline's AP agents handle capture, PO matching and exceptions on top of your ERP, so volume can grow without the team growing at the same rate.\n\nHow are you planning to absorb the new supplier invoices: people, process, or both?\n\nJordan Reyes\nAccount Executive, Ledgerline",
+   "claims": [
+    {
+     "text": "The Indianapolis distribution center added 140 new suppliers",
+     "signal_id": "s1"
+    },
+    {
+     "text": "Atlas Home Goods is hiring an AP Specialist for invoice volume",
+     "signal_id": "s2"
+    }
+   ],
+   "rep_notes": "Company-level hook: Daniel has little personal footprint. Confirm he's the right Daniel Kim before sending."
+  },
+  "qa@c2": {
+   "genericness": 2,
+   "unsupported_claims": [],
+   "tone_issues": [],
+   "suggestion": null
+  }
+ }
+}

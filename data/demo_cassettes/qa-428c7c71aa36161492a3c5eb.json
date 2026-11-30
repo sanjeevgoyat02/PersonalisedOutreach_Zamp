@@ -1,0 +1,11 @@
+{
+ "result": {
+  "genericness": 3,
+  "unsupported_claims": [
+   "Most finance teams find that invoice volume scales much faster than headcount, which puts unnecessary pressure on month-end close speed and operational costs."
+  ],
+  "sensitive_mentions": [],
+  "tone_issues": [],
+  "suggestion": "Personalize the opening by addressing a specific challenge CFOs at mid-market companies face rather than making a broad assumption about their invoice volume."
+ }
+}

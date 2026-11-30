@@ -1,0 +1,205 @@
+{
+ "result": {
+  "status": "resolved",
+  "candidates": [
+   {
+    "id": "c1",
+    "full_name": "Kelly Steckelberg",
+    "title": "CFO",
+    "company": "Canva",
+    "company_domain": null,
+    "location": null,
+    "evidence": "Canva hired Kelly Steckelberg as its chief financial officer.",
+    "source_url": "https://www.nbcnewyork.com/news/business/money-report/canva-hires-former-zoom-cfo-kelly-steckelberg-to-run-finance-ahead-of-expected-ipo/5996467/",
+    "confidence": 1.0
+   }
+  ],
+  "role_change": null,
+  "notes": null
+ },
+ "sources": [
+  {
+   "url": "https://www.theaustralian.com.au/business/technology/canva-poaches-zoom-cfo-kelly-steckelberg-to-take-company-public/news-story/2b72ee82cb12dd81578ceacca2f50a11",
+   "title": "Canva poaches Zoom CFO Kelly Steckelberg as IPO speculation heats up",
+   "page_age": "2024-11-19"
+  },
+  {
+   "url": "https://www.nbcnewyork.com/news/business/money-report/canva-hires-former-zoom-cfo-kelly-steckelberg-to-run-finance-ahead-of-expected-ipo/5996467/",
+   "title": "Canva hires former Zoom CFO Kelly Steckelberg to run finance ahead of expected IPO",
+   "page_age": "2024-11-18"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWWtvXzRXa21yRGYxVVFHS0pleUs1ZlJQNTNMZ0d6bnZyVGRwNzRGaElQY3NtWi1fMy1YdV9VenVhSWYwcU9fdERxRWNORlBRczF2OW1JMUZIU1ZYemY2OVZXcXFBZFN1TVJhZmlINWd6WWhCMnZqc2FvTG14dUM5Vm5HVUhKcGh6a19zTU9BLUFqWk91MnZzb2dIQVQwc1UyX1JXNzcyRElqYk8tRUttclRNNA?oc=5",
+   "title": "Canva smacked with $792,000 in fines for lodging FY24 financials 11 months late - Startup Daily",
+   "page_age": "2026-05-06"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNlhwbUhBbUk0OWwwaXNfWUZKd0QzYkJUR2o1Yy1mUVZjUVBDdnZ1Z1RMRjVZQlVwd09hcXRidnRXcC1LZTZ2S3EtT01CdDA3ZjhGWnJtQ2d4NkVRWERFdER6S09PSnhGY2VtSWp0bTA1d1BLSjdTdlRBVjN2Q2tyNkVITmRQRlN1THBUMGx0ZVRobWpKalFIbEdObEFHbjIwN0dyY0FDUEZFaDBhV0VqWnFR?oc=5",
+   "title": "Canva Hires Former Zoom CFO Steckelberg in Move Signaling IPO - Bloomberg.com",
+   "page_age": "2024-11-18"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc3NtQk45Q0xvdUctVHpCTUFBTS1FZHd6MjY2MDN2NTA4enBycVhUVUlUbDlEZl9oR21yajJxNnNXb3Zmd0RyVmtRdk1paG1GeEdkUlZYdWFBVDhJNlQ1b2tTQ0haMnRXSXVjZ1lmZ0lQbC1FcUo0UFBJekRfTVN1SFlTWm02MWc?oc=5",
+   "title": "Canva gets Kelly Steckelberg as new CFO - HR Katha",
+   "page_age": "2024-11-21"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSW9jaW5oSHdsSnI3UlM5VmpHSEJBMjZoY0czQ3RFLUdSZ2FubUlsM1lQWHZfZlNzeDNlajlxM2swRGFOeDVWdDVINURic3FrNVdwUjg3VHV2emNmOTBWU2JkVG5QTXN0ZDRGc3VkV0xGeDJGTzMwVWlLT012S3pMeDAwSDd3NlI4bFRJSnVXUkVCd2dCM3J4eERuV1UwckMwMEdQQ0NaWnpBT05NenNibUk3SFlOaEdmQkhaV3VUZGJlQQ?oc=5",
+   "title": "CFOs On the Move: Week ending Nov. 22 - CFO.com",
+   "page_age": "2024-11-22"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBNX0lISkhRRkdFWEI2alFYbUswVElTZXk5dWFxUWZORGNQOWhIa1VMU0JMclp3OHlfb2hrRVZaaG1RWm9SamdUOXBwSEpZT00?oc=5",
+   "title": "Who is the CFO of Canva in 2026? Kelly Steckelberg's Bio - Clay",
+   "page_age": "2024-07-19"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObGhJQlBobGxQZk9ya3ZEUk5xOEhrbVZsM0F4N0tMcUQzMnE5MjdvOUtOZ0lRZjhMZUpQY25WZzFfcmZ4a0hId0hpMjJVVTFULXZSLVhIOFFOUl9OZ2xQaUcxSGQ2MzNWU3E2clRZZXBpbDJiczFKZGZmNkxhNWRXdmJZdC0wbVZkLS1wNUtmNk9hMjY2Q1JLMUFjYkwxajZ0QkxFYU55Y0tVVTBnWEZCMHVxRW0teGF0ZmJvOXF3ajLSAcYBQVVfeXFMUDhfZHREX2FQOE11TURubk1ZWHdQckJFU3hxaGlGMUN2blFUSUdHVkNBckJZWlVYUnJoMjlGcUE3bi1FUU9LQkxoLXlvRnlnTTJ1VUFSZ3dRamx6dWJhQVVnZXdiLVBPQWZuTHNOam5kTV9kWmxwRXgxM2VKWC1MV1dVUmZmZmVteS1HeDNQS0FYTm8tVG4teUZIQmEtdm1Tb3F6Yk9IaWJNOVMtRl8tOEJhTFN5V2lJMXp2NjdsZmEza2VkVGhn?oc=5",
+   "title": "Canva appoints former zoom exec, Kelly Steckelberg as CFO - cfo.economictimes.indiatimes.com",
+   "page_age": "2024-11-19"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNenRjNEdwWm9oeXhVNi11eGhSWGs5R0hrX3NsU3JldThLQzdDbVJ3cTZNSWoyZDlnd2loMDg2TzNEcDRqdV83MTRXV19DQmZfQy1yelRXQjVTQy16OWtfM1hxT29GbWthaHBHM2dRYkVJOUVETkxrT1ZrS3RYNmZuU0l0S3RQcE84UndGQkxxNnN0TTF0dy1VMi1Ud3FGbGdEbmF5S0o5YjFqaWliZERsc09iT0V2Q2tYQjFXVA?oc=5",
+   "title": "Canva poaches former Zoom finance boss Kelly Steckelberg as IPO plans loom - The Nightly",
+   "page_age": "2024-11-18"
+  },
+  {
+   "url": "https://www.aol.com/news/company-kelly-steckelberg-zoom-cfo-092500654.html",
+   "title": "Company of the Year: Kelly Steckelberg, Zoom CFO",
+   "page_age": "2020-12-07"
+  },
+  {
+   "url": "https://www.investing.com/news/company-news/zoom-cfo-kelly-steckelberg-sells-shares-worth-over-317000-3368273",
+   "title": "Zoom CFO Kelly Steckelberg sells shares worth over $317,000",
+   "page_age": "2024-04-05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRkZkd1lRekFZNTFVV0FSS2lIWDVPelhHTVBYNXVCS3B2dVl2U3ZhU3NtRUcwczROSG95TzFaTklvaUg1cjdSNUxBOFRZOEU3OFZQZ1BzdmVDS0UxdVRwaFRoU1F1eFNQMTZ2RFkxRHpxTWYxVHk3OXY1YlZvYXBWaHA4RXRVLV9lOUZVdi1VbUNNVnJoZGpWalB1aFFyWHZ1Tkx0VW5DVk0wSVd3VGVYNnFmUHNUUVVZNVZuRE1sb1hkUQ?oc=5",
+   "title": "Zoom CFO Kelly Steckelberg Discusses Her Outlook on a Post-COVID World - MarketScale",
+   "page_age": "2026-04-03"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1vZWxmVDlSQUtVX3lLYVB0bG1TRjR4UjlEclpfUU80cGRaSGVHdUljSGV5M1ZYOF91SmlsX21WbHhrUEtkekx0aUlILWJ6Y2ZuQzVSRUtYX3AxdU1sb3c?oc=5",
+   "title": "Kelly Steckelberg - Forbes",
+   "page_age": "2020-10-13"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYW51UGtBNVNwNVVhRlgzUE5ncWg0VkRXRnFGV2h0bnBlX1VUWG1WMmV3bkh3czRGWjlnRmpkRjNNSFZweGZzWDVKOGdoM2FaclN4dnZXdnh4RXVTazBWZkFTem9ZWGh2dTRGajdNSVpadnZjRDJDaHlKeFNadExsY2ItQy14MVJVd0l3ME1YWkx5LU5YS1cxLVBPTdIBoAFBVV95cUxQRElJOC0xUjBRbFpIUWVVMlVPTFBlc21CYk9BZFNJMnpsMFo3LTZSYURWaXVtTzJOOE5rNm10QlZLZDN6eXJwR29PbzRHbkJlV0ZaSm1IZXhLVkc3YkRIOHl1M0FiT1RwOFlBSjBIbjV1ejRzMndZRTNoSzVValVxYnh6VnNheHNVWTRaRm85VF9iaWdxLXpVWk5SVVZoVzNC?oc=5",
+   "title": "Canva hires former Zoom CFO Kelly Steckelberg to run finance ahead of expected IPO - CNBC",
+   "page_age": "2024-11-18"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxON3k1U3cxZEV2bG90SGFFNnFTT20tZWowOXR3alhidU83TllNbVJoSkp2d05CUThWLVVDM1BEck16bTZ3Zk8wQ0JZekI4dDdyTHBwU0NWS3Fya0tfMHBrbm1RZ3hJVVc5OTZFNXByUkpnUElxUmR6QzNvcmxIdWF1QTB5eWJhSVhDa3ZMMDlWbkJFTmZGYS1VVU9qT2tDYVFzaDFMX3FB?oc=5",
+   "title": "Longtime Zoom Video CFO to step down - CFO Dive",
+   "page_age": "2024-08-22"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WNW0wMHFDb19GMEh4clJKam95dEQ0cmExd1FQem45X3R1aDVpZ0d2eGhfRmM2MndWNUVOQXRCUnJrRGpudjNlMzVRWVlhOFJkdVMxX0VOaFlUdDBmQlQxY0dUeXlEUnhZdkpoTDlIXzV2T3RpVVUwcUUzX0s?oc=5",
+   "title": "Exclusive | Meet the Highest Paid CFOs of 2023 - WSJ",
+   "page_age": "2024-06-24"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORGdlYnBUeW1BRGlvNURkRXlKbldmRFFoTnZUal82ZDR3R2M4dXNpSngzSzlEREtwSFM1UFVrQUxtR3RIQnppc0xNLW1STllBajV0aUhRQUZ5bVdMc0JPcS0ySVdKa29KaVEzZ29ZQTRtUnVKZ29sdUdoaWNDdDRJbWZVb0l1d2p0WkxsQlRQdXpQYnFZb3poUTgxNHlkRFFkS2U1WGRzVXAyNl8tY3V0R05nNWZyV1ZHdDVkWElZRDdSbjNSZmJydWxSdmNPQ2Y5dDdkTw?oc=5",
+   "title": "Andersen Accelerates Global Expansion with Six Acquisitions in Mexico and the United States - Funds Society",
+   "page_age": "2026-08-12"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9sMm9pTnhlQnk4Q0pEZzlaTnZsUUVLd28xX0ZudEZ5TlBXako1TFI0d0dZb2pxTm1RaGhUZFpyZVNUMWhyVlZ1bTlNUFBMeGZtTnBJT3RERE5mb2RIbmJKZg?oc=5",
+   "title": "Figma vs Canva Statistics 2026: Revenue, Users, AI - SQ Magazine",
+   "page_age": "2026-07-29"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbktLUTNodm9YeU8tSFZFWDdQdFppdTA5Q2tnd1diSGhCNWhmVGxscXlnejB0a3lzWHk0WGNkWWxkQ3o0VUxmcE9PcmI3X0lNUkFpczVFT3BhQnZBMDMtMFBPNkozVXdteG5LeFAtcURLZHJYc0FHLW9zei1pdVpxbjFKeG1zeGgyVU5oVVM2MGZ5SFRDUUVpNFRRRms5R3ZISW1ISUlWTmtSYzN5UENmdmc0SWk5NDM0ZHd4cWhPd0kwS3RDeDEw?oc=5",
+   "title": "Robinhood Ventures invests $25M in Canva - SaasRise",
+   "page_age": "2026-06-24"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX1VNZVNFX0tPekNYTEUwS1FsTXBzRjhnd2VXUFZ5akY4ejEyeVRVdndBU29hQXBKeklfSGNtdDZaMXYyRW1aYVhxV291YjhYZlZ0eWlyVHlfNEExUHdJOUVoQXJ6djl2bmJ5WWREQWxmblRIdlN5R1ZoVFVQZEl0amwxTkVFei1ONF9tcFlRbFJLNjZMZFFfWXFmdGQ0d29yQ05jcFBFdFROUGdNVFA2b1BCc3JDZw?oc=5",
+   "title": "Adobe Drops 40% From 52-Week High: Buy, Sell or Hold the Stock? - TradingView",
+   "page_age": "2026-07-22"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TS19IWWliYzFHUFNURkRsck9aLUVkb1BFbWlKeFQwNFh5OExXUUZOYWQ2YjR4Sl92RU1TT3VDYjBCQ1l0Rzc2cWVqZFJFOWRKV25fbTlaYw?oc=5",
+   "title": "Latest Canva Statistics (2026): Users & Market Share - DemandSage",
+   "page_age": "2026-10-21"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbThtRU9CVmlQZ1kzT2I5UXlpNC02NUxjdGtCX0F5XzhVcWdLNGFJajF0bUZaOXVlUVJDcllxUHV0NWFWNnQwc0ExZy0wR1h6SVI5VEhVYlRJcm1ub1JjbHhScVc3bXlEQjBxS0NUcklwcE1FNHZaRVN0Ry1RTGltSlhGUEZoOUU0YUktT05keWgyUENzeFNiUw?oc=5",
+   "title": "Confluent's earnings show solid execution as the company prepares for IBM takeover - Diginomica",
+   "page_age": "2026-02-12"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQU1Y4ek5aVUh6WGM5OHNGUUpYbTVuZWpXRVNkR1FOQWdWeGpXeGJyMXR1UnRpQzBESHV2U0VjanFkd2VTWFhnb3NEOTNQZHMyU1d0SG8wUnRJc09kQkh4MnFlYmZFTXVRbGlYdU1HbkNNTkRyakFIU2Y0WklGM0l1djBicDR4NEI1N1RweTJFWVUzdHBYLTFzWmwzMUVaRWN2cVlPSERxTmRMRmpTT0Y5d2Z3TQ?oc=5",
+   "title": "Live Nation Entertainment Full Year And Fourth Quarter 2025 Results - Live Nation Newsroom",
+   "page_age": "2026-08-15"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBMUTNfd2xhenRrWGtKR3NIVTlVenBqVGlBRzZWU21EcmlPc3Q2ZkJSSmNXbFo5WkY2OEQxWjVNaGdwZndhVzNXRlQzUDBsVHktRWVLNEtFME9rQWtxczRCc1E4WDdwTEZyRTRvX0piYXN6NUhWSzhwVHlYUFo0dw?oc=5",
+   "title": "Canva just bought Cavalry and MangoAI: Here\u2019s what\u2019s really happening! - Tech Funding News",
+   "page_age": "2026-02-24"
+  }
+ ],
+ "logs": [
+  [
+   "Searching: \"Kelly Steckelberg\" Canva",
+   null
+  ],
+  [
+   "9 new results",
+   {
+    "urls": [
+     "https://www.theaustralian.com.au/business/technology/canva-poaches-zoom-cfo-kelly-steckelberg-to-take-company-public/news-story/2b72ee82cb12dd81578ceacca2f50a11",
+     "https://www.nbcnewyork.com/news/business/money-report/canva-hires-former-zoom-cfo-kelly-steckelberg-to-run-finance-ahead-of-expected-ipo/5996467/",
+     "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWWtvXzRXa21yRGYxVVFHS0pleUs1ZlJQNTNMZ0d6bnZyVGRwNzRGaElQY3NtWi1fMy1YdV9VenVhSWYwcU9fdERxRWNORlBRczF2OW1JMUZIU1ZYemY2OVZXcXFBZFN1TVJhZmlINWd6WWhCMnZqc2FvTG14dUM5Vm5HVUhKcGh6a19zTU9BLUFqWk91MnZzb2dIQVQwc1UyX1JXNzcyRElqYk8tRUttclRNNA?oc=5",
+     "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNlhwbUhBbUk0OWwwaXNfWUZKd0QzYkJUR2o1Yy1mUVZjUVBDdnZ1Z1RMRjVZQlVwd09hcXRidnRXcC1LZTZ2S3EtT01CdDA3ZjhGWnJtQ2d4NkVRWERFdER6S09PSnhGY2VtSWp0bTA1d1BLSjdTdlRBVjN2Q2tyNkVITmRQRlN1THBUMGx0ZVRobWpKalFIbEdObEFHbjIwN0dyY0FDUEZFaDBhV0VqWnFR?oc=5",
+     "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc3NtQk45Q0xvdUctVHpCTUFBTS1FZHd6MjY2MDN2NTA4enBycVhUVUlUbDlEZl9oR21yajJxNnNXb3Zmd0RyVmtRdk1paG1GeEdkUlZYdWFBVDhJNlQ1b2tTQ0haMnRXSXVjZ1lmZ0lQbC1FcUo0UFBJekRfTVN1SFlTWm02MWc?oc=5",
+     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSW9jaW5oSHdsSnI3UlM5VmpHSEJBMjZoY0czQ3RFLUdSZ2FubUlsM1lQWHZfZlNzeDNlajlxM2swRGFOeDVWdDVINURic3FrNVdwUjg3VHV2emNmOTBWU2JkVG5QTXN0ZDRGc3VkV0xGeDJGTzMwVWlLT012S3pMeDAwSDd3NlI4bFRJSnVXUkVCd2dCM3J4eERuV1UwckMwMEdQQ0NaWnpBT05NenNibUk3SFlOaEdmQkhaV3VUZGJlQQ?oc=5",
+     "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBNX0lISkhRRkdFWEI2alFYbUswVElTZXk5dWFxUWZORGNQOWhIa1VMU0JMclp3OHlfb2hrRVZaaG1RWm9SamdUOXBwSEpZT00?oc=5",
+     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObGhJQlBobGxQZk9ya3ZEUk5xOEhrbVZsM0F4N0tMcUQzMnE5MjdvOUtOZ0lRZjhMZUpQY25WZzFfcmZ4a0hId0hpMjJVVTFULXZSLVhIOFFOUl9OZ2xQaUcxSGQ2MzNWU3E2clRZZXBpbDJiczFKZGZmNkxhNWRXdmJZdC0wbVZkLS1wNUtmNk9hMjY2Q1JLMUFjYkwxajZ0QkxFYU55Y0tVVTBnWEZCMHVxRW0teGF0ZmJvOXF3ajLSAcYBQVVfeXFMUDhfZHREX2FQOE11TURubk1ZWHdQckJFU3hxaGlGMUN2blFUSUdHVkNBckJZWlVYUnJoMjlGcUE3bi1FUU9LQkxoLXlvRnlnTTJ1VUFSZ3dRamx6dWJhQVVnZXdiLVBPQWZuTHNOam5kTV9kWmxwRXgxM2VKWC1MV1dVUmZmZmVteS1HeDNQS0FYTm8tVG4teUZIQmEtdm1Tb3F6Yk9IaWJNOVMtRl8tOEJhTFN5V2lJMXp2NjdsZmEza2VkVGhn?oc=5",
+     "https://news.google.com/rss/articles/CBMivAFBVV95cUxNenRjNEdwWm9oeXhVNi11eGhSWGs5R0hrX3NsU3JldThLQzdDbVJ3cTZNSWoyZDlnd2loMDg2TzNEcDRqdV83MTRXV19DQmZfQy1yelRXQjVTQy16OWtfM1hxT29GbWthaHBHM2dRYkVJOUVETkxrT1ZrS3RYNmZuU0l0S3RQcE84UndGQkxxNnN0TTF0dy1VMi1Ud3FGbGdEbmF5S0o5YjFqaWliZERsc09iT0V2Q2tYQjFXVA?oc=5"
+    ]
+   }
+  ],
+  [
+   "Searching: \"Kelly Steckelberg\"",
+   null
+  ],
+  [
+   "7 new results",
+   {
+    "urls": [
+     "https://www.aol.com/news/company-kelly-steckelberg-zoom-cfo-092500654.html",
+     "https://www.investing.com/news/company-news/zoom-cfo-kelly-steckelberg-sells-shares-worth-over-317000-3368273",
+     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRkZkd1lRekFZNTFVV0FSS2lIWDVPelhHTVBYNXVCS3B2dVl2U3ZhU3NtRUcwczROSG95TzFaTklvaUg1cjdSNUxBOFRZOEU3OFZQZ1BzdmVDS0UxdVRwaFRoU1F1eFNQMTZ2RFkxRHpxTWYxVHk3OXY1YlZvYXBWaHA4RXRVLV9lOUZVdi1VbUNNVnJoZGpWalB1aFFyWHZ1Tkx0VW5DVk0wSVd3VGVYNnFmUHNUUVVZNVZuRE1sb1hkUQ?oc=5",
+     "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1vZWxmVDlSQUtVX3lLYVB0bG1TRjR4UjlEclpfUU80cGRaSGVHdUljSGV5M1ZYOF91SmlsX21WbHhrUEtkekx0aUlILWJ6Y2ZuQzVSRUtYX3AxdU1sb3c?oc=5",
+     "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYW51UGtBNVNwNVVhRlgzUE5ncWg0VkRXRnFGV2h0bnBlX1VUWG1WMmV3bkh3czRGWjlnRmpkRjNNSFZweGZzWDVKOGdoM2FaclN4dnZXdnh4RXVTazBWZkFTem9ZWGh2dTRGajdNSVpadnZjRDJDaHlKeFNadExsY2ItQy14MVJVd0l3ME1YWkx5LU5YS1cxLVBPTdIBoAFBVV95cUxQRElJOC0xUjBRbFpIUWVVMlVPTFBlc21CYk9BZFNJMnpsMFo3LTZSYURWaXVtTzJOOE5rNm10QlZLZDN6eXJwR29PbzRHbkJlV0ZaSm1IZXhLVkc3YkRIOHl1M0FiT1RwOFlBSjBIbjV1ejRzMndZRTNoSzVValVxYnh6VnNheHNVWTRaRm85VF9iaWdxLXpVWk5SVVZoVzNC?oc=5",
+     "https://news.google.com/rss/articles/CBMipgFBVV95cUxON3k1U3cxZEV2bG90SGFFNnFTT20tZWowOXR3alhidU83TllNbVJoSkp2d05CUThWLVVDM1BEck16bTZ3Zk8wQ0JZekI4dDdyTHBwU0NWS3Fya0tfMHBrbm1RZ3hJVVc5OTZFNXByUkpnUElxUmR6QzNvcmxIdWF1QTB5eWJhSVhDa3ZMMDlWbkJFTmZGYS1VVU9qT2tDYVFzaDFMX3FB?oc=5",
+     "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WNW0wMHFDb19GMEh4clJKam95dEQ0cmExd1FQem45X3R1aDVpZ0d2eGhfRmM2MndWNUVOQXRCUnJrRGpudjNlMzVRWVlhOFJkdVMxX0VOaFlUdDBmQlQxY0dUeXlEUnhZdkpoTDlIXzV2T3RpVVUwcUUzX0s?oc=5"
+    ]
+   }
+  ],
+  [
+   "Searching: Canva funding acquisitions expansion earnings",
+   null
+  ],
+  [
+   "8 new results",
+   {
+    "urls": [
+     "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORGdlYnBUeW1BRGlvNURkRXlKbldmRFFoTnZUal82ZDR3R2M4dXNpSngzSzlEREtwSFM1UFVrQUxtR3RIQnppc0xNLW1STllBajV0aUhRQUZ5bVdMc0JPcS0ySVdKa29KaVEzZ29ZQTRtUnVKZ29sdUdoaWNDdDRJbWZVb0l1d2p0WkxsQlRQdXpQYnFZb3poUTgxNHlkRFFkS2U1WGRzVXAyNl8tY3V0R05nNWZyV1ZHdDVkWElZRDdSbjNSZmJydWxSdmNPQ2Y5dDdkTw?oc=5",
+     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9sMm9pTnhlQnk4Q0pEZzlaTnZsUUVLd28xX0ZudEZ5TlBXako1TFI0d0dZb2pxTm1RaGhUZFpyZVNUMWhyVlZ1bTlNUFBMeGZtTnBJT3RERE5mb2RIbmJKZg?oc=5",
+     "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbktLUTNodm9YeU8tSFZFWDdQdFppdTA5Q2tnd1diSGhCNWhmVGxscXlnejB0a3lzWHk0WGNkWWxkQ3o0VUxmcE9PcmI3X0lNUkFpczVFT3BhQnZBMDMtMFBPNkozVXdteG5LeFAtcURLZHJYc0FHLW9zei1pdVpxbjFKeG1zeGgyVU5oVVM2MGZ5SFRDUUVpNFRRRms5R3ZISW1ISUlWTmtSYzN5UENmdmc0SWk5NDM0ZHd4cWhPd0kwS3RDeDEw?oc=5",
+     "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX1VNZVNFX0tPekNYTEUwS1FsTXBzRjhnd2VXUFZ5akY4ejEyeVRVdndBU29hQXBKeklfSGNtdDZaMXYyRW1aYVhxV291YjhYZlZ0eWlyVHlfNEExUHdJOUVoQXJ6djl2bmJ5WWREQWxmblRIdlN5R1ZoVFVQZEl0amwxTkVFei1ONF9tcFlRbFJLNjZMZFFfWXFmdGQ0d29yQ05jcFBFdFROUGdNVFA2b1BCc3JDZw?oc=5",
+     "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TS19IWWliYzFHUFNURkRsck9aLUVkb1BFbWlKeFQwNFh5OExXUUZOYWQ2YjR4Sl92RU1TT3VDYjBCQ1l0Rzc2cWVqZFJFOWRKV25fbTlaYw?oc=5",
+     "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbThtRU9CVmlQZ1kzT2I5UXlpNC02NUxjdGtCX0F5XzhVcWdLNGFJajF0bUZaOXVlUVJDcllxUHV0NWFWNnQwc0ExZy0wR1h6SVI5VEhVYlRJcm1ub1JjbHhScVc3bXlEQjBxS0NUcklwcE1FNHZaRVN0Ry1RTGltSlhGUEZoOUU0YUktT05keWgyUENzeFNiUw?oc=5",
+     "https://news.google.com/rss/articles/CBMiswFBVV95cUxQU1Y4ek5aVUh6WGM5OHNGUUpYbTVuZWpXRVNkR1FOQWdWeGpXeGJyMXR1UnRpQzBESHV2U0VjanFkd2VTWFhnb3NEOTNQZHMyU1d0SG8wUnRJc09kQkh4MnFlYmZFTXVRbGlYdU1HbkNNTkRyakFIU2Y0WklGM0l1djBicDR4NEI1N1RweTJFWVUzdHBYLTFzWmwzMUVaRWN2cVlPSERxTmRMRmpTT0Y5d2Z3TQ?oc=5",
+     "https://news.google.com/rss/articles/CBMifkFVX3lxTFBMUTNfd2xhenRrWGtKR3NIVTlVenBqVGlBRzZWU21EcmlPc3Q2ZkJSSmNXbFo5WkY2OEQxWjVNaGdwZndhVzNXRlQzUDBsVHktRWVLNEtFME9rQWtxczRCc1E4WDdwTEZyRTRvX0piYXN6NUhWSzhwVHlYUFo0dw?oc=5"
+    ]
+   }
+  ],
+  [
+   "Research done \u2014 24 unique sources. Extracting structure\u2026",
+   null
+  ]
+ ]
+}

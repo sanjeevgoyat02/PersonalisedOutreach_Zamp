@@ -1,0 +1,188 @@
+{
+ "result": {
+  "status": "resolved",
+  "candidates": [
+   {
+    "id": "c1",
+    "full_name": "Jerome Rouquet",
+    "title": "CFO",
+    "company": "Goodyear",
+    "company_domain": null,
+    "location": null,
+    "evidence": "Jerome Rouquet is announced to join Goodyear as Chief Financial Officer (CFO), effective Dec. 1, 2026.",
+    "source_url": "https://finance.yahoo.com/markets/stocks/articles/goodyear-names-jerome-rouquet-chief-203000967.html",
+    "confidence": 1.0
+   }
+  ],
+  "role_change": {
+   "previous_company": "Visteon Corp.",
+   "current_company": "Goodyear",
+   "current_title": "CFO",
+   "current_company_domain": null,
+   "started": "2026-12-01",
+   "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/goodyear-names-jerome-rouquet-chief-203000967.html"
+  },
+  "notes": "Jerome Rouquet is transitioning from Visteon Corporation, where he served as CFO, to become the CFO of Goodyear effective December 1, 2026."
+ },
+ "sources": [
+  {
+   "url": "https://finance.yahoo.com/markets/stocks/articles/goodyear-names-jerome-rouquet-chief-203000967.html",
+   "title": "Goodyear Names Jerome Rouquet Chief Financial Officer",
+   "page_age": "2026-10-27"
+  },
+  {
+   "url": "https://www.rttnews.com/3703909/goodyear-tire-rubber-names-jerome-rouquet-cfo-from-december-1.aspx",
+   "title": "Goodyear Tire & Rubber Names Jerome Rouquet CFO From December 1",
+   "page_age": "2026-10-28"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/investing/markets/stocks/GT/pressreleases/8513115/goodyear-tire-appoints-jerome-rouquet-as-new-cfo/",
+   "title": "Goodyear Tire Appoints Jerome Rouquet as New CFO",
+   "page_age": "2026-10-28"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOWxNOUR5eGZJUUlHamdhdDBLQlZWekE2U2loMmlOdlhENENtMUVOWmItblhLc3kxN3lzem1CZXpJMDdzZ0huQVJ5cUZqWmw2QTIyZHdPT3JJcU9GQTVmaHdJMTNYTy02Qm5OSnc4VFcwTWNOekNnSHFkcUpqc1ppWXF4cWc5ZG1aUEU4eWM3b1poc0g1V005aUJCN216eFRuX2dJVFdJN1hwcVFSRDdr?oc=5",
+   "title": "Goodyear Names Chief Financial Officer - Modern Tire Dealer",
+   "page_age": "2026-10-27"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcGJkY0NEMnlvR3YyNng4Y3NVenMzUDBmOGU2RW44Nk1VeEotRHNoTG1vRFE5eXNCcHRxYVpmTkFwNlZ5bk9uSm85bEUwbVlPd3doYkYxaGVDcXR0MFhCLTlBcXFfNG1XVHVfM2kyLXV4c0VPRDVfVC1JcnVoTHF2eFdxNTNUcU1jVFlDTEVDYmYycHVCeV81dUhXdnQ5N2c0TWp6ak1iSFIwbGpUNThCU3hLUlVEOUxpUDdDdHJpQQ?oc=5",
+   "title": "CFOs On the Move: Week ending Oct. 30 - CFO.com",
+   "page_age": "2026-10-30"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTVI1T3ZiY3JlLTkwN1lvYno3aGZDZ3EzaGRxYTB4Z0trQzY2OXBzaE1zbjlkbmhQTEV4LXA3VlBNaUJpSS1mLUMzRHVvcXdNa0kzREZvRTBVaFB2em85T19UNGtrTVVPcV9NVXktZFF1UXZrSjRMLURkTGR1OEhvVmlENzUzZlNjTDR3QUhwZDhpa3ZNODkxUG91bVFoQQ?oc=5",
+   "title": "Goodyear hires its next CFO - Crain's Cleveland",
+   "page_age": "2026-10-28"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUXlMdXpWWElNX0pXbDAzMFFtOGkzczVZNFc2TjFZNk1HblFBMEx3bG5TamowX1BERmZCOXc1eVFwM0JxNHNUbjFMSU5zZHc1X3FkRF9TOUhWN0cyYzJZUDI1dkV6TDJOZ0R3M3dIUFhEUmZwQmh0S1BqS0ZqWEVMRmlQTEs3dw?oc=5",
+   "title": "Goodyear hires Jerome Rouquet as next CFO - Tire Business",
+   "page_age": "2026-10-27"
+  },
+  {
+   "url": "https://www.marketscreener.com/insider/JRME-ROUQUET-A11S5C/",
+   "title": "J\u00e9r\u00f4me Rouquet",
+   "page_age": "2026-10-29"
+  },
+  {
+   "url": "https://kalkinemedia.com/us/news/announcements/jerome-rouquet-to-join-goodyear-as-cfo-starting-december-1-2026",
+   "title": "Jerome Rouquet to Join Goodyear as CFO Starting December 1, 2026",
+   "page_age": "2026-10-27"
+  },
+  {
+   "url": "https://www.marketscreener.com/news/visteon-cfo-jerome-rouquet-to-depart-ce785cddd089f226",
+   "title": "Visteon CFO Jerome Rouquet to Depart",
+   "page_age": "2026-10-27"
+  },
+  {
+   "url": "https://kalkinemedia.com/us/news/announcements/visteon-appoints-colleen-myers-as-interim-cfo-following-jerome-rouquets-exit",
+   "title": "Visteon Appoints Colleen Myers as Interim CFO Following Jerome Rouquet's Exit",
+   "page_age": "2026-10-27"
+  },
+  {
+   "url": "https://auto.economictimes.indiatimes.com/news/industry/visteon-appoints-jerome-rouquet-as-senior-vice-president-finance-and-cfo/72906205",
+   "title": "Visteon appoints Jerome Rouquet as senior vice president, finance, and CFO",
+   "page_age": "2019-12-20"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XazlwQnZEWDFVOERvWV9YRUtsYlYxYVRRdzAwQzFRazJlb3NqSzM0R09FTWNhWTFFZVN5MmN5LUJpVTB6V0xvamxQdnhEU1RGNk4wZ29PcEFsWTl6aHpqVno4SUJ4ekwxUVZMT1ZFUzZVaTA?oc=5",
+   "title": "Goodyear Tire & Rubber Company - Britannica",
+   "page_age": "2026-11-12"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM3BBYVNVTWlORjNpSGEzYUp0a05qUXpqclR0VWpuc0FFMXRmdWwyNUltNVBLT1BvQ3daUm5RcWpybWMxSUtJUl9TQXYtVWlOZ2tjWFpxUWpkaGVoczd3RFF4WkVYdEcyQ0xzZC1ydExlVVlYREpoZFJobEhjMko4T0NWNXg2ckxKWUlQT2NfQk1aZzh0OXFwNDVlS3U4dEtuRmk4Qnlsd0NYRmM?oc=5",
+   "title": "Goodyear Announces Fourth Quarter and Full-Year 2025 Financial Results - Goodyear",
+   "page_age": "2026-02-09"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRzA5bl8zNnJfLU9YWXRHZTBtYnFDdUpaZ0tmSVUxcHlXOG0zeFY3eVRWaXQwUWViZ0hyWjlYeW5QU1FWMFotSGdnZERjUVREOUVCaksxVUZOa2lFSF85Z0s3YkFPQkRqeldXLXJ6RlE5N2JKTzkxNXNIVEY4LXVlSzVlXzcwckNpNHc?oc=5",
+   "title": "PE Weekly: Gemspring Carves out Goodyear Chemicals Biz; The Telegraph Acquired - ACG Insights",
+   "page_age": "2025-05-29"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS0duNXA0M1lJZFJjMFhYTm01Sk81TmtiRFBWbWZseGNpMG5vSzdzTHRORmNqbWh6MnZZWHMzTHlSNFdFS0xEbk5YSjFmT3h3NGFIX1BJaU5vbVk2R25RQnJrNzJ0ZEZBWmtSZmN0MXY1d2pZb2dnS0dya1VMRHhKZVN6UDl6TFJxOUpFWV92eDdEcnlSQmt2N3F5WnRQZW92SDFhUw?oc=5",
+   "title": "Goodyear Announces Second Quarter 2026 Results - PR Newswire",
+   "page_age": "2026-08-05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUW5MWUVSSlVOYVRtU0hfSk9ZUU5JVVNMRzVmT244bWowdHV3ZkFNaDhpRGZib0szZFZNZWJYNjlJLUJtVkdiNUtOaU5UNG5Qb05JZlNxZDIxUmEySG45b0xkbGc0ZUpnSDZOVV9weDlCMk1FeUgyOWRodGwzWFFXc05Rajh1SjhxZnBR?oc=5",
+   "title": "Yokohama Rubber acquires Goodyear\u2019s OTR business for $905m - Yahoo Finance",
+   "page_age": "2025-02-04"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1YeTRJLTBVb2Fsdmp1bTFRWkQ1UWxvOG1iRWtuYnJhcWYxcjl3RlQtLUEtLWl4RmlvYzdCZlFkMTd4bVNaNXpvQkU4LXlsV0hjYThIc3l2QzVaa1NaZWU1MHpsc3hnTFl0MlVZ?oc=5",
+   "title": "Goodyear OTR Tire Sale Finalized in $905M Deal with Yokohama - Tire Review Magazine",
+   "page_age": "2025-02-03"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWVdydWlqWU1JbDV3Qm56VkU5dFFmMUppaHU5MER3OEU5QTFWVVhHVTFmRTNaMFhTNmdWVm5kd0J4SG52dXlSWXMxNElkcXpGbldsaWR3QlBEQWRKdXViYUxwM3oxMzU3cVI3cXhpWUh3bVpKa3V4R2p6b2MxaTNIb0lGc1ZOa2g0cXVYWU5YTE56bUtVczRkX1NXSkpYM1RtWFJWVXpOaTk3djJI?oc=5",
+   "title": "Goodyear Announces Q3 2025 Results, Completes Sale of Chemical Business - Goodyear",
+   "page_age": "2025-11-03"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOd2lPSjItOUxsUFptUG9FV3hHQkFsNnMwNG50NVI4TWVqNTVLN09qWFE2TXBwd0hfaUNkYW9Mc3RlSC1NTG5HRDFNUjRZNlQ4T2Vydno0ZFpoeklpNHlISXJOR1llSzhRVVFrSnBISW1yUkdhN2l3bVlLSVhLMkhnU1FKNmlQc0FLeFEyVUVZS1RReHpobjUtRmVybHcxLTRVdGE0?oc=5",
+   "title": "Goodyear Announces First Quarter 2026 Results - PR Newswire",
+   "page_age": "2026-05-06"
+  }
+ ],
+ "logs": [
+  [
+   "Searching: \"Jerome Rouquet\" Goodyear",
+   null
+  ],
+  [
+   "7 new results",
+   {
+    "urls": [
+     "https://finance.yahoo.com/markets/stocks/articles/goodyear-names-jerome-rouquet-chief-203000967.html",
+     "https://www.rttnews.com/3703909/goodyear-tire-rubber-names-jerome-rouquet-cfo-from-december-1.aspx",
+     "https://www.theglobeandmail.com/investing/markets/stocks/GT/pressreleases/8513115/goodyear-tire-appoints-jerome-rouquet-as-new-cfo/",
+     "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOWxNOUR5eGZJUUlHamdhdDBLQlZWekE2U2loMmlOdlhENENtMUVOWmItblhLc3kxN3lzem1CZXpJMDdzZ0huQVJ5cUZqWmw2QTIyZHdPT3JJcU9GQTVmaHdJMTNYTy02Qm5OSnc4VFcwTWNOekNnSHFkcUpqc1ppWXF4cWc5ZG1aUEU4eWM3b1poc0g1V005aUJCN216eFRuX2dJVFdJN1hwcVFSRDdr?oc=5",
+     "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcGJkY0NEMnlvR3YyNng4Y3NVenMzUDBmOGU2RW44Nk1VeEotRHNoTG1vRFE5eXNCcHRxYVpmTkFwNlZ5bk9uSm85bEUwbVlPd3doYkYxaGVDcXR0MFhCLTlBcXFfNG1XVHVfM2kyLXV4c0VPRDVfVC1JcnVoTHF2eFdxNTNUcU1jVFlDTEVDYmYycHVCeV81dUhXdnQ5N2c0TWp6ak1iSFIwbGpUNThCU3hLUlVEOUxpUDdDdHJpQQ?oc=5",
+     "https://news.google.com/rss/articles/CBMingFBVV95cUxQTVI1T3ZiY3JlLTkwN1lvYno3aGZDZ3EzaGRxYTB4Z0trQzY2OXBzaE1zbjlkbmhQTEV4LXA3VlBNaUJpSS1mLUMzRHVvcXdNa0kzREZvRTBVaFB2em85T19UNGtrTVVPcV9NVXktZFF1UXZrSjRMLURkTGR1OEhvVmlENzUzZlNjTDR3QUhwZDhpa3ZNODkxUG91bVFoQQ?oc=5",
+     "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUXlMdXpWWElNX0pXbDAzMFFtOGkzczVZNFc2TjFZNk1HblFBMEx3bG5TamowX1BERmZCOXc1eVFwM0JxNHNUbjFMSU5zZHc1X3FkRF9TOUhWN0cyYzJZUDI1dkV6TDJOZ0R3M3dIUFhEUmZwQmh0S1BqS0ZqWEVMRmlQTEs3dw?oc=5"
+    ]
+   }
+  ],
+  [
+   "Searching: \"Jerome Rouquet\"",
+   null
+  ],
+  [
+   "5 new results",
+   {
+    "urls": [
+     "https://www.marketscreener.com/insider/JRME-ROUQUET-A11S5C/",
+     "https://kalkinemedia.com/us/news/announcements/jerome-rouquet-to-join-goodyear-as-cfo-starting-december-1-2026",
+     "https://www.marketscreener.com/news/visteon-cfo-jerome-rouquet-to-depart-ce785cddd089f226",
+     "https://kalkinemedia.com/us/news/announcements/visteon-appoints-colleen-myers-as-interim-cfo-following-jerome-rouquets-exit",
+     "https://auto.economictimes.indiatimes.com/news/industry/visteon-appoints-jerome-rouquet-as-senior-vice-president-finance-and-cfo/72906205"
+    ]
+   }
+  ],
+  [
+   "Searching: Goodyear corporate news acquisitions funding",
+   null
+  ],
+  [
+   "8 new results",
+   {
+    "urls": [
+     "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XazlwQnZEWDFVOERvWV9YRUtsYlYxYVRRdzAwQzFRazJlb3NqSzM0R09FTWNhWTFFZVN5MmN5LUJpVTB6V0xvamxQdnhEU1RGNk4wZ29PcEFsWTl6aHpqVno4SUJ4ekwxUVZMT1ZFUzZVaTA?oc=5",
+     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM3BBYVNVTWlORjNpSGEzYUp0a05qUXpqclR0VWpuc0FFMXRmdWwyNUltNVBLT1BvQ3daUm5RcWpybWMxSUtJUl9TQXYtVWlOZ2tjWFpxUWpkaGVoczd3RFF4WkVYdEcyQ0xzZC1ydExlVVlYREpoZFJobEhjMko4T0NWNXg2ckxKWUlQT2NfQk1aZzh0OXFwNDVlS3U4dEtuRmk4Qnlsd0NYRmM?oc=5",
+     "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRzA5bl8zNnJfLU9YWXRHZTBtYnFDdUpaZ0tmSVUxcHlXOG0zeFY3eVRWaXQwUWViZ0hyWjlYeW5QU1FWMFotSGdnZERjUVREOUVCaksxVUZOa2lFSF85Z0s3YkFPQkRqeldXLXJ6RlE5N2JKTzkxNXNIVEY4LXVlSzVlXzcwckNpNHc?oc=5",
+     "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS0duNXA0M1lJZFJjMFhYTm01Sk81TmtiRFBWbWZseGNpMG5vSzdzTHRORmNqbWh6MnZZWHMzTHlSNFdFS0xEbk5YSjFmT3h3NGFIX1BJaU5vbVk2R25RQnJrNzJ0ZEZBWmtSZmN0MXY1d2pZb2dnS0dya1VMRHhKZVN6UDl6TFJxOUpFWV92eDdEcnlSQmt2N3F5WnRQZW92SDFhUw?oc=5",
+     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUW5MWUVSSlVOYVRtU0hfSk9ZUU5JVVNMRzVmT244bWowdHV3ZkFNaDhpRGZib0szZFZNZWJYNjlJLUJtVkdiNUtOaU5UNG5Qb05JZlNxZDIxUmEySG45b0xkbGc0ZUpnSDZOVV9weDlCMk1FeUgyOWRodGwzWFFXc05Rajh1SjhxZnBR?oc=5",
+     "https://news.google.com/rss/articles/CBMia0FVX3lxTE1YeTRJLTBVb2Fsdmp1bTFRWkQ1UWxvOG1iRWtuYnJhcWYxcjl3RlQtLUEtLWl4RmlvYzdCZlFkMTd4bVNaNXpvQkU4LXlsV0hjYThIc3l2QzVaa1NaZWU1MHpsc3hnTFl0MlVZ?oc=5",
+     "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWVdydWlqWU1JbDV3Qm56VkU5dFFmMUppaHU5MER3OEU5QTFWVVhHVTFmRTNaMFhTNmdWVm5kd0J4SG52dXlSWXMxNElkcXpGbldsaWR3QlBEQWRKdXViYUxwM3oxMzU3cVI3cXhpWUh3bVpKa3V4R2p6b2MxaTNIb0lGc1ZOa2g0cXVYWU5YTE56bUtVczRkX1NXSkpYM1RtWFJWVXpOaTk3djJI?oc=5",
+     "https://news.google.com/rss/articles/CBMiowFBVV95cUxOd2lPSjItOUxsUFptUG9FV3hHQkFsNnMwNG50NVI4TWVqNTVLN09qWFE2TXBwd0hfaUNkYW9Mc3RlSC1NTG5HRDFNUjRZNlQ4T2Vydno0ZFpoeklpNHlISXJOR1llSzhRVVFrSnBISW1yUkdhN2l3bVlLSVhLMkhnU1FKNmlQc0FLeFEyVUVZS1RReHpobjUtRmVybHcxLTRVdGE0?oc=5"
+    ]
+   }
+  ],
+  [
+   "Research done \u2014 20 unique sources. Extracting structure\u2026",
+   null
+  ]
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "result": {
+  "subject_lines": [
+   "canva's mcp rollout and ap automation",
+   "ai agents at canva and finance ops",
+   "scaling ap as canva rolls out mcp"
+  ],
+  "body": "Kelly, I saw that Canva recently made MCP generally available to let developers embed AI tools into agents.\n\nWhen engineering and product teams push AI agent initiatives, finance operations often face similar pressure to automate back-office workflows as invoice volumes scale.\n\nLedgerline builds AI agents that take invoices from inbox to ERP without adding headcount, handling messy PDFs, PO matching, and exceptions while keeping every decision auditable.\n\nAre you seeing finance automation keep pace with the AI feature rollouts on the product side, or is AP still heavily manual?\n\nJordan Reyes\nAccount Executive, Ledgerline",
+  "claims": [
+   {
+    "text": "Canva recently made MCP generally available to let developers embed AI tools into agents",
+    "signal_id": "s4"
+   }
+  ],
+  "rep_notes": "Verify Kelly Steckelberg is still the CFO at Canva before sending."
+ }
+}

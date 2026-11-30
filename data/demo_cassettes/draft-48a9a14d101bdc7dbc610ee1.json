@@ -1,0 +1,17 @@
+{
+ "result": {
+  "subject_lines": [
+   "goodyear invoice processing",
+   "ap automation at goodyear",
+   "scaling ap at goodyear"
+  ],
+  "body": "Jerome,\n\nI saw the news that you stepped into the CFO role at Goodyear.\n\nAs you settle into your first months and evaluate cost structures, back-office overhead is likely up for review. Ledgerline builds AI agents that take invoices from inbox to ERP\u2014handling extraction, PO matching, and exceptions\u2014so AP teams scale without adding headcount.\n\nHow are you currently tackling invoice processing volume growth across your business units?\n\nJordan Reyes\nAccount Executive, Ledgerline",
+  "claims": [
+   {
+    "text": "Jerome Rouquet was appointed as the Chief Financial Officer of Goodyear, effective December 1, 2026.",
+    "signal_id": "s1"
+   }
+  ],
+  "rep_notes": "Verify that Jerome has officially transitioned into the CFO role and that no other leadership changes have occurred since."
+ }
+}

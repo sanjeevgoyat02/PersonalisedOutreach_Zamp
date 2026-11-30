@@ -1,0 +1,16 @@
+{
+ "result": {
+  "subject_lines": [
+   "atlanta cvb ap changes",
+   "managing invoice volume at atlanta cvb"
+  ],
+  "body": "Josh,\n\nI saw that Atlanta Convention & Visitors Bureau recently promoted Bruno Njiensi to Accounts Payable Manager.\n\nWhen teams grow or promote internally in AP, invoice handling usually scales faster than headcount. Manual tasks like PO matching and exception handling end up slowing down the month-end close.\n\nLedgerline uses AI agents to take invoices from inbox to ERP without a rip-and-replace.\n\nHow are you currently managing invoice volume growth without adding more manual clerks?",
+  "claims": [
+   {
+    "text": "Atlanta Convention & Visitors Bureau recently promoted Bruno Njiensi to Accounts Payable Manager.",
+    "signal_id": "s4"
+   }
+  ],
+  "rep_notes": "Verify that Josh Baer still oversees or works closely with the AP team following Bruno Njiensi's promotion."
+ }
+}

@@ -1,0 +1,206 @@
+{
+ "result": {
+  "status": "resolved",
+  "candidates": [
+   {
+    "id": "c1",
+    "full_name": "Mike Scarpelli",
+    "title": "Former CFO (Board Member)",
+    "company": "ClickHouse",
+    "company_domain": null,
+    "location": null,
+    "evidence": "Mike Scarpelli retired as CFO of Snowflake in September 2025 and joined ClickHouse as a board member in September 2026.",
+    "source_url": "https://venturebeat.com/business/clickhouse-appoints-mike-scarpelli-former-snowflake-and-servicenow-cfo-to-board-of-directors",
+    "confidence": 1.0
+   }
+  ],
+  "role_change": {
+   "previous_company": "Snowflake",
+   "current_company": "ClickHouse",
+   "current_title": "Board Member",
+   "current_company_domain": null,
+   "started": "2026-09-22",
+   "evidence_url": "https://venturebeat.com/business/clickhouse-appoints-mike-scarpelli-former-snowflake-and-servicenow-cfo-to-board-of-directors"
+  },
+  "notes": "Mike Scarpelli retired from Snowflake as CFO in September 2025 and subsequently joined ClickHouse's board of directors in September 2026."
+ },
+ "sources": [
+  {
+   "url": "https://venturebeat.com/business/clickhouse-appoints-mike-scarpelli-former-snowflake-and-servicenow-cfo-to-board-of-directors",
+   "title": "ClickHouse Appoints Mike Scarpelli, Former Snowflake and ServiceNow CFO, to Board of Directors",
+   "page_age": "2026-09-22"
+  },
+  {
+   "url": "https://uk.finance.yahoo.com/news/why-snowflake-snow-shares-getting-161613226.html",
+   "title": "Why Snowflake (SNOW) Shares Are Getting Obliterated Today",
+   "page_age": "2025-09-04"
+  },
+  {
+   "url": "https://finance.yahoo.com/quote/SNOW/earnings/SNOW-Q1-2026-earnings_call-320613.html",
+   "title": "Snowflake Inc. (SNOW) Q1 FY2026 earnings call transcript",
+   "page_age": "2025-05-21"
+  },
+  {
+   "url": "https://finance.yahoo.com/quote/5Q5.HA/earnings/5Q5.HA-Q1-2026-earnings_call-320613.html",
+   "title": "Snowflake Inc. R (5Q5.HA) Q1 FY2026 earnings call transcript",
+   "page_age": "2025-05-21"
+  },
+  {
+   "url": "https://www.msn.com/en-us/money/executive-leadership-and-management/snowflake-shares-are-falling-after-hours-here-s-why/vi-AA1LTELe",
+   "title": "Snowflake Shares Are Falling After Hours: Here's Why",
+   "page_age": "2025-09-03"
+  },
+  {
+   "url": "https://seekingalpha.com/article/4716334-snowflake-inc-snow-q2-2025-earnings-call-transcript",
+   "title": "Snowflake Inc. (SNOW) Q2 2025 Earnings Call Transcript",
+   "page_age": "2024-08-21"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMmtKT0wyTV9Qd05qRWhYUURzZF9hQmIzVWtpdzluaEk1NmF1N21Ia2FueHBfaGlmeElDSEtyMEtwUWRUbnlmMlFrMlZyNTRkNFItWDFuRGxjX0dvYnJMZ192LW44ZUdoVVVpR3BQLV9uZ0FaX205OWVZTVdIT1IxRThiOExKd1RsV3RaR0hrbVF2OUQ3QlpVNHp0OFM0U0h4Qmc?oc=5",
+   "title": "ClickHouse Names Former Snowflake CFO Mike Scarpelli to Board - citybiz",
+   "page_age": "2026-09-22"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS2xZWnJ3dEdtWEY1a3pjd0xJQmUwc01qQllFd0hQZC1vb1U5OERBMXZZS2hWZ0pERzFPVVBWaXNoUWc1cW5ibEdQd2dMRF9VQ29ael8zYTRnNkdIb2wxRUZUX2dhYWdqVGI2c01yMEhwSVFVbjdnSlBmUTdOaWY5WkpTaWZlM0tQRklyNnZxWW9zd1ZIUEFSWHpqREFNS0FxRUpac3RJN2JybXlM?oc=5",
+   "title": "Snowflake Appoints Brian Robins as Chief Financial Officer - Snowflake",
+   "page_age": "2025-09-03"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORWdqdmRoR3BNeGhvQ0IzM1lSN1FyeG5GMl9CQmZNLWhmWFVnTFcyNTk5UE1kVFpJc3R1c0pLTjFQMV81UmJDc1ZjMEllc3RIVi1UMXhTREhIUjdyb0ZmWUFzVVhTbDVOeWtnQXUxanRmOFZRMy04N2NpSWFzamVGSS15Y0Jranc2UVhNQWE0cV9qVzZNRld3SDBlS1Z2NmdC?oc=5",
+   "title": "Navigating Consumption-Based Pricing with Mike Scarpelli, CFO of Snowflake - Lightspeed Venture Partners",
+   "page_age": "2021-05-14"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORzVSQ0VDdGRwRzZvNmFxd1YxQ2hKM01Kb25xUWxwTHU5TFozX0hLbGI4MXVKdzQ4bnpCOEM0X0o2MHA2Y3Nva01IZ2ttWXhHeEFoNzFmOXQ5VE5pTk85d2M4OVNybTc5b19qX0tiOXNNSWVTT3ZGeFk4dmRrcHQ2VmpRZlpwVEoyUHBjajZn?oc=5",
+   "title": "Hindsight 2020: An unlikely road to Snowflake\u2019s CFO seat - CFO Dive",
+   "page_age": "2023-03-23"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNldVajkzS1pQYkIyTjhoaW1hZy1KeG5SbHFSTENoSUNnVXh3cVdoOWwyYk9wUG1iU2xVQm5Oc2Jqd25aX3hFQXIyeFVuZFBndHFLSmk1Y3kxVlZtWUF0Q1FwbS16LXpoenA0b1lpRzhfWldoR1lhd1VVa0stMWQwaDE5YkMzeWt3VGNiWjNaVENuc1RudVpseDA3VUdoTlNONGdxaS1BOVoyRTB5SnRiT0ZUb3dIRm9MbFlGalV4Q1dpUQ?oc=5",
+   "title": "Snowflake stock falls after CFO Scarpelli announces retirement - Investing.com",
+   "page_age": "2025-09-03"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVDFLZHg5Ml9kcUwxMTdSSDcwMG02SG1DVkhOWXhJdWdTd21YNDJTaHIzblFLUDdGWVl2MzJTemNSc2lZTmE5ZGJtUXc3cHZGZlh5NGxERjQ2WThXcDJYVGlJaFdmTjY2aTliY2NheDliMGF2ZDVTeEJ0aXk1T210MWY3NFhQMnFzRER3VzhpU3dINFNuOTFWQ25KaGJWR2t0eVFNTjdXc9IBrAFBVV95cUxNOHlxdnpUY1hXY3JiVUFKdVBqcmdrN0t1VXZaSHVRN2U3TDktVTBQdG9ENjdjdC1XM3BHWTloRVdza0lHamhsWmxOeUNPcUFmMVlWWHVaengtVU5qOF9hdUtPRzFDck1PRVJoenlJcTFkc2FVZlpZUnl4TzZaQk82T3JvZ05aXzdNZF9Ic0tKYkdJV1pESUxOaVRNNnRzNVc1Wl9NSzM0RVBCaVNp?oc=5",
+   "title": "Snowflake relocates executive office from California to Bozeman, Montana, as company goes distributed - CNBC",
+   "page_age": "2021-05-26"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNLTlKc1ZGMHV3QW1PU0s4OFk1TjljaV85NDVoVnk4dGt2NUJzWGtfMlhpOFZhWkltcHd0QUZhblM1RktSV2lXbGpmWXd4UVRkQ3pjVWFwTklHU25mYi1FSWh5ODJWNUpUN25aT2FBdTQycDRpZjZmMEUyZVRHZUU0TTFzcXYxQQ?oc=5",
+   "title": "Data Science: The Future of Corporate Finance - Snowflake",
+   "page_age": "2021-08-31"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOX1JEZDMzYVdRSUw3WndVbXZMSnVSWm5sUlM1RkwyTkFwMG9JVmhNX2haT1pHM3YzamQ0RmRBY0p2RGNSTmtTV3BhSW4zTzE4cmpXS0xCdExtQXh2UmE0dEVoaW1JWWxhTUtXbDhSTjdubDI2R0N6ZXN2NnNUOThUc3dPb1kwMVFYTlRnU2dDRkhDY0hwRU1NS1BvZWpqMC1zakZwVkllLVB3LWdueVZKcGhwcEtUUndmbm1Bbm1n?oc=5",
+   "title": "ClickHouse Appoints Mike Scarpelli, Former Snowflake and ServiceNow CFO, to Board of Directors - ReadITQuik",
+   "page_age": "2026-09-30"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOREp3WGRCa3BXbUprb1RmdnpYTEJtUmJNX2dEdXE5aWltdU5NSEsycFlLQUkyYlc4RGY5N0dkV1dVNUg3dmVnMnNmZU1VWVNTQTNpeEozNURaa2ZmMkl4aTlDcmc1S2xXMHl0RU9CQzlLUFVmNk5kNHRQTlJscHM1Q1Z6U1JDLWVJS1BGc0lEOWd6MkxHSDVhQ1Rna2FVR0hieERlY1Z1aDRPRjNYejF2aDhFYw?oc=5",
+   "title": "Jets and Gatorade Name Mike Scarpelli of Clarkstown South High School Coach of the Week - New York Jets",
+   "page_age": "2018-10-25"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNenVuSHVUR3lpTzdNYy1uTWdaVHpDSGt2eS1uaWZnalQwRmQ5RzZtVVBSYTViSTZvaXVkM29xb2ZXQjZ4dTZnbkN1QmxzcnUwbVoxLWRaNV81UlhvMVVQWTlzVnRPSDc3V2UtS1hZVC1tdXgxd25wajg0UlBjRzlPbjR3?oc=5",
+   "title": "Snowflake targets AI agent adoption with AWS deal, acquisition - CIO Dive",
+   "page_age": "2026-05-28"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWjhOX1pWMW53RnZFTHdPd3hMbEo3ODZscjY3T05QQzFaQVFrRmFRNTdKQmota1FFWVNmaXlvVWhYLWktZE4tNTlXNV9rdGtTSzBsc2U0R295SnJOX0NNaEhDMlJQTVNCZkU5b3hMbWgtYmNmZThXeUFOMDI1NWNEUldqOHpzVDR4bFZ1M3ZXOFlRYnlEa2taQ1hRSjFvbC1KcWFoRmc4MHZyQVRjZE9FbDNneEJfWDUtWXhEcTd0WGJwczRlTmRtUENjNl8xaTdjZ1dZ?oc=5",
+   "title": "Snowflake Reports Financial Results for the Fourth Quarter and Full-Year of Fiscal 2026 - Snowflake",
+   "page_age": "2026-02-25"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcFZXcjZMTjdRa3d2VE5qZHZNYzJFRjBwRlZpUTJDUVlrclBZSWhUcjkyTlBXTXEzRW5CcG5aVi1DSEpKbXBlbUU1Y3czZGZzSnpINThIRlFyWl9IZ0dHcnNCV3FpMjdsVnYwWHBIMXNRQm5FdUlncjlibEdaRjMtY3otc0RieFh6WFBieHpyOA?oc=5",
+   "title": "Snowflake: The Valuation Wipes Out Opportunity (NYSE:SNOW) - Seeking Alpha",
+   "page_age": "2026-06-30"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYWdQM3EtOXBqYzJlV3NUbXZrYUhveTc3ZFZSYTl5bmpmdlNoTGo1X2R0NG1UVUxGTGQxMVFheEdQRTktcHg1SldleFd4aGI5R0JRbm5odEoteEZ0WURpTlBvTnFndWx4UnFBbmN3YXY2MHJ5WmtVT3hJckU1Z25BUE9CQVJPcjcyaGhRdzJoMU95SVBTZVoxTURQT3FSV0xTdlE?oc=5",
+   "title": "This AI Infrastructure Stock Just Erased a Year of Losses in Sudden 40% Jump - Yahoo Finance",
+   "page_age": "2026-05-28"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWDNVbGo4S2Z2YWt3eUxFYTVYNXdGbUNQTHo0WHNNU2VBZ2VXNnBuTUZVaXZ5MWItend3MTRuQW5RUDBPZjR5M0ZrTmtxdXJtZ0NNdjNoenJBd2tTTmpkZlQxU01nVlF5clFCcWNtM3h0M2ZpcS1SMGVZZTE1YmtqajI2Unphd0dDdnhjSDlsNlJvRG9tbTdSSFo3bXFXLV85U3I2eGpZaGctTzg5SF9mZWMyQk9KYWpz?oc=5",
+   "title": "Does PLTR's One-Year Consolidation Offer a Buying Opportunity? - TradingView",
+   "page_age": "2026-09-14"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWGZjR1VmRUhmb0sxZEZldklhdEtEcjBjaHhNTzlmSGpxc243dzczWnZROW1WMDc0MnQzZFk2VmptTWxMWXE3N0tfdUl0SjFGNHAyZkNwV2N5SkFrbDdhcUw0djM2ZzhJZG5yY0JsaUVpT2VOeUUyb05xM1lGaDgwbkswdkxXanpWd3c2UTFvQ2NuUEhPSkVacG11VQ?oc=5",
+   "title": "Snowflake Plans $1B Acquisition of Observe to Expand AI-Powered Observability - DevOps.com",
+   "page_age": "2026-01-09"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcGpaOTBlUDYybUUtZWQxVjAxZEtlNFVfYTlKeHZ1OF9YSDM3ejVIVFdMU0hQNndDRnJJOWhsd0M3bkN1NFV2T0R5bmpVYndxRlBIZUhneGZXVWFRN05xMVRib1lUVFpLN2xScUd5clpuUURrazA2SzJMbk1YWFFKaEo0TjNsM2ZDVU9mdUl1bThlT3ZySjRqRHRjcjF3TDNHR0pHN0ROOGZWWW5TLVBGRW1EUmZ3Zw?oc=5",
+   "title": "The Numbers Behind Snowflake\u2019s $1 Billion App-Monitoring Acquisition - The Information",
+   "page_age": "2026-01-08"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQjk1RFhtSTdpOXBsdmdNR05EbkVEOWplRXJXTXBMbVhqWFhzYUtuTkpZa0JGTzdhbEM0QzM0UzE0YWJkQzMxaVZZSEU0OXVMdm1oNVRhejZqVEpVV3NMQVVLbGpLeXRZXzEwNmhfV00zUVBsRVNPQ0hiVEtDNUR3Und3UWlxWXVPaEpQOVhONEJSZ29ad0U4R0FBRTc1OWFZMXJrcXZYOWgzZ2ZqeV9nLU92dHhsVDI1NG9saWJldk5taEpO?oc=5",
+   "title": "Databricks annual revenue run rate hits $3 billion, compared to Snowflake\u2019s $3.77 billion - Constellation Research",
+   "page_age": "2026-01-22"
+  }
+ ],
+ "logs": [
+  [
+   "Searching: \"Mike Scarpelli\" Snowflake",
+   null
+  ],
+  [
+   "13 new results",
+   {
+    "urls": [
+     "https://venturebeat.com/business/clickhouse-appoints-mike-scarpelli-former-snowflake-and-servicenow-cfo-to-board-of-directors",
+     "https://uk.finance.yahoo.com/news/why-snowflake-snow-shares-getting-161613226.html",
+     "https://finance.yahoo.com/quote/SNOW/earnings/SNOW-Q1-2026-earnings_call-320613.html",
+     "https://finance.yahoo.com/quote/5Q5.HA/earnings/5Q5.HA-Q1-2026-earnings_call-320613.html",
+     "https://www.msn.com/en-us/money/executive-leadership-and-management/snowflake-shares-are-falling-after-hours-here-s-why/vi-AA1LTELe",
+     "https://seekingalpha.com/article/4716334-snowflake-inc-snow-q2-2025-earnings-call-transcript",
+     "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMmtKT0wyTV9Qd05qRWhYUURzZF9hQmIzVWtpdzluaEk1NmF1N21Ia2FueHBfaGlmeElDSEtyMEtwUWRUbnlmMlFrMlZyNTRkNFItWDFuRGxjX0dvYnJMZ192LW44ZUdoVVVpR3BQLV9uZ0FaX205OWVZTVdIT1IxRThiOExKd1RsV3RaR0hrbVF2OUQ3QlpVNHp0OFM0U0h4Qmc?oc=5",
+     "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS2xZWnJ3dEdtWEY1a3pjd0xJQmUwc01qQllFd0hQZC1vb1U5OERBMXZZS2hWZ0pERzFPVVBWaXNoUWc1cW5ibEdQd2dMRF9VQ29ael8zYTRnNkdIb2wxRUZUX2dhYWdqVGI2c01yMEhwSVFVbjdnSlBmUTdOaWY5WkpTaWZlM0tQRklyNnZxWW9zd1ZIUEFSWHpqREFNS0FxRUpac3RJN2JybXlM?oc=5",
+     "https://news.google.com/rss/articles/CBMioAFBVV95cUxORWdqdmRoR3BNeGhvQ0IzM1lSN1FyeG5GMl9CQmZNLWhmWFVnTFcyNTk5UE1kVFpJc3R1c0pLTjFQMV81UmJDc1ZjMEllc3RIVi1UMXhTREhIUjdyb0ZmWUFzVVhTbDVOeWtnQXUxanRmOFZRMy04N2NpSWFzamVGSS15Y0Jranc2UVhNQWE0cV9qVzZNRld3SDBlS1Z2NmdC?oc=5",
+     "https://news.google.com/rss/articles/CBMijgFBVV95cUxORzVSQ0VDdGRwRzZvNmFxd1YxQ2hKM01Kb25xUWxwTHU5TFozX0hLbGI4MXVKdzQ4bnpCOEM0X0o2MHA2Y3Nva01IZ2ttWXhHeEFoNzFmOXQ5VE5pTk85d2M4OVNybTc5b19qX0tiOXNNSWVTT3ZGeFk4dmRrcHQ2VmpRZlpwVEoyUHBjajZn?oc=5",
+     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNldVajkzS1pQYkIyTjhoaW1hZy1KeG5SbHFSTENoSUNnVXh3cVdoOWwyYk9wUG1iU2xVQm5Oc2Jqd25aX3hFQXIyeFVuZFBndHFLSmk1Y3kxVlZtWUF0Q1FwbS16LXpoenA0b1lpRzhfWldoR1lhd1VVa0stMWQwaDE5YkMzeWt3VGNiWjNaVENuc1RudVpseDA3VUdoTlNONGdxaS1BOVoyRTB5SnRiT0ZUb3dIRm9MbFlGalV4Q1dpUQ?oc=5",
+     "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVDFLZHg5Ml9kcUwxMTdSSDcwMG02SG1DVkhOWXhJdWdTd21YNDJTaHIzblFLUDdGWVl2MzJTemNSc2lZTmE5ZGJtUXc3cHZGZlh5NGxERjQ2WThXcDJYVGlJaFdmTjY2aTliY2NheDliMGF2ZDVTeEJ0aXk1T210MWY3NFhQMnFzRER3VzhpU3dINFNuOTFWQ25KaGJWR2t0eVFNTjdXc9IBrAFBVV95cUxNOHlxdnpUY1hXY3JiVUFKdVBqcmdrN0t1VXZaSHVRN2U3TDktVTBQdG9ENjdjdC1XM3BHWTloRVdza0lHamhsWmxOeUNPcUFmMVlWWHVaengtVU5qOF9hdUtPRzFDck1PRVJoenlJcTFkc2FVZlpZUnl4TzZaQk82T3JvZ05aXzdNZF9Ic0tKYkdJV1pESUxOaVRNNnRzNVc1Wl9NSzM0RVBCaVNp?oc=5",
+     "https://news.google.com/rss/articles/CBMihgFBVV95cUxNLTlKc1ZGMHV3QW1PU0s4OFk1TjljaV85NDVoVnk4dGt2NUJzWGtfMlhpOFZhWkltcHd0QUZhblM1RktSV2lXbGpmWXd4UVRkQ3pjVWFwTklHU25mYi1FSWh5ODJWNUpUN25aT2FBdTQycDRpZjZmMEUyZVRHZUU0TTFzcXYxQQ?oc=5"
+    ]
+   }
+  ],
+  [
+   "Searching: \"Mike Scarpelli\"",
+   null
+  ],
+  [
+   "2 new results",
+   {
+    "urls": [
+     "https://news.google.com/rss/articles/CBMivgFBVV95cUxOX1JEZDMzYVdRSUw3WndVbXZMSnVSWm5sUlM1RkwyTkFwMG9JVmhNX2haT1pHM3YzamQ0RmRBY0p2RGNSTmtTV3BhSW4zTzE4cmpXS0xCdExtQXh2UmE0dEVoaW1JWWxhTUtXbDhSTjdubDI2R0N6ZXN2NnNUOThUc3dPb1kwMVFYTlRnU2dDRkhDY0hwRU1NS1BvZWpqMC1zakZwVkllLVB3LWdueVZKcGhwcEtUUndmbm1Bbm1n?oc=5",
+     "https://news.google.com/rss/articles/CBMiswFBVV95cUxOREp3WGRCa3BXbUprb1RmdnpYTEJtUmJNX2dEdXE5aWltdU5NSEsycFlLQUkyYlc4RGY5N0dkV1dVNUg3dmVnMnNmZU1VWVNTQTNpeEozNURaa2ZmMkl4aTlDcmc1S2xXMHl0RU9CQzlLUFVmNk5kNHRQTlJscHM1Q1Z6U1JDLWVJS1BGc0lEOWd6MkxHSDVhQ1Rna2FVR0hieERlY1Z1aDRPRjNYejF2aDhFYw?oc=5"
+    ]
+   }
+  ],
+  [
+   "Searching: Snowflake funding acquisitions earnings expansion",
+   null
+  ],
+  [
+   "8 new results",
+   {
+    "urls": [
+     "https://news.google.com/rss/articles/CBMiggFBVV95cUxNenVuSHVUR3lpTzdNYy1uTWdaVHpDSGt2eS1uaWZnalQwRmQ5RzZtVVBSYTViSTZvaXVkM29xb2ZXQjZ4dTZnbkN1QmxzcnUwbVoxLWRaNV81UlhvMVVQWTlzVnRPSDc3V2UtS1hZVC1tdXgxd25wajg0UlBjRzlPbjR3?oc=5",
+     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWjhOX1pWMW53RnZFTHdPd3hMbEo3ODZscjY3T05QQzFaQVFrRmFRNTdKQmota1FFWVNmaXlvVWhYLWktZE4tNTlXNV9rdGtTSzBsc2U0R295SnJOX0NNaEhDMlJQTVNCZkU5b3hMbWgtYmNmZThXeUFOMDI1NWNEUldqOHpzVDR4bFZ1M3ZXOFlRYnlEa2taQ1hRSjFvbC1KcWFoRmc4MHZyQVRjZE9FbDNneEJfWDUtWXhEcTd0WGJwczRlTmRtUENjNl8xaTdjZ1dZ?oc=5",
+     "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcFZXcjZMTjdRa3d2VE5qZHZNYzJFRjBwRlZpUTJDUVlrclBZSWhUcjkyTlBXTXEzRW5CcG5aVi1DSEpKbXBlbUU1Y3czZGZzSnpINThIRlFyWl9IZ0dHcnNCV3FpMjdsVnYwWHBIMXNRQm5FdUlncjlibEdaRjMtY3otc0RieFh6WFBieHpyOA?oc=5",
+     "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYWdQM3EtOXBqYzJlV3NUbXZrYUhveTc3ZFZSYTl5bmpmdlNoTGo1X2R0NG1UVUxGTGQxMVFheEdQRTktcHg1SldleFd4aGI5R0JRbm5odEoteEZ0WURpTlBvTnFndWx4UnFBbmN3YXY2MHJ5WmtVT3hJckU1Z25BUE9CQVJPcjcyaGhRdzJoMU95SVBTZVoxTURQT3FSV0xTdlE?oc=5",
+     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWDNVbGo4S2Z2YWt3eUxFYTVYNXdGbUNQTHo0WHNNU2VBZ2VXNnBuTUZVaXZ5MWItend3MTRuQW5RUDBPZjR5M0ZrTmtxdXJtZ0NNdjNoenJBd2tTTmpkZlQxU01nVlF5clFCcWNtM3h0M2ZpcS1SMGVZZTE1YmtqajI2Unphd0dDdnhjSDlsNlJvRG9tbTdSSFo3bXFXLV85U3I2eGpZaGctTzg5SF9mZWMyQk9KYWpz?oc=5",
+     "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWGZjR1VmRUhmb0sxZEZldklhdEtEcjBjaHhNTzlmSGpxc243dzczWnZROW1WMDc0MnQzZFk2VmptTWxMWXE3N0tfdUl0SjFGNHAyZkNwV2N5SkFrbDdhcUw0djM2ZzhJZG5yY0JsaUVpT2VOeUUyb05xM1lGaDgwbkswdkxXanpWd3c2UTFvQ2NuUEhPSkVacG11VQ?oc=5",
+     "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcGpaOTBlUDYybUUtZWQxVjAxZEtlNFVfYTlKeHZ1OF9YSDM3ejVIVFdMU0hQNndDRnJJOWhsd0M3bkN1NFV2T0R5bmpVYndxRlBIZUhneGZXVWFRN05xMVRib1lUVFpLN2xScUd5clpuUURrazA2SzJMbk1YWFFKaEo0TjNsM2ZDVU9mdUl1bThlT3ZySjRqRHRjcjF3TDNHR0pHN0ROOGZWWW5TLVBGRW1EUmZ3Zw?oc=5",
+     "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQjk1RFhtSTdpOXBsdmdNR05EbkVEOWplRXJXTXBMbVhqWFhzYUtuTkpZa0JGTzdhbEM0QzM0UzE0YWJkQzMxaVZZSEU0OXVMdm1oNVRhejZqVEpVV3NMQVVLbGpLeXRZXzEwNmhfV00zUVBsRVNPQ0hiVEtDNUR3Und3UWlxWXVPaEpQOVhONEJSZ29ad0U4R0FBRTc1OWFZMXJrcXZYOWgzZ2ZqeV9nLU92dHhsVDI1NG9saWJldk5taEpO?oc=5"
+    ]
+   }
+  ],
+  [
+   "Research done \u2014 23 unique sources. Extracting structure\u2026",
+   null
+  ]
+ ]
+}

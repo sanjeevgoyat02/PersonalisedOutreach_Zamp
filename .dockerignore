@@ -1,0 +1,15 @@
+# Keep host artefacts out of the image: macOS node_modules would overwrite the Linux ones from `npm ci`
+# (native rollup/esbuild/tailwind binaries) and break the build; secrets and local run history stay local.
+.git
+.env
+.vscode
+**/node_modules
+frontend/dist
+**/__pycache__
+**/*.egg-info
+**/.pytest_cache
+**/.ruff_cache
+data/hookline.db*
+data/llm_cache
+backend/tests
+docs

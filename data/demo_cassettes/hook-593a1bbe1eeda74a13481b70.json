@@ -1,0 +1,26 @@
+{
+ "result": {
+  "primary": {
+   "signal_ids": [
+    "s4"
+   ],
+   "angle": "Reaching out regarding Bruno Njiensi's recent promotion to Accounts Payable Manager at Atlanta CVB.",
+   "why_it_matters": "As a Senior Accounting Manager, Josh works closely with the AP team and feels the bottleneck when invoice volumes spike or the month-end close slows down.",
+   "bridge_to_offer": "When teams expand or promote internally in AP, invoice handling usually scales faster than headcount. How are you currently managing invoice volume growth without adding more manual clerks?",
+   "personalisation_level": "company",
+   "confidence": 0.85
+  },
+  "alternatives": [
+   {
+    "signal_ids": [
+     "s4"
+    ],
+    "angle": "Focusing on leadership transitions within the AP department and how they impact overall accounting workflows.",
+    "why_it_matters": "New AP management often brings a fresh look at automating manual data entry, PO matching, and exception handling.",
+    "bridge_to_offer": "With Bruno stepping into the AP Manager role, are you looking at ways to streamline inbox-to-ERP invoice processing this quarter?",
+    "personalisation_level": "company",
+    "confidence": 0.75
+   }
+  ]
+ }
+}

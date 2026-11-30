@@ -1,0 +1,30 @@
+{
+ "result": {
+  "judgements": [
+   {
+    "signal_id": "s1",
+    "relevance": 0.8,
+    "specificity": 0.9,
+    "credibility": 0.9,
+    "sensitivity": "none",
+    "rationale": "Seed funding directly signals future headcount and invoice volume growth, perfectly matching Ledgerline's value proposition for CFO David Kim."
+   },
+   {
+    "signal_id": "s2",
+    "relevance": 0.2,
+    "specificity": 0.3,
+    "credibility": 0.8,
+    "sensitivity": "none",
+    "rationale": "This news refers to Atlas Air, a completely different aviation company, making it irrelevant to David Kim, CFO at Atlas."
+   },
+   {
+    "signal_id": "s3",
+    "relevance": 0.1,
+    "specificity": 0.2,
+    "credibility": 0.8,
+    "sensitivity": "none",
+    "rationale": "This signal refers to Atlas Energy Solutions, a different public entity, so it lacks relevance and specificity for the target prospect."
+   }
+  ]
+ }
+}

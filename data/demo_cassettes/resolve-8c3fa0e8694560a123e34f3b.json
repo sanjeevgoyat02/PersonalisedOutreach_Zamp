@@ -1,0 +1,224 @@
+{
+ "result": {
+  "status": "resolved",
+  "candidates": [
+   {
+    "id": "c1",
+    "full_name": "Max Chan",
+    "title": "Chief Financial Officer",
+    "company": "Suncor Energy",
+    "company_domain": null,
+    "location": null,
+    "evidence": "Max Chan is an executive formerly at Enbridge who has been appointed as Chief Financial Officer of Suncor Energy, effective January 2027.",
+    "source_url": "https://uk.finance.yahoo.com/news/suncor-energy-tsx-su-names-161047829.html",
+    "confidence": 1.0
+   }
+  ],
+  "role_change": {
+   "previous_company": "Enbridge",
+   "current_company": "Suncor Energy",
+   "current_title": "Chief Financial Officer",
+   "current_company_domain": null,
+   "started": "January 2027",
+   "evidence_url": "https://uk.finance.yahoo.com/news/suncor-energy-tsx-su-names-161047829.html"
+  },
+  "notes": null
+ },
+ "sources": [
+  {
+   "url": "https://uk.finance.yahoo.com/news/suncor-energy-tsx-su-names-161047829.html",
+   "title": "Suncor Energy (TSX:SU) Names Max Chan As Chief Financial Officer Starting January 2027",
+   "page_age": "2026-11-27"
+  },
+  {
+   "url": "https://energynews.pro/en/suncor-names-enbridges-max-chan-chief-financial-officer-ahead-of-rich-kruger-succession",
+   "title": "Suncor Names Enbridge's Max Chan Chief Financial Officer Ahead of Rich Kruger Succession",
+   "page_age": "2026-11-24"
+  },
+  {
+   "url": "https://www.msn.com/en-us/news/other/suncor-names-enbridge-veteran-max-chan-cfo-ahead-of-ceo-transition/ar-AA2i51uu",
+   "title": "Suncor names Enbridge veteran Max Chan CFO ahead of CEO transition",
+   "page_age": "2026-11-23"
+  },
+  {
+   "url": "https://www.marketscreener.com/news/suncor-energy-inc-appoints-max-chan-as-chief-financial-officer-effective-january-4-2027-ce7851dade8eff20",
+   "title": "Suncor Energy Inc. Appoints Max Chan as Chief Financial Officer, Effective January 4, 2027",
+   "page_age": "2026-11-23"
+  },
+  {
+   "url": "https://www.reuters.com/business/energy/suncor-energy-names-max-chan-chief-financial-officer-2026-11-23/",
+   "title": "Suncor appoints Enbridge executive Max Chan as CFO",
+   "page_age": "2026-11-23"
+  },
+  {
+   "url": "https://drillingcontractor.org/suncor-names-former-enbridge-executive-max-chan-cfo-81243",
+   "title": "Suncor names former Enbridge executive Max Chan CFO",
+   "page_age": "2026-11-24"
+  },
+  {
+   "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/suncor-energy-stock-max-chan-named-cfo-effective-january-4/70564539",
+   "title": "Suncor Energy stock: Max Chan named CFO effective January 4",
+   "page_age": "2026-11-28"
+  },
+  {
+   "url": "https://ccentral.ca/suncor-appoints-max-chan-new-cfo-ahead-2027-leadership-transition",
+   "title": "Suncor appoints Max Chan as new CFO ahead of 2027 leadership transition",
+   "page_age": "2026-11-23"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR2kwMTJhejZJZExUTnFSWG9Od21PVE1Gdm1VLWVqbzl4YXhVX2M2QlZXd1R0VkNsY2s3YUkxOEZFN3pFZXNVRGpHZ1BycE1oNDZ2bzFIaUk4TWNmU1dQTG9vSnBhMEU0UnJzekUwdm5qVWwyeTEzTVU4a09VRUFvWGJsRVU5dXpWRWJjUHVwX1JOZ1JFMHhMR1ROSjEtX1lNUGhuVUd0V1NCTUhwd2RR?oc=5",
+   "title": "Max Chan appointed chair of Alberta Cancer Foundation Board of Trustees - Alberta Cancer Foundation",
+   "page_age": "2025-07-10"
+  },
+  {
+   "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/suncor-energy-stock-max-chan-named-chief-financial-officer/70553925",
+   "title": "Suncor Energy stock: Max Chan named chief financial officer",
+   "page_age": "2026-11-25"
+  },
+  {
+   "url": "https://www.miningweekly.com/article/suncor-appoints-enbridge-executive-max-chan-as-cfo-2026-11-24",
+   "title": "Suncor appoints Enbridge executive Max Chan as CFO",
+   "page_age": "2026-11-23"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQd2FRZGk0X09CbEVMN3ZOZl9pdk1LbnlDZFhsZ0pIc042dnhzVGh6Q3lHTWJTQ0JlcUM1U1VLNlgtaHdUdWtybzFfYk5mcUdud3dPRlU4cGg1cVcyOWpJeGs2QkNKR3VuQ3lCVmlKSmFiV2tsVHpncFIyVkViZ1I0SWlSMHlLLUZBYl9Od2hBTktkcU5JQWdKRWg4QWlLMjVaME1qbFNEMEFQMW1UaXNJUW9kdDhINkxWdF9aUUI1TW5TSm8?oc=5",
+   "title": "Suncor Energy names Max Chan as chief financial officer - TradingView",
+   "page_age": "2026-11-23"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBOenNiMURhenRCQWdPdDd6V2lQVkVJYlgyOVBaVEZYRjFyY09Fa1dhdDJ1RWMyVndrVW5vMUkxaTNtMFRUX1pQZjdMbU03ak4zOWhiWVVSX3J0ZEJxTTF3Yl93?oc=5",
+   "title": "Love Me, Bat Boy - Eugene Weekly",
+   "page_age": "2026-11-05"
+  },
+  {
+   "url": "https://finance.yahoo.com/energy/articles/enb-q3-earnings-call-highlights-152300081.html",
+   "title": "ENB Q3 Earnings Call Highlights Growth Backlog & Expansion Plans",
+   "page_age": "2026-11-09"
+  },
+  {
+   "url": "https://markets.ft.com/data/announce/detail?dockey=600-202608270700PR_NEWS_USPRX____CA34582-1",
+   "title": "Enbridge and KKR Announce New Joint Venture to Support Investment in the Westcoast Pipeline System in BC",
+   "page_age": "2026-08-27"
+  },
+  {
+   "url": "https://finance.yahoo.com/markets/stocks/articles/enbridge-tsx-enb-stock-looks-010633238.html",
+   "title": "Enbridge (TSX:ENB) Stock Looks About Right As Acquisition Activity Builds",
+   "page_age": "2026-11-15"
+  },
+  {
+   "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/enbridge-stock-stronger-q3-steady-2026-outlook/70486225",
+   "title": "Enbridge stock: stronger Q3, steady 2026 outlook",
+   "page_age": "2026-11-10"
+  },
+  {
+   "url": "https://seekingalpha.com/article/4956416-enbridge-risks-lurking-beneath-its-5-8-percent-dividend-yield",
+   "title": "Enbridge: Risks Lurking Beneath Its 5.8% Dividend Yield",
+   "page_age": "2026-10-22"
+  },
+  {
+   "url": "https://sg.finance.yahoo.com/news/enbridge-tsx-enb-gets-government-001822042.html",
+   "title": "Enbridge (TSX:ENB) Gets Government Backing For Woodfibre LNG Growth Plans",
+   "page_age": "2026-11-16"
+  },
+  {
+   "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/enbridge-stock-posts-stronger-q3-as-guidance-holds-and-deals-expand/70492130",
+   "title": "Enbridge stock posts stronger Q3 as guidance holds and deals expand",
+   "page_age": "2026-11-11"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMTYzdXllZzU0QjFUTEh4YVZza2FSNVJiXzI3VUh6WTZQUUk2ckVRNDI1cG1ZcmRDWTNTWEJNQXNma0lNMDhCTHo3LUNwUDhSN1EyeFU5NVVvTkc2S3RMS05hQi1VazhPQmNYc2dyTU9HekZQV1pXS1l0Ui1CX3p1VHNhYmdweDZzRnRqODJHejJsYWxnVlQ0YTUtMkZicHVLeFBTdUZqOTFLZm5jYkVDbldDRkNqR2JWXzlfQThNYnBPblEyRzN1VnBRM3RudWpSeFE?oc=5",
+   "title": "Enbridge to acquire Tallgrass Energy's crude transportation business for $2.55 billion - Oil & Gas Journal",
+   "page_age": "2026-09-09"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPN2FZanFEQlJ4cHVfUHdleUFIZzM3RFUwdmFvUG1NZnEwYkNYQ1pJSzdlRkpiMXpMM1BURkpCQW5JMlBYcUFab2VlbEswRmUwRmQ1dlk5dzlJRVlfSDZJcVlPWkVRRGRYTkZkbEJvMWZUdnZxNGJrX0xBUjV5UlhiYzJnZEJfN1EwaTZVeTFWT2g0UGVjaU82VlVxd3NUSnRQbjNBRVY1UnZGRkFCbmRhaVA5dzRjX09qUTB4bW1rQko0S3c0N01z?oc=5",
+   "title": "Canada's Enbridge to buy Tallgrass crude oil business for $2.55 billion - Reuters",
+   "page_age": "2026-09-09"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUldJUEJYYUdaYWc1VVUxQlkzWFBhYjVzT2FvY2trYWJHd0FfTUl5SkpUeHVKOHA0U2lTa1BCOTB1NEJ4SUM3d2VEZVdRQTNXX2VEdkNtQnduaVdiRWNFMWNaaVpWbFpTMV9MNUktVHFZVHdPWktlZW1sdXhWVHFwVjQyTEI0Yi1QMFNILXZnM2FRaWVSSERvTl9iUzVuU1BoV09wbmV0dUE?oc=5",
+   "title": "Enbridge to Acquire Tallgrass Pipelines for $2.55B - Rigzone",
+   "page_age": "2026-09-10"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPS0FoRnJaaGtLakkxeTNhYTRQNjU1VC1VanpYYlRmWnlpNzZWNEtER05GR1BOR1VHMXJUNTRmczFPaTNBTEJZM1ZYM04zb0oyWE5mNEFjUmZPZ01xWlIzcjdlN0dJY2NXMVIyUEdkLUhPX1NBREtRU3pRbm80bVU4eVFlSWYtOWVtTjZWd0tycVMtWDg?oc=5",
+   "title": "Enbridge sees large fund acquisition: ENB remains range-bound - Traders Union",
+   "page_age": "2026-11-23"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0xR1Y5RGpMdkVvZThncUxsR1U1aUh6dTQ4a3ZCVFQtbHVwclg5dXFvZk5XVzdaVERfcm9WWE1zY2FUNHlFWUIxV2NaRjJ4aWJZWk80MjJEd3lJbWJsenVlZml3amxrZkdpN0NzX3R3U3RHYWwxenI4?oc=5",
+   "title": "Enbridge Reports Strong Second Quarter Results, Reaffirms 2026 Guidance and Grows Secured Backlog to $41B - Enbridge Inc.",
+   "page_age": "2026-07-31"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPUnkxRTctTENhQ1pyQjgyQU5KMTk4MmdmYUpBakhtbjRCRkpZTTdOM3dkNmRURzBDTFBwZnZVMlpxNVphakNEblktZlBKa1FTNUFDTng5SWZhV0dPcm0yQ1VpWFlSUmpsY3hIdEZJQ21pX0padDRzQW5pYlpBZ2xBaFRjanZCQW81VU4xWHVsdmdqd0dGa3M4eG5vRU50dUI3b2ZFcmYtUDZOZ3JIZVRvS3FnU0dHLVpSVU05cmVpWDIzRkhlbDlNeTNheEVlUHpoeThXTk5vdTFLRU43ZjIwbDhzU2FDcHh4X0tpSXYxRlRGYm1fZTJYeTYzVFNyR2FNdE5kWUhpcEJsY3JVdmg2bXM5bmVEMmY3LVItcFdheXhteUJtenJoUExaLXZ1RTQ?oc=5",
+   "title": "This 5.8%-Yielding Dividend Stock Has Made 3 Deals -- Including Nearly $3.2 Billion in Acquisitions -- in the Last 2 Weeks. Should Income Investors Be Worried or Excited? - The Motley Fool",
+   "page_age": "2026-09-12"
+  }
+ ],
+ "logs": [
+  [
+   "Searching: \"Max Chan\" Enbridge",
+   null
+  ],
+  [
+   "9 new results",
+   {
+    "urls": [
+     "https://uk.finance.yahoo.com/news/suncor-energy-tsx-su-names-161047829.html",
+     "https://energynews.pro/en/suncor-names-enbridges-max-chan-chief-financial-officer-ahead-of-rich-kruger-succession",
+     "https://www.msn.com/en-us/news/other/suncor-names-enbridge-veteran-max-chan-cfo-ahead-of-ceo-transition/ar-AA2i51uu",
+     "https://www.marketscreener.com/news/suncor-energy-inc-appoints-max-chan-as-chief-financial-officer-effective-january-4-2027-ce7851dade8eff20",
+     "https://www.reuters.com/business/energy/suncor-energy-names-max-chan-chief-financial-officer-2026-11-23/",
+     "https://drillingcontractor.org/suncor-names-former-enbridge-executive-max-chan-cfo-81243",
+     "https://www.ad-hoc-news.de/boerse/news/corporate-news/suncor-energy-stock-max-chan-named-cfo-effective-january-4/70564539",
+     "https://ccentral.ca/suncor-appoints-max-chan-new-cfo-ahead-2027-leadership-transition",
+     "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR2kwMTJhejZJZExUTnFSWG9Od21PVE1Gdm1VLWVqbzl4YXhVX2M2QlZXd1R0VkNsY2s3YUkxOEZFN3pFZXNVRGpHZ1BycE1oNDZ2bzFIaUk4TWNmU1dQTG9vSnBhMEU0UnJzekUwdm5qVWwyeTEzTVU4a09VRUFvWGJsRVU5dXpWRWJjUHVwX1JOZ1JFMHhMR1ROSjEtX1lNUGhuVUd0V1NCTUhwd2RR?oc=5"
+    ]
+   }
+  ],
+  [
+   "Searching: \"Max Chan\"",
+   null
+  ],
+  [
+   "4 new results",
+   {
+    "urls": [
+     "https://www.ad-hoc-news.de/boerse/news/corporate-news/suncor-energy-stock-max-chan-named-chief-financial-officer/70553925",
+     "https://www.miningweekly.com/article/suncor-appoints-enbridge-executive-max-chan-as-cfo-2026-11-24",
+     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQd2FRZGk0X09CbEVMN3ZOZl9pdk1LbnlDZFhsZ0pIc042dnhzVGh6Q3lHTWJTQ0JlcUM1U1VLNlgtaHdUdWtybzFfYk5mcUdud3dPRlU4cGg1cVcyOWpJeGs2QkNKR3VuQ3lCVmlKSmFiV2tsVHpncFIyVkViZ1I0SWlSMHlLLUZBYl9Od2hBTktkcU5JQWdKRWg4QWlLMjVaME1qbFNEMEFQMW1UaXNJUW9kdDhINkxWdF9aUUI1TW5TSm8?oc=5",
+     "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBOenNiMURhenRCQWdPdDd6V2lQVkVJYlgyOVBaVEZYRjFyY09Fa1dhdDJ1RWMyVndrVW5vMUkxaTNtMFRUX1pQZjdMbU03ak4zOWhiWVVSX3J0ZEJxTTF3Yl93?oc=5"
+    ]
+   }
+  ],
+  [
+   "Searching: Enbridge news funding acquisitions expansion",
+   null
+  ],
+  [
+   "13 new results",
+   {
+    "urls": [
+     "https://finance.yahoo.com/energy/articles/enb-q3-earnings-call-highlights-152300081.html",
+     "https://markets.ft.com/data/announce/detail?dockey=600-202608270700PR_NEWS_USPRX____CA34582-1",
+     "https://finance.yahoo.com/markets/stocks/articles/enbridge-tsx-enb-stock-looks-010633238.html",
+     "https://www.ad-hoc-news.de/boerse/news/corporate-news/enbridge-stock-stronger-q3-steady-2026-outlook/70486225",
+     "https://seekingalpha.com/article/4956416-enbridge-risks-lurking-beneath-its-5-8-percent-dividend-yield",
+     "https://sg.finance.yahoo.com/news/enbridge-tsx-enb-gets-government-001822042.html",
+     "https://www.ad-hoc-news.de/boerse/news/corporate-news/enbridge-stock-posts-stronger-q3-as-guidance-holds-and-deals-expand/70492130",
+     "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMTYzdXllZzU0QjFUTEh4YVZza2FSNVJiXzI3VUh6WTZQUUk2ckVRNDI1cG1ZcmRDWTNTWEJNQXNma0lNMDhCTHo3LUNwUDhSN1EyeFU5NVVvTkc2S3RMS05hQi1VazhPQmNYc2dyTU9HekZQV1pXS1l0Ui1CX3p1VHNhYmdweDZzRnRqODJHejJsYWxnVlQ0YTUtMkZicHVLeFBTdUZqOTFLZm5jYkVDbldDRkNqR2JWXzlfQThNYnBPblEyRzN1VnBRM3RudWpSeFE?oc=5",
+     "https://news.google.com/rss/articles/CBMixwFBVV95cUxPN2FZanFEQlJ4cHVfUHdleUFIZzM3RFUwdmFvUG1NZnEwYkNYQ1pJSzdlRkpiMXpMM1BURkpCQW5JMlBYcUFab2VlbEswRmUwRmQ1dlk5dzlJRVlfSDZJcVlPWkVRRGRYTkZkbEJvMWZUdnZxNGJrX0xBUjV5UlhiYzJnZEJfN1EwaTZVeTFWT2g0UGVjaU82VlVxd3NUSnRQbjNBRVY1UnZGRkFCbmRhaVA5dzRjX09qUTB4bW1rQko0S3c0N01z?oc=5",
+     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUldJUEJYYUdaYWc1VVUxQlkzWFBhYjVzT2FvY2trYWJHd0FfTUl5SkpUeHVKOHA0U2lTa1BCOTB1NEJ4SUM3d2VEZVdRQTNXX2VEdkNtQnduaVdiRWNFMWNaaVpWbFpTMV9MNUktVHFZVHdPWktlZW1sdXhWVHFwVjQyTEI0Yi1QMFNILXZnM2FRaWVSSERvTl9iUzVuU1BoV09wbmV0dUE?oc=5",
+     "https://news.google.com/rss/articles/CBMikwFBVV95cUxPS0FoRnJaaGtLakkxeTNhYTRQNjU1VC1VanpYYlRmWnlpNzZWNEtER05GR1BOR1VHMXJUNTRmczFPaTNBTEJZM1ZYM04zb0oyWE5mNEFjUmZPZ01xWlIzcjdlN0dJY2NXMVIyUEdkLUhPX1NBREtRU3pRbm80bVU4eVFlSWYtOWVtTjZWd0tycVMtWDg?oc=5",
+     "https://news.google.com/rss/articles/CBMid0FVX3lxTE0xR1Y5RGpMdkVvZThncUxsR1U1aUh6dTQ4a3ZCVFQtbHVwclg5dXFvZk5XVzdaVERfcm9WWE1zY2FUNHlFWUIxV2NaRjJ4aWJZWk80MjJEd3lJbWJsenVlZml3amxrZkdpN0NzX3R3U3RHYWwxenI4?oc=5",
+     "https://news.google.com/rss/articles/CBMirwJBVV95cUxPUnkxRTctTENhQ1pyQjgyQU5KMTk4MmdmYUpBakhtbjRCRkpZTTdOM3dkNmRURzBDTFBwZnZVMlpxNVphakNEblktZlBKa1FTNUFDTng5SWZhV0dPcm0yQ1VpWFlSUmpsY3hIdEZJQ21pX0padDRzQW5pYlpBZ2xBaFRjanZCQW81VU4xWHVsdmdqd0dGa3M4eG5vRU50dUI3b2ZFcmYtUDZOZ3JIZVRvS3FnU0dHLVpSVU05cmVpWDIzRkhlbDlNeTNheEVlUHpoeThXTk5vdTFLRU43ZjIwbDhzU2FDcHh4X0tpSXYxRlRGYm1fZTJYeTYzVFNyR2FNdE5kWUhpcEJsY3JVdmg2bXM5bmVEMmY3LVItcFdheXhteUJtenJoUExaLXZ1RTQ?oc=5"
+    ]
+   }
+  ],
+  [
+   "Research done \u2014 26 unique sources. Extracting structure\u2026",
+   null
+  ]
+ ]
+}

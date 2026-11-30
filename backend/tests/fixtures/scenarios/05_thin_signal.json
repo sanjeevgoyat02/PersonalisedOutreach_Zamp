@@ -1,0 +1,100 @@
+{
+  "id": "thin_signal",
+  "label": "EC4 — Thin footprint + a hallucinated signal",
+  "edge_case": "Small private company, no personal content. The research step also returns a 'Series A' finding whose URL was never actually retrieved — the grounding check drops it. Process falls back to an honest company/role-level angle, flags LOW_SIGNAL and asks the rep for context instead of faking personalisation.",
+  "as_of": "2026-11-25",
+  "prospect": {
+    "full_name": "Anil Mehta",
+    "company": "Kestrel Components",
+    "title": "Head of Accounts Payable",
+    "company_domain": "kestrelcomponents.example",
+    "channel": "email"
+  },
+  "responses": {
+    "resolve": {
+      "_queries": ["Anil Mehta Kestrel Components"],
+      "_sources": [{"url": "https://kestrelcomponents.example/about", "title": "About — Kestrel Components"}],
+      "status": "resolved",
+      "candidates": [
+        {
+          "id": "c1",
+          "full_name": "Anil Mehta",
+          "title": "Head of Accounts Payable",
+          "company": "Kestrel Components",
+          "company_domain": "kestrelcomponents.example",
+          "location": "Pune, India",
+          "evidence": "Named on the About page team list",
+          "source_url": "https://kestrelcomponents.example/about",
+          "confidence": 0.76
+        }
+      ],
+      "role_change": null,
+      "notes": null
+    },
+    "research": {
+      "_queries": ["Anil Mehta Kestrel Components", "Kestrel Components news", "Kestrel Components funding", "Kestrel Components jobs"],
+      "_sources": [
+        {"url": "https://jobs.example/kestrel-components/ap-executive", "title": "AP Executive — Kestrel Components"},
+        {"url": "https://kestrelcomponents.example/about", "title": "About — Kestrel Components"},
+        {"url": "https://industrypune.example/awards-2024", "title": "Pune SME Awards 2024"}
+      ],
+      "signals": [
+        {
+          "type": "hiring",
+          "level": "company",
+          "summary": "Kestrel Components posted an opening for an AP Executive.",
+          "evidence_quote": "Processing 1,500+ vendor invoices monthly",
+          "source_url": "https://jobs.example/kestrel-components/ap-executive",
+          "source_title": "AP Executive — Kestrel Components",
+          "published_date": "2026-08-10"
+        },
+        {
+          "type": "press",
+          "level": "company",
+          "summary": "Kestrel Components won a regional SME manufacturing award.",
+          "evidence_quote": null,
+          "source_url": "https://industrypune.example/awards-2024",
+          "source_title": "Pune SME Awards 2024",
+          "published_date": "2024-12-02"
+        },
+        {
+          "type": "funding",
+          "level": "company",
+          "summary": "Kestrel Components raised a Series A round.",
+          "evidence_quote": null,
+          "source_url": "https://techfunding.example/kestrel-series-a",
+          "source_title": "Kestrel raises Series A",
+          "published_date": "2026-06-01"
+        }
+      ],
+      "research_notes": "Private ~150-person manufacturer. No interviews, posts or press for Anil personally."
+    },
+    "score": {
+      "judgements": [
+        {"signal_id": "s1", "relevance": 0.55, "specificity": 0.35, "credibility": 0.6, "sensitivity": "none", "rationale": "AP hiring is relevant but it's a routine posting from months ago."},
+        {"signal_id": "s2", "relevance": 0.1, "specificity": 0.3, "credibility": 0.5, "sensitivity": "none", "rationale": "Old and unrelated."},
+        {"signal_id": "s3", "relevance": 0.6, "specificity": 0.5, "credibility": 0.3, "sensitivity": "none", "rationale": "Would be relevant if true; source is unclear."}
+      ]
+    },
+    "hook": {
+      "primary": {
+        "signal_ids": ["s1"],
+        "angle": "A Head of AP whose team handles 1,500+ invoices a month and is still adding headcount",
+        "why_it_matters": "He runs the function; growing volume with a small team is the core pain of his job.",
+        "bridge_to_offer": "Ask an honest, role-level question about how they handle invoice volume today.",
+        "personalisation_level": "company",
+        "confidence": 0.45
+      },
+      "alternatives": []
+    },
+    "draft": {
+      "subject_lines": ["1,500 invoices a month", "question about AP at Kestrel"],
+      "body": "Hi Anil,\n\nI saw Kestrel was hiring an AP Executive earlier this year, and the posting mentioned 1,500+ vendor invoices a month.\n\nAt that volume, most AP leads I speak with say the hard part isn't data entry, it's the exceptions: missing PO numbers, partial deliveries, duplicate bills.\n\nLedgerline's AP agents handle capture and PO matching and route only the real exceptions to your team, with reasons attached.\n\nHow much of your team's week goes to exceptions today?\n\nJordan Reyes\nAccount Executive, Ledgerline",
+      "claims": [
+        {"text": "Kestrel was hiring an AP Executive; posting mentions 1,500+ invoices a month", "signal_id": "s1"}
+      ],
+      "rep_notes": "Low public signal — this is a role-level message. If you know anything about Kestrel (ERP, recent growth, a mutual contact), add it in rep notes and regenerate."
+    },
+    "qa": {"genericness": 3, "unsupported_claims": [], "tone_issues": [], "suggestion": "Add one detail the rep knows about Kestrel if possible."}
+  }
+}

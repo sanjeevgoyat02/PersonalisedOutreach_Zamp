@@ -1,0 +1,38 @@
+{
+ "result": {
+  "judgements": [
+   {
+    "signal_id": "s1",
+    "relevance": 1.0,
+    "specificity": 1.0,
+    "credibility": 1.0,
+    "sensitivity": "caution",
+    "rationale": "Jerome Rouquet's appointment as CFO is directly relevant because new finance leaders in their first 90 days are prime targets looking to review and optimize operations like accounts payable."
+   },
+   {
+    "signal_id": "s2",
+    "relevance": 0.5,
+    "specificity": 0.8,
+    "credibility": 0.9,
+    "sensitivity": "caution",
+    "rationale": "An interim CEO change indicates a broader corporate turnaround and leadership shuffle, which requires tact when approaching the CFO about new software investments."
+   },
+   {
+    "signal_id": "s3",
+    "relevance": 0.3,
+    "specificity": 0.4,
+    "credibility": 0.9,
+    "sensitivity": "none",
+    "rationale": "Standard quarterly financial results provide general context on company scale but lack specific operational pain points related to accounts payable."
+   },
+   {
+    "signal_id": "s4",
+    "relevance": 0.0,
+    "specificity": 0.9,
+    "credibility": 0.8,
+    "sensitivity": "avoid",
+    "rationale": "A legal dispute involving factory closure orders is sensitive and entirely disconnected from finance automation and accounts payable processes."
+   }
+  ]
+ }
+}
