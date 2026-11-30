@@ -13,6 +13,8 @@ Decisions (deterministic, on top of the model's candidates):
 
 from __future__ import annotations
 
+import re
+
 from ...llm import render_prompt
 from ...models import Candidate, Resolution, StageResult
 from ...seller import same_company
@@ -22,6 +24,13 @@ from .intake import exclusion_reason, normalise_domain
 
 # A move into one of these isn't a new buyer, it's someone who left the buying seat.
 NON_OPERATING_TITLE_WORDS = ("board", "advisor", "adviser", "investor", "retired", "emeritus", "chair")
+
+
+def is_future(started: str | None, as_of: str) -> bool:
+    """An ISO start date ("2026-12-01" / "2026-12") after the run's date: announced, not started yet."""
+    return (
+        bool(started and re.fullmatch(r"\d{4}-\d{2}(-\d{2})?", started)) and started > as_of[: len(started)]
+    )
 
 
 def is_non_operating(title: str | None) -> bool:
@@ -163,7 +172,10 @@ class ResolveStage(Stage):
             # The model reported their *last* move, but they already work where the rep's list says:
             # the list is current, so this is background, not a stale-CRM edge case.
             ctx.state["previous_role"] = rc.model_dump()
-            summary += f" (joined from {rc.previous_company}{' in ' + rc.started if rc.started else ''})"
+            if is_future(rc.started, ctx.state["as_of"]):
+                summary += f" (joining from {rc.previous_company}; starts {rc.started})"
+            else:
+                summary += f" (joined from {rc.previous_company}{' in ' + rc.started if rc.started else ''})"
             rc = None
         if rc:
             original = ctx.prospect.company

@@ -200,3 +200,14 @@ def test_cache_records_and_replays_live_progress(tmp_path):
         raise AssertionError("expected a cache miss")
     except CacheMiss:
         pass
+
+
+def test_future_start_date_is_announced_not_joined():
+    from app.pipeline.stages.resolve import is_future
+
+    assert is_future("2026-12-01", "2026-11-30")  # announced, effective tomorrow
+    assert is_future("2027-01", "2026-11-30")
+    assert not is_future("2026-11-30", "2026-11-30")
+    assert not is_future("2026-09", "2026-11-30")
+    assert not is_future("September 2026", "2026-11-30")  # not ISO: don't guess
+    assert not is_future(None, "2026-11-30")
