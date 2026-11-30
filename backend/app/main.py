@@ -10,6 +10,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 
+from .api.imports import router as imports_router
 from .api.runs import router as runs_router
 from .auth import gate
 from .auth import router as auth_router
@@ -41,6 +42,7 @@ app.add_middleware(
 app.middleware("http")(gate)  # no-op unless DEMO_PASSWORD is set
 app.include_router(auth_router)
 app.include_router(runs_router)
+app.include_router(imports_router)
 
 # In production the built frontend is served from the same origin (single deploy, no CORS).
 _dist = get_settings().frontend_dist

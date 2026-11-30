@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { api } from "../api";
+import { BulkImport } from "../components/BulkImport";
 import type { DemoProspect, Prospect } from "../types";
 
 const EMPTY: Prospect = { full_name: "", company: "", title: "", company_domain: "", linkedin_url: "", rep_notes: "", channel: "email" };
@@ -12,6 +13,7 @@ export function NewRun() {
   const [health, setHealth] = useState<{ llm_provider: string; has_api_key: boolean } | null>(null);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const [tab, setTab] = useState<"one" | "csv" | "pdf">("one");
 
   useEffect(() => {
     api.demoProspects().then(setDemos);
@@ -38,17 +40,34 @@ export function NewRun() {
 
   return (
     <div className="mx-auto grid max-w-6xl items-start gap-8 px-6 py-8 lg:grid-cols-[1fr_380px]">
+      <section className="rounded-xl border border-stone-200 bg-white p-6">
+        <div className="mb-4">
+          <h1 className="text-lg font-semibold">New prospect</h1>
+          <p className="text-sm text-stone-500">Name a target, or upload a list. Hookline researches each one, picks the hook, and drafts a message for you to review. Nothing is sent.</p>
+        </div>
+        <div className="mb-5 flex gap-1 rounded-lg bg-stone-100 p-1 text-sm" role="tablist">
+          {([["one", "One prospect (form)"], ["csv", "Upload CSV list"], ["pdf", "Upload PDF"]] as const).map(([k, l]) => (
+            <button
+              key={k}
+              role="tab"
+              aria-selected={tab === k}
+              onClick={() => setTab(k)}
+              className={`flex-1 rounded-md px-3 py-1.5 ${tab === k ? "bg-white font-medium text-stone-900 shadow-sm" : "text-stone-600 hover:text-stone-900"}`}
+            >
+              {l}
+            </button>
+          ))}
+        </div>
+        {tab !== "one" ? (
+          <BulkImport key={tab} kind={tab} />
+        ) : (
       <form
         onSubmit={(e) => {
           e.preventDefault();
           submit(form);
         }}
-        className="space-y-4 rounded-xl border border-stone-200 bg-white p-6"
+        className="space-y-4"
       >
-        <div>
-          <h1 className="text-lg font-semibold">New prospect</h1>
-          <p className="text-sm text-stone-500">Name a target. Hookline researches them, picks the hook, and drafts a message for you to review. Nothing is sent.</p>
-        </div>
         <div className="grid gap-4 sm:grid-cols-2">
           <label className="text-sm font-medium">Full name *<input required value={form.full_name} onChange={set("full_name")} className={input} /></label>
           <label className="text-sm font-medium">Company *<input required value={form.company} onChange={set("company")} className={input} /></label>
@@ -74,6 +93,8 @@ export function NewRun() {
         </div>
         {error && <p className="text-sm text-rose-700">{error}</p>}
       </form>
+        )}
+      </section>
 
       <aside>
         <h2 className="mb-2 text-sm font-semibold text-stone-700">Demo prospects</h2>
@@ -88,7 +109,7 @@ export function NewRun() {
               {s.expect && <p className="mt-1 text-xs text-stone-600">{s.expect}</p>}
               <div className="mt-2 flex gap-2">
                 <button disabled={busy} onClick={() => submit(s.prospect)} className="rounded-md bg-stone-900 px-2.5 py-1 text-xs text-white disabled:opacity-50">Run</button>
-                <button onClick={() => setForm({ ...EMPTY, ...s.prospect })} className="rounded-md border border-stone-200 px-2.5 py-1 text-xs">Fill form</button>
+                <button onClick={() => { setTab("one"); setForm({ ...EMPTY, ...s.prospect }); }} className="rounded-md border border-stone-200 px-2.5 py-1 text-xs">Fill form</button>
               </div>
             </div>
           ))}

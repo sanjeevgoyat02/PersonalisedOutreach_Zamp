@@ -36,6 +36,12 @@ edge cases plus a 10-second third; drop EC2 if you're running long.
 itself a talking point ("free-tier API, so it paces itself instead of failing"). If it fails, open a finished
 run from the dashboard and narrate that.
 
+**If they ask "what inputs does it take?"** (the brief lists PDF / form / CSV): New prospect → *Upload CSV list*
+→ `samples/prospects.csv` → point at the preview: "one duplicate, one competitor, one missing company — all
+caught by code before any research spend" → *Research 3 prospects* → the dashboard turns into a batch inbox.
+*Upload PDF* → `samples/prospect_list.pdf` → "the AI reads the people out; code only keeps names that
+actually appear in the PDF." (The PDF read is one AI call; a batch is a few live runs, so keep lists short.)
+
 ## Live interview run order (all one click on /new → "Demo prospects")
 
 1. **Happy path** — Jerome Rouquet, Goodyear: new-CFO hook, every claim sourced, QA checks.

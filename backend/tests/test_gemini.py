@@ -57,6 +57,7 @@ def gsettings(tmp_env, monkeypatch):
     from app.llm import gemini_llm
 
     gemini_llm._exhausted_until.clear()
+    gemini_llm._cooling_until.clear()
     return replace(
         tmp_env,
         gemini_api_key="test-key",
@@ -269,3 +270,27 @@ def test_busy_chain_gets_a_second_pass(gsettings, monkeypatch):
     ctx = Ctx()
     assert asyncio.run(_client(s, handler).complete_json("t", "p", SearchPlan, ctx)).queries == ["ok"]
     assert any("All models busy" in m for m in ctx.logs)
+
+
+def test_overloaded_model_cools_down_and_is_tried_last(gsettings, monkeypatch):
+    from dataclasses import replace
+
+    from app.llm.gemini_llm import SearchPlan
+
+    monkeypatch.setattr("app.llm.gemini_llm._limiters", {})
+    s = replace(gsettings, gemini_fallback_models=("m-backup",))
+    seen = []
+
+    def handler(req):
+        model = req.url.path.split("/")[-1].split(":")[0]
+        seen.append(model)
+        if model == "m-fast":
+            return httpx.Response(503, json={"error": {"code": 503, "message": "high demand"}})
+        return httpx.Response(200, json=_gemini_reply({"queries": ["x"]}))
+
+    llm = _client(s, handler)
+    asyncio.run(llm.complete_json("t", "p", SearchPlan, Ctx()))
+    assert seen == ["m-fast", "m-fast", "m-smart"]
+    seen.clear()
+    asyncio.run(llm.complete_json("t", "p", SearchPlan, Ctx()))
+    assert seen == ["m-smart"]  # the overloaded model is now behind the healthy ones

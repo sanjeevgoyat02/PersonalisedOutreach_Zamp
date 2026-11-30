@@ -48,6 +48,8 @@ python scripts/run_demo.py --prospect '{"full_name":"...","company":"...","title
 backend/app/
   main.py               FastAPI app; serves frontend/dist in prod
   auth.py               Optional shared-password gate (DEMO_PASSWORD) for a deployed demo
+  importers.py          CSV / PDF → preview rows with code-side checks (nothing runs until confirmed)
+  api/imports.py        /import/csv, /import/pdf (preview), /batches (confirmed rows → runs)
   api/runs.py           REST + SSE: /api/runs, /runs/{id}, /runs/{id}/events, /resolve, /review, /regenerate, /stats, /demo-prospects
   models.py             All pydantic contracts (LLM-facing schemas + run/flag/QA models)
   db.py                 SQLite: runs (state as JSON) + run_events (append-only log)
@@ -66,12 +68,14 @@ backend/app/
     stages/             intake → resolve → research → score → hook → draft → qa
 frontend/src/
   pages/Dashboard.tsx   stats tiles + filterable run table (polls every 3s)
-  pages/NewRun.tsx      prospect form + one-click demo prospects (real people, live)
+  pages/NewRun.tsx      tabs: one prospect (form) / upload CSV / upload PDF + one-click demo prospects
+  components/BulkImport upload → preview table (checks per row) → start a batch
   pages/RunView.tsx     live stage timeline (SSE) + hook, draft review, QA, signals
   components/           StageTimeline, SignalsTable, DraftReview, CandidatePicker, ui
 backend/tests/          offline tests: fake_llm.py + fixtures/scenarios/*.json (fictional, .example domains)
 config/seller_profile.yaml   who we are; competitors / customers / do-not-contact (checked in code)
 config/demo_prospects.yaml   real public prospects for the live demo, one per edge case
+samples/                sample inputs for the demo: prospects.csv (with problem rows), prospect_list.pdf
 docs/                   process map, edge cases, decisions, build plan, demo script, assumptions
 ```
 
@@ -138,7 +142,7 @@ grounding quota on that tier, so code runs news searches itself (see D13). Claud
 
 **Live-only, working end-to-end on real prospects** (Gemini free tier + public news search): all 7 stages,
 pause/resume, review, regenerate, SSE live view, dashboard. Happy path + every edge case verified live on
-real people (`config/demo_prospects.yaml`); 49 offline tests; password gate; client-side rate limiting for the free tier. Remaining priorities (`docs/BUILD_PLAN.md`):
+real people (`config/demo_prospects.yaml`); 61 offline tests; password gate; rate pacing + model fallback for the free tier; CSV/PDF/form inputs. Remaining priorities (`docs/BUILD_PLAN.md`):
 
 1. **Draft quality**: serviceable on Flash-Lite, not brilliant. Prompt tuning, or a stronger model.
 2. **UI pass in a browser** with live runs (tested via HTTP + console so far).

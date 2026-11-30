@@ -19,7 +19,7 @@ services:
       - key: GEMINI_RPM            # free tier allows ~15 calls/min; the app paces itself under it
         value: "14"
       - key: GEMINI_FALLBACK_MODELS  # each free model has its own daily quota; used in order when one runs out
-        value: gemini-3.1-flash-lite,gemini-3-flash-preview
+        value: gemini-3.1-flash-lite,gemini-3.1-flash-lite-preview,gemini-3-flash-preview
       - key: LLM_CACHE
         value: auto
       # Network/API fallback for the interview: switch these three in the dashboard to replay the

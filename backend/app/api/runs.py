@@ -52,6 +52,7 @@ def summarise(run: dict) -> dict:
         "duration_ms": run["duration_ms"],
         "cost_usd": (st.get("usage") or {}).get("cost_usd"),
         "error": run["error"],
+        "batch_id": run.get("batch_id"),
     }
 
 
@@ -87,9 +88,9 @@ async def create_run(prospect: ProspectInput, request: Request):
 
 
 @router.get("/runs")
-def list_runs(request: Request, status: str | None = None, q: str | None = None):
+def list_runs(request: Request, status: str | None = None, q: str | None = None, batch: str | None = None):
     db, *_ = _deps(request)
-    return [summarise(r) for r in db.list_runs(status=status, q=q)]
+    return [summarise(r) for r in db.list_runs(status=status, q=q, batch=batch)]
 
 
 @router.get("/runs/{run_id}")

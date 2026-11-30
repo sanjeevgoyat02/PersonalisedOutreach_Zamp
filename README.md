@@ -27,6 +27,19 @@ URL a couple of minutes before the interview. Run history lives in the container
 Fallback if Gemini/network misbehaves: set `CACHE_DIR=/app/data/demo_cassettes`, `LLM_CACHE=replay`,
 `AS_OF=2026-11-30` in the dashboard to replay the recorded demo runs.
 
+## Inputs
+
+| Input | Where | What happens |
+|---|---|---|
+| **Form submission** (one prospect) | New prospect → *One prospect* | Name + company (+ title, website, LinkedIn URL, notes) → a live run |
+| **CSV row(s)** (a lead list) | New prospect → *Upload CSV list* | Flexible headers (Name or First/Last, Company/Organization, Job Title, Website…) → preview → batch |
+| **PDF** (prospect/attendee list, LinkedIn "Save to PDF") | New prospect → *Upload PDF* | Text extracted; AI lists the people; **code keeps only names that appear in the PDF** → preview → batch |
+| **API** | `POST /api/runs`, `POST /api/batches` | Same pipeline, e.g. from a CRM or web form |
+
+Every upload is a **preview first**: code checks each row before any research is spent — missing name/company,
+duplicates in the file, competitors/customers (would be stopped at intake), and prospects already researched
+in the last 7 days. Max 25 per batch. Try `samples/prospects.csv` and `samples/prospect_list.pdf`.
+
 ## How it works
 
 7 stages, each visible live: **intake** (exclusion lists, before any spend) → **identity** (is this the right

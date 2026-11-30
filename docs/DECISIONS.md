@@ -217,3 +217,23 @@ at once from the UI, cache off. Found and fixed:
   says when it resets and how to switch to the recorded demo runs.
 - **Result:** with the main model exhausted, the happy path completed live in 37 s (was 5.5 min / failed).
 - **Lesson for the demo:** don't burn the quota testing on interview day; warm up with 1–2 runs only.
+
+### D24: Bulk inputs — CSV and PDF, preview before spend
+- **Context:** The brief lists real inputs as "a PDF, a form submission, a CSV row, a prospect name". The form
+  covered one prospect; an SDR's real starting point is a list (the brief's "list of 200").
+- **Decision:** Upload a CSV (header aliases for CRM/event exports) or a PDF (prospect/attendee list, LinkedIn
+  "Save to PDF"). Both produce a **preview**, never runs: code flags missing fields, in-file duplicates,
+  excluded accounts and anyone researched in the last 7 days, and unticks them. Confirmed rows become a
+  **batch** (max 25) — runs queue under the concurrency cap and rate pacing; the dashboard filters by batch.
+  PDF: `pypdf` extracts text; the model proposes the people; **code only accepts a name whose words appear in
+  the PDF text** (same "LLM proposes, code decides" rule as identity and grounding). Scanned PDFs without a
+  text layer are rejected with a clear message.
+- **Why:** shows the realistic workflow (list in → review inbox out) without spending quota on bad rows, and
+  the "already researched" check covers the parked "duplicate prospect contacted this week" edge case.
+- **Rejected:** OCR for scanned PDFs (heavy dependency, low value); auto-running uploads without a preview.
+
+### D25: Cool down misbehaving models
+- **Context:** `gemini-3-flash-preview` answered tiny prompts in 3 s but hung for the full timeout on real ones,
+  repeatedly; a PDF import took 4.5 min while the primary model's daily quota was exhausted.
+- **Decision:** a model that times out or stays overloaded is tried *last* for 120 s; request timeout 60 s;
+  fallback order `3.1-flash-lite → 3.1-flash-lite-preview → 3-flash-preview` (slowest last).

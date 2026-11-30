@@ -138,6 +138,7 @@ export interface RunSummary {
   signals: number;
   duration_ms: number | null;
   cost_usd: number | null;
+  batch_id?: string | null;
 }
 
 export interface StageMeta {
@@ -161,4 +162,28 @@ export interface DemoProspect {
   label: string;
   expect: string;
   prospect: Prospect;
+}
+
+/** Bulk input preview (CSV / PDF): nothing runs until the rep confirms. Mirrors app/importers.py. */
+export interface ImportRow {
+  row: number;
+  prospect: Partial<Prospect>;
+  issues: string[];
+  blocking: boolean;
+  selected: boolean;
+}
+
+export interface ImportPreview {
+  source: "csv" | "pdf";
+  rows: ImportRow[];
+  notes: string[];
+}
+
+export interface Batch {
+  id: string;
+  created_at: string;
+  label: string;
+  source: string;
+  total: number;
+  by_status: Record<string, number>;
 }

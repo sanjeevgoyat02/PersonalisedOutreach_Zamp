@@ -1,8 +1,8 @@
 import { useEffect, useState } from "react";
-import { Link, useNavigate } from "react-router-dom";
+import { Link, useNavigate, useSearchParams } from "react-router-dom";
 import { api } from "../api";
 import { FlagChips, StatusPill, flagLabel, fmtMs, fmtWhen } from "../components/ui";
-import type { RunStatus, RunSummary } from "../types";
+import type { Batch, RunStatus, RunSummary } from "../types";
 
 const FILTERS: (RunStatus | "")[] = ["", "running", "needs_input", "awaiting_review", "approved", "rejected", "do_not_send", "failed"];
 const FILTER_LABEL: Record<string, string> = {
@@ -48,13 +48,19 @@ export function Dashboard() {
   const [status, setStatus] = useState<string>("");
   const [q, setQ] = useState("");
   const [error, setError] = useState<string | null>(null);
+  const [batches, setBatches] = useState<Batch[]>([]);
+  const [params, setParams] = useSearchParams();
+  const batch = params.get("batch") ?? "";
+  const current = batches.find((b) => b.id === batch);
+  const setBatch = (id: string) => setParams(id ? { batch: id } : {});
 
   useEffect(() => {
     const load = () => {
-      Promise.all([api.listRuns({ status, q }), api.stats()])
-        .then(([r, s]) => {
+      Promise.all([api.listRuns({ status, q, batch }), api.stats(), api.listBatches()])
+        .then(([r, s, b]) => {
           setRuns(r);
           setStats(s);
+          setBatches(b);
           setError(null);
         })
         .catch((e) => setError((e as Error).message));
@@ -62,7 +68,7 @@ export function Dashboard() {
     load();
     const t = window.setInterval(load, 3000); // cheap polling keeps the table live
     return () => window.clearInterval(t);
-  }, [status, q]);
+  }, [status, q, batch]);
 
   const tiles = stats && [
     { label: "Prospects researched", value: stats.total },
@@ -119,6 +125,45 @@ export function Dashboard() {
         </div>
       )}
 
+      {batches.length > 0 && (
+        <div className="mb-3 flex flex-wrap items-center gap-2 text-xs">
+          <span className="text-stone-500">Uploaded lists:</span>
+          {batches.slice(0, 6).map((b) => (
+            <button
+              key={b.id}
+              onClick={() => setBatch(batch === b.id ? "" : b.id)}
+              className={`rounded-full px-3 py-1 ${batch === b.id ? "bg-violet-600 text-white" : "bg-white text-stone-600 ring-1 ring-stone-200 hover:ring-stone-400"}`}
+            >
+              {b.source.toUpperCase()} · {b.label} ({b.total})
+            </button>
+          ))}
+        </div>
+      )}
+
+      {current && (
+        <div className="mb-4 rounded-xl border border-violet-200 bg-violet-50 px-4 py-3 text-sm">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <span className="font-semibold text-violet-900">{current.label}</span>
+              <span className="text-violet-800">
+                {" "}· {current.source.toUpperCase()} upload · {current.total} prospects ·{" "}
+                {(current.by_status.queued ?? 0) + (current.by_status.running ?? 0) > 0
+                  ? `${(current.by_status.queued ?? 0) + (current.by_status.running ?? 0)} still researching`
+                  : "all done"}
+              </span>
+            </div>
+            <button onClick={() => setBatch("")} className="text-xs text-violet-800 underline">Show all runs</button>
+          </div>
+          <div className="mt-2 flex flex-wrap gap-3 text-xs text-violet-900">
+            {Object.entries(current.by_status).map(([k, v]) => (
+              <span key={k}>
+                {FILTER_LABEL[k] ?? k}: <span className="font-semibold">{v}</span>
+              </span>
+            ))}
+          </div>
+        </div>
+      )}
+
       <div className="mb-3 flex flex-wrap items-center gap-2">
         {FILTERS.map((f) => (
           <button
@@ -160,6 +205,11 @@ export function Dashboard() {
                   {r.resolved_company && r.resolved_company !== r.prospect.company && (
                     <div className="text-xs text-amber-700">list said: {r.prospect.company}</div>
                   )}
+                  {r.batch_id && !batch && (
+                    <div className="mt-0.5 text-[11px] text-violet-700">
+                      from {batches.find((b) => b.id === r.batch_id)?.label ?? "an upload"}
+                    </div>
+                  )}
                 </td>
                 <td className="px-4 py-3"><StatusPill status={r.status} /></td>
                 <td className="max-w-md px-4 py-3">
@@ -182,7 +232,7 @@ export function Dashboard() {
             {runs && !runs.length && (
               <tr>
                 <td colSpan={6} className="px-4 py-12 text-center text-stone-500">
-                  {status || q ? "No runs match this filter." : <>No runs yet. <Link to="/new" className="underline">Research your first prospect</Link>.</>}
+                  {status || q || batch ? "No runs match this filter." : <>No runs yet. <Link to="/new" className="underline">Research your first prospect</Link>.</>}
                 </td>
               </tr>
             )}

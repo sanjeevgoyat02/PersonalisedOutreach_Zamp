@@ -1,4 +1,4 @@
-import type { DemoProspect, Prospect, Run, RunSummary, StageMeta } from "./types";
+import type { Batch, DemoProspect, ImportPreview, Prospect, Run, RunSummary, StageMeta } from "./types";
 
 async function req<T>(path: string, init?: RequestInit): Promise<T> {
   const res = await fetch(`/api${path}`, {
@@ -17,7 +17,14 @@ export const api = {
   stages: () => req<StageMeta[]>("/stages"),
   demoProspects: () => req<DemoProspect[]>("/demo-prospects"),
   stats: () => req<Record<string, any>>("/stats"),
-  listRuns: (params: { status?: string; q?: string } = {}) => {
+  importCsv: (text: string, filename?: string) =>
+    req<ImportPreview>("/import/csv", { method: "POST", body: JSON.stringify({ text, filename }) }),
+  importPdf: (data_base64: string, filename?: string) =>
+    req<ImportPreview>("/import/pdf", { method: "POST", body: JSON.stringify({ data_base64, filename }) }),
+  createBatch: (label: string, source: "csv" | "pdf", prospects: Partial<Prospect>[]) =>
+    req<{ id: string; run_ids: string[] }>("/batches", { method: "POST", body: JSON.stringify({ label, source, prospects }) }),
+  listBatches: () => req<Batch[]>("/batches"),
+  listRuns: (params: { status?: string; q?: string; batch?: string } = {}) => {
     const qs = new URLSearchParams(Object.entries(params).filter(([, v]) => v) as [string, string][]);
     return req<RunSummary[]>(`/runs?${qs}`);
   },

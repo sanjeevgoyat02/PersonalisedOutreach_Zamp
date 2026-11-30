@@ -60,17 +60,36 @@ class DB:
         self._conn.row_factory = sqlite3.Row
         self._conn.execute("PRAGMA journal_mode=WAL")
         self._conn.executescript(SCHEMA)
+        self._migrate()
         self._lock = threading.Lock()
 
+    def _migrate(self) -> None:
+        """Additive, idempotent schema changes for databases created by earlier versions."""
+        cols = {r["name"] for r in self._conn.execute("PRAGMA table_info(runs)")}
+        if "batch_id" not in cols:
+            self._conn.execute("ALTER TABLE runs ADD COLUMN batch_id TEXT")
+        self._conn.executescript(
+            """
+            CREATE INDEX IF NOT EXISTS idx_runs_batch ON runs(batch_id);
+            CREATE TABLE IF NOT EXISTS batches (
+                id         TEXT PRIMARY KEY,
+                created_at TEXT NOT NULL,
+                label      TEXT NOT NULL,
+                source     TEXT NOT NULL
+            );
+            """
+        )
+        self._conn.commit()
+
     # ---------------------------------------------------------------- runs
-    def create_run(self, prospect: dict, mode: str) -> str:
+    def create_run(self, prospect: dict, mode: str, batch_id: str | None = None) -> str:
         run_id = uuid.uuid4().hex[:12]
         ts = now_iso()
         with self._lock:
             self._conn.execute(
-                "INSERT INTO runs (id, created_at, updated_at, status, mode, prospect_json, state_json)"
-                " VALUES (?,?,?,?,?,?,?)",
-                (run_id, ts, ts, "queued", mode, json.dumps(prospect), json.dumps(INITIAL_STATE)),
+                "INSERT INTO runs (id, created_at, updated_at, status, mode, prospect_json, state_json, batch_id)"
+                " VALUES (?,?,?,?,?,?,?,?)",
+                (run_id, ts, ts, "queued", mode, json.dumps(prospect), json.dumps(INITIAL_STATE), batch_id),
             )
             self._conn.commit()
         return run_id
@@ -89,8 +108,42 @@ class DB:
             row = self._conn.execute("SELECT * FROM runs WHERE id = ?", (run_id,)).fetchone()
         return _row_to_run(row) if row else None
 
-    def list_runs(self, status: str | None = None, q: str | None = None, limit: int = 200) -> list[dict]:
+    def create_batch(self, label: str, source: str) -> str:
+        batch_id = uuid.uuid4().hex[:10]
+        with self._lock:
+            self._conn.execute(
+                "INSERT INTO batches (id, created_at, label, source) VALUES (?,?,?,?)",
+                (batch_id, now_iso(), label, source),
+            )
+            self._conn.commit()
+        return batch_id
+
+    def list_batches(self) -> list[dict]:
+        with self._lock:
+            rows = self._conn.execute(
+                "SELECT b.id, b.created_at, b.label, b.source, r.status, COUNT(r.id) AS n "
+                "FROM batches b LEFT JOIN runs r ON r.batch_id = b.id "
+                "GROUP BY b.id, r.status ORDER BY b.created_at DESC"
+            ).fetchall()
+        out: dict[str, dict] = {}
+        for r in rows:
+            b = out.setdefault(
+                r["id"],
+                {"id": r["id"], "created_at": r["created_at"], "label": r["label"], "source": r["source"],
+                 "total": 0, "by_status": {}},
+            )  # fmt: skip
+            if r["status"]:
+                b["by_status"][r["status"]] = r["n"]
+                b["total"] += r["n"]
+        return list(out.values())
+
+    def list_runs(
+        self, status: str | None = None, q: str | None = None, limit: int = 200, batch: str | None = None
+    ) -> list[dict]:
         sql, args = "SELECT * FROM runs WHERE 1=1", []
+        if batch:
+            sql += " AND batch_id = ?"
+            args.append(batch)
         if status:
             sql += " AND status = ?"
             args.append(status)
@@ -178,4 +231,5 @@ def _row_to_run(row: sqlite3.Row) -> dict:
         "resume_index": row["resume_index"],
         "error": row["error"],
         "duration_ms": row["duration_ms"],
+        "batch_id": row["batch_id"],  # column guaranteed by _migrate()
     }

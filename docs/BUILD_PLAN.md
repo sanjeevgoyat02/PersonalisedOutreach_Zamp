@@ -63,7 +63,7 @@ task involved a real choice. Each phase ends with `make test` green (offline) an
 - [ ] Final pass on `DECISIONS.md`, `EDGE_CASES.md`, README (screenshots, live link, how to run).
 
 ## Stretch (only after Phase 5)
-- [ ] Batch mode: CSV upload of N prospects → queue → dashboard as a review inbox (the SDR's "list of 200").
+- [x] Batch mode: CSV **and PDF** upload → preview with code checks → queue → dashboard batch view (D24).
 - [ ] Learning loop: use edit telemetry (what reps change) to tune prompts; show "edit rate" trend.
 - [ ] Export: `.eml` / CRM-ready JSON, still human-triggered.
 - [ ] Additional sources (company RSS / careers pages / podcast transcripts) feeding the same grounding whitelist.

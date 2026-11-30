@@ -27,7 +27,8 @@ from ..search import SearchHit, news_search
 from .base import LLMContext, SourceRef, T, Tier, render_prompt
 
 API = "https://generativelanguage.googleapis.com/v1beta/models"
-REQUEST_TIMEOUT_S = 90  # larger fallback models can need >45 s to extract from ~50 search results (live)
+REQUEST_TIMEOUT_S = 60  # a model that needs longer than this is congested; another model is faster
+COOLDOWN_S = 120  # skip a model that just timed out / was overloaded, unless nothing else is left
 CHAIN_PASSES = 2
 BUSY_RETRY_S = 3.0
 CHAIN_PAUSE_S = 8.0
@@ -75,6 +76,9 @@ _limiters: dict[int, RateLimiter] = {}
 # straight to the next model instead of burning retries. Live finding: after a day of testing,
 # gemini-3.5-flash-lite hit "requests per day exceeded" while other models still had their full quota.
 _exhausted_until: dict[str, float] = {}
+# Short-term: a model that just timed out or returned 503 is tried last for COOLDOWN_S (live: 3-flash-preview
+# answered tiny prompts in 3 s but hung for the full timeout on real ones, again and again).
+_cooling_until: dict[str, float] = {}
 
 
 def _daily_quota_hit(body: dict) -> float | None:
@@ -190,7 +194,9 @@ class GeminiLLM:
         )
         chain = list(dict.fromkeys([first, second, *self.s.gemini_fallback_models]))
         now = time.time()
-        return [m for m in chain if _exhausted_until.get(m, 0) <= now]
+        usable = [m for m in chain if _exhausted_until.get(m, 0) <= now]
+        # healthy models first, cooling-down ones after (still tried rather than failing outright)
+        return sorted(usable, key=lambda m: _cooling_until.get(m, 0) > now)
 
     # ---------------------------------------------------------------------------------- core call
     async def _generate(self, task: str, prompt: str, schema: dict, ctx: LLMContext, tier: Tier) -> str:
@@ -242,6 +248,7 @@ class GeminiLLM:
                         json=body,
                     )
                 except httpx.TimeoutException:
+                    _cooling_until[model] = time.time() + COOLDOWN_S
                     status, last_error = None, f"{model} timed out after {REQUEST_TIMEOUT_S}s"
                     await ctx.log(f"[{task}] {last_error}; trying next model")
                     break  # a hung model rarely recovers within the stage budget: fall back instead
@@ -263,6 +270,7 @@ class GeminiLLM:
                 if r.status_code not in RETRY_STATUSES or attempt == len(BACKOFF_S):
                     break
                 if status != 429 and attempt >= 1:
+                    _cooling_until[model] = time.time() + COOLDOWN_S
                     # An overloaded model (503) tends to stay overloaded: after one quick retry, move on to
                     # the next model. (Live: 3.1-flash-lite stayed "busy" for minutes; a run took 5.5 min.)
                     nxt = models[i + 1] if i + 1 < len(models) else None

@@ -134,9 +134,17 @@ mistake that gets an SDR a stern Slack message.
 
 ---
 
+## Input-level checks (bulk uploads, before any research spend)
+
+CSV / PDF uploads are previewed, and code flags rows before they cost anything: missing name or company,
+duplicates within the file, competitors / existing customers / do-not-contact domains, prospects already
+researched in the last 7 days, and (PDF) names the AI "found" that don't appear in the PDF text. Covered by
+`backend/tests/test_imports.py`; demo with `samples/prospects.csv` (it contains one of each problem).
+
 ## Ideas considered and parked (talk about these in the interview)
 
 - **Prospect is a former customer / churned account**: needs CRM integration; out of scope.
 - **Non-English prospect / market**: draft language should follow the prospect; prompt-level change.
 - **Prospect has posted publicly against cold outreach**: would be a nice `avoid` signal type.
-- **Duplicate prospect already contacted this week**: needs a send log; partial via dashboard search.
+- **Duplicate prospect already contacted this week**: now caught at upload ("already researched in the last
+  7 days"); a true send log would need CRM/email integration.
