@@ -96,3 +96,21 @@ def test_queued_run_has_full_state_shape(tmp_env):
     run = db.get_run(db.create_run({"full_name": "Ab", "company": "C"}, "fake"))
     assert run["status"] == "queued"
     assert run["state"]["flags"] == [] and run["state"]["stages"] == {} and run["state"]["sources"] == []
+
+
+def test_spa_route_cannot_read_files_outside_the_built_ui(tmp_env):
+    """Security: encoded ../ in the SPA catch-all used to serve any file (config, DB, /proc/self/environ)."""
+    from app.main import app
+
+    with TestClient(app) as client:
+        for url in (
+            "/..%2F..%2Fconfig/seller_profile.yaml",
+            "/%2e%2e/%2e%2e/config/seller_profile.yaml",
+            "/..%2f..%2fbackend/pyproject.toml",
+            "/..%2F..%2F..%2F..%2F..%2F..%2Fetc/passwd",
+        ):
+            r = client.get(url)
+            assert "competitors" not in r.text and "[project]" not in r.text and "root:" not in r.text, url
+        assert client.get("/api/does-not-exist").status_code == 404
+        assert client.get("/api/does-not-exist").headers["content-type"].startswith("application/json")
+        assert client.get("/runs/abc").status_code == 200  # SPA deep links still work

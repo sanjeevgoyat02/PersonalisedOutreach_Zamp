@@ -237,3 +237,12 @@ at once from the UI, cache off. Found and fixed:
   repeatedly; a PDF import took 4.5 min while the primary model's daily quota was exhausted.
 - **Decision:** a model that times out or stays overloaded is tried *last* for 120 s; request timeout 60 s;
   fallback order `3.1-flash-lite → 3.1-flash-lite-preview → 3-flash-preview` (slowest last).
+
+### D27: Security fix — SPA catch-all served files outside the UI folder
+- **Found** while checking the deployed site: the route that serves the React app joined the URL path onto
+  `frontend/dist` without checking the result stayed inside it, so URL-encoded `../` (e.g. `/..%2F..%2Fconfig/…`)
+  returned arbitrary files: config, the run database, and on Linux `/proc/self/environ` (API key, demo password).
+  Only reachable after the password gate, but anyone given the password could have read the key.
+- **Fix:** resolve the path and serve it only if it is inside `frontend/dist`; everything else gets `index.html`.
+  Unknown `/api/*` paths now return a JSON 404 instead of the SPA (they used to look like a 200 HTML page,
+  which also fooled a deploy-version check). Regression test: `test_spa_route_cannot_read_files_outside_the_built_ui`.

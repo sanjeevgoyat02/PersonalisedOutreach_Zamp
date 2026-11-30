@@ -5,7 +5,7 @@ from __future__ import annotations
 import logging
 from contextlib import asynccontextmanager
 
-from fastapi import FastAPI
+from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
@@ -49,7 +49,15 @@ _dist = get_settings().frontend_dist
 if _dist.exists():
     app.mount("/assets", StaticFiles(directory=_dist / "assets"), name="assets")
 
+    _dist_root = _dist.resolve()
+
     @app.get("/{path:path}", include_in_schema=False)
     def spa(path: str):
-        candidate = _dist / path
-        return FileResponse(candidate if path and candidate.is_file() else _dist / "index.html")
+        if path == "api" or path.startswith("api/"):
+            raise HTTPException(404, "Not found")  # unknown API routes are JSON 404s, not the SPA
+        # Only ever serve files that resolve INSIDE frontend/dist: encoded "../" (e.g. ..%2F) must not walk
+        # out to config/, data/ (the run DB) or /proc/self/environ (API keys).
+        candidate = (_dist / path).resolve()
+        if path and candidate.is_file() and candidate.is_relative_to(_dist_root):
+            return FileResponse(candidate)
+        return FileResponse(_dist / "index.html")
