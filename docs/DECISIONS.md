@@ -195,3 +195,12 @@ at once from the UI, cache off. Found and fixed:
   Replay is real recorded data (not fixtures), clearly labelled "(replaying recorded research…)".
 - **Limits:** a regenerate instruction that wasn't recorded is a cache miss in replay mode; usage counters
   (searches) show 0 when replaying. Ad-hoc dev recordings (`data/llm_cache/`) are now git-ignored.
+
+### D22: Deploy on Render (free), from a Blueprint
+- **Decision:** `render.yaml` defines one Docker web service (free plan, Singapore region), health check
+  `/api/health`, secrets (`GEMINI_API_KEY`, `DEMO_PASSWORD`) entered in the dashboard, auto-deploy on push.
+  Uvicorn trusts proxy headers so the app sees HTTPS and sets a secure auth cookie.
+- **Why:** zero cost, deploys straight from the private GitHub repo with the existing Dockerfile, no CLI needed.
+- **Trade-offs:** free instances sleep after ~15 min idle (warm it up before the interview) and have no
+  persistent disk (run history resets on redeploy; the demo recordings ship inside the image).
+  **Rejected:** Railway (trial credit runs out), Fly.io (card + CLI).

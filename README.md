@@ -20,8 +20,12 @@ make demo                     # run the demo prospects live in the console
 
 Prod-like single process: `make start` → http://localhost:8000. Docker: `make docker`.
 
-**Deploying:** set `GEMINI_API_KEY` and **`DEMO_PASSWORD`** (every run spends API quota, so a public URL must
-be gated; `/api/health` stays open for health checks), and mount a persistent volume at `/app/data`.
+**Deploying (Render):** push to GitHub → Render → **New → Blueprint** → pick the repo (`render.yaml` is
+picked up) → enter `GEMINI_API_KEY` and **`DEMO_PASSWORD`** (every run spends API quota, so the public URL is
+gated; `/api/health` stays open for health checks) → Apply. Free instances sleep after ~15 min idle: open the
+URL a couple of minutes before the interview. Run history lives in the container and resets on redeploy.
+Fallback if Gemini/network misbehaves: set `CACHE_DIR=/app/data/demo_cassettes`, `LLM_CACHE=replay`,
+`AS_OF=2026-11-30` in the dashboard to replay the recorded demo runs.
 
 ## How it works
 

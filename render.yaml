@@ -1,0 +1,25 @@
+# Render Blueprint: one Docker web service (UI + API in a single container). See README → Deploying.
+# In Render: New → Blueprint → pick this repo → fill in the two secret values → Apply.
+services:
+  - type: web
+    name: hookline
+    runtime: docker
+    plan: free              # free instances sleep after ~15 min idle; first request then takes ~1 min
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health   # stays open behind the password gate
+    autoDeploy: true               # every push to main redeploys
+    envVars:
+      - key: GEMINI_API_KEY        # secret: entered in the Render dashboard, never committed
+        sync: false
+      - key: DEMO_PASSWORD         # secret: shared password for the demo (every run spends API quota)
+        sync: false
+      - key: LLM_PROVIDER
+        value: gemini
+      - key: GEMINI_RPM            # free tier allows ~15 calls/min; the app paces itself under it
+        value: "14"
+      - key: LLM_CACHE
+        value: auto
+      # Network/API fallback for the interview: switch these three in the dashboard to replay the
+      # recorded demo runs (no Gemini calls at all), then switch back.
+      #   CACHE_DIR=/app/data/demo_cassettes   LLM_CACHE=replay   AS_OF=2026-11-30

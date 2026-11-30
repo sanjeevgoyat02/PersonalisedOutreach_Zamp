@@ -53,7 +53,7 @@ task involved a real choice. Each phase ends with `make test` green (offline) an
 
 ## Phase 4: Ship it
 - [x] `DEMO_PASSWORD` env → simple shared-password gate (middleware + login screen). Live mode costs money.
-- [ ] Deploy the Docker image (Render / Railway / Fly.io) with a persistent volume for `data/`.
+- [ ] Deploy the Docker image (Render / Railway / Fly.io) with a persistent volume for `data/`.  ← `render.yaml` ready (D22); click-through pending
 - [x] Commit recorded cassettes for the demo prospects (`data/demo_cassettes/`, `make record-demo`) so the deployed app can replay.
 - [ ] Health check + smoke test of the deployed URL in both modes.
 
