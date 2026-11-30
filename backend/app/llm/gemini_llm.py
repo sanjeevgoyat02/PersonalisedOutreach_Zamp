@@ -27,7 +27,10 @@ from ..search import SearchHit, news_search
 from .base import LLMContext, SourceRef, T, Tier, render_prompt
 
 API = "https://generativelanguage.googleapis.com/v1beta/models"
-REQUEST_TIMEOUT_S = 45
+REQUEST_TIMEOUT_S = 90  # larger fallback models can need >45 s to extract from ~50 search results (live)
+CHAIN_PASSES = 2
+BUSY_RETRY_S = 3.0
+CHAIN_PAUSE_S = 8.0
 RETRY_STATUSES = {429, 500, 503, 504}
 # Waits between retries. Rate limits are per minute on the free tier, so give a full window time to reset;
 # a model-provided RetryInfo delay is respected as a minimum.
@@ -67,6 +70,25 @@ class RateLimiter:
 
 
 _limiters: dict[int, RateLimiter] = {}
+
+# Free-tier daily quotas are per model. When one is used up, remember it (until Gemini's reset hint) and go
+# straight to the next model instead of burning retries. Live finding: after a day of testing,
+# gemini-3.5-flash-lite hit "requests per day exceeded" while other models still had their full quota.
+_exhausted_until: dict[str, float] = {}
+
+
+def _daily_quota_hit(body: dict) -> float | None:
+    """Seconds until reset if this 429 is a per-day quota (not a per-minute one), else None."""
+    details = (body.get("error") or {}).get("details", [])
+    per_day = any(
+        "PerDay" in (v.get("quotaId") or "") for d in details for v in d.get("violations", []) or []
+    )
+    if not per_day:
+        return None
+    for d in details:
+        if m := re.match(r"([\d.]+)s", d.get("retryDelay", "") or ""):
+            return float(m.group(1))
+    return 6 * 3600.0
 
 
 def limiter_for(rpm: int) -> RateLimiter:
@@ -159,13 +181,16 @@ class GeminiLLM:
         self.limiter = limiter_for(settings.gemini_rpm)
 
     def _models(self, tier: Tier) -> list[str]:
-        """Preferred model first, then the other tier as fallback when one is overloaded."""
+        """Preferred model first, then the other tier, then the configured fallbacks (each free model has its
+        own daily quota). Models whose daily quota is used up are skipped until their reset."""
         first, second = (
             (self.s.gemini_model_smart, self.s.gemini_model_fast)
             if tier == "smart"
             else (self.s.gemini_model_fast, self.s.gemini_model_smart)
         )
-        return [first] if first == second else [first, second]
+        chain = list(dict.fromkeys([first, second, *self.s.gemini_fallback_models]))
+        now = time.time()
+        return [m for m in chain if _exhausted_until.get(m, 0) <= now]
 
     # ---------------------------------------------------------------------------------- core call
     async def _generate(self, task: str, prompt: str, schema: dict, ctx: LLMContext, tier: Tier) -> str:
@@ -178,7 +203,34 @@ class GeminiLLM:
             },
         }
         last_error, status = "no attempt made", None
-        for model in self._models(tier):
+        # Overloaded / timed-out models are usually fine again a minute later (unlike a used-up daily quota),
+        # so if every model fails once, pause briefly and go through the chain one more time.
+        for pass_no in range(CHAIN_PASSES):
+            models = self._models(tier)
+            if not models or status == 400:
+                break
+            if pass_no:
+                await ctx.log(f"[{task}] All models busy — trying again in {CHAIN_PAUSE_S:.0f}s")
+                await asyncio.sleep(CHAIN_PAUSE_S)
+            result = await self._try_models(task, models, body, ctx)
+            if isinstance(result, str):
+                return result
+            last_error, status = result
+        if not self._models(tier):
+            soonest = min(_exhausted_until.values(), default=time.time()) - time.time()
+            raise ModelStopped(
+                f"[{task}] Gemini's free daily quota is used up on every configured model (resets in "
+                f"~{max(soonest, 0) / 3600:.0f}h). Use the recorded demo runs: CACHE_DIR=data/demo_cassettes "
+                "LLM_CACHE=replay AS_OF=2026-11-30"
+            )
+        raise ModelStopped(f"[{task}] Gemini unavailable — {last_error}")
+
+    async def _try_models(
+        self, task: str, models: list[str], body: dict, ctx: LLMContext
+    ) -> str | tuple[str, int | None]:
+        """One pass over the model chain: the response text on success, else (last_error, last_status)."""
+        last_error, status = "no attempt made", None
+        for i, model in enumerate(models):
             if status == 400:
                 break  # a bad request won't succeed on another model either
             for attempt in range(len(BACKOFF_S) + 1):
@@ -195,18 +247,33 @@ class GeminiLLM:
                     break  # a hung model rarely recovers within the stage budget: fall back instead
                 status = r.status_code
                 if status == 200:
-                    return self._text(task, model, r.json(), ctx)
+                    return self._text(task, model, r.json(), ctx)  # str = success
                 data = r.json() if r.content else {}
                 last_error = (
                     f"{model} HTTP {r.status_code}: {(data.get('error') or {}).get('message', '')[:120]}"
                 )
+                if status == 429 and (reset_s := _daily_quota_hit(data)) is not None:
+                    _exhausted_until[model] = time.time() + reset_s
+                    nxt = models[i + 1] if i + 1 < len(models) else None
+                    await ctx.log(
+                        f"[{task}] Daily free quota for {model} is used up (resets in ~{reset_s / 3600:.0f}h)"
+                        + (f" — switching to {nxt}" if nxt else "")
+                    )
+                    break
                 if r.status_code not in RETRY_STATUSES or attempt == len(BACKOFF_S):
                     break
-                wait = _retry_delay(data, attempt)
-                reason = "rate-limited" if r.status_code == 429 else "busy"
-                await ctx.log(f"[{task}] Gemini {reason} ({r.status_code}) — retrying in {wait:.0f}s")
+                if status != 429 and attempt >= 1:
+                    # An overloaded model (503) tends to stay overloaded: after one quick retry, move on to
+                    # the next model. (Live: 3.1-flash-lite stayed "busy" for minutes; a run took 5.5 min.)
+                    nxt = models[i + 1] if i + 1 < len(models) else None
+                    if nxt:
+                        await ctx.log(f"[{task}] {model} is overloaded — switching to {nxt}")
+                    break
+                wait = _retry_delay(data, attempt) if status == 429 else BUSY_RETRY_S
+                reason = "rate-limited" if status == 429 else "busy"
+                await ctx.log(f"[{task}] Gemini {reason} ({status}) — retrying in {wait:.0f}s")
                 await asyncio.sleep(wait)
-        raise ModelStopped(f"[{task}] Gemini unavailable — {last_error}")
+        return last_error, status
 
     def _text(self, task: str, model: str, data: dict, ctx: LLMContext) -> str:
         u = data.get("usageMetadata") or {}

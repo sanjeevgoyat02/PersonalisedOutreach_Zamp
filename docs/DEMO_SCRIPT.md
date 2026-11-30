@@ -11,6 +11,9 @@
      show "(replaying recorded research…)". Say so on camera: *"this is a recorded run of the same pipeline."*
      In replay, only the recorded regenerate works: type exactly **shorter, less formal**.
 4. Rehearse once, end to end, with a timer. Close Slack/notifications.
+5. **Protect the free quota:** each Gemini model has a daily request limit (resets at midnight US Pacific).
+   Rehearse the day before; on the day, do at most 1–2 warm-up runs. The app falls back to other free models
+   automatically, and replay mode needs no quota at all.
 
 ## The 5-minute video
 

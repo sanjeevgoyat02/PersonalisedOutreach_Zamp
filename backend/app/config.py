@@ -60,6 +60,9 @@ class Settings:
     gemini_model_fast: str = "gemini-3.5-flash-lite"
     # Client-side cap on Gemini calls per minute, shared by all runs (free tier allows ~15; measured).
     gemini_rpm: int = 14
+    # Tried in order after the smart/fast models; each free model has its own daily quota (measured 2026-11-30:
+    # both respond in ~3-4 s with structured output).
+    gemini_fallback_models: tuple[str, ...] = ("gemini-3.1-flash-lite", "gemini-3-flash-preview")
     # Replay pacing: recorded progress lines are re-shown this far apart so a replayed run looks live.
     replay_delay_ms: int = 300
     max_concurrent_live_runs: int = 3
@@ -89,6 +92,13 @@ def get_settings() -> Settings:
         gemini_model_smart=os.getenv("GEMINI_MODEL_SMART", "gemini-3.5-flash-lite"),
         gemini_model_fast=os.getenv("GEMINI_MODEL_FAST", "gemini-3.5-flash-lite"),
         gemini_rpm=int(os.getenv("GEMINI_RPM", "14")),
+        gemini_fallback_models=tuple(
+            m.strip()
+            for m in os.getenv(
+                "GEMINI_FALLBACK_MODELS", "gemini-3.1-flash-lite,gemini-3-flash-preview"
+            ).split(",")
+            if m.strip()
+        ),
         replay_delay_ms=int(os.getenv("REPLAY_DELAY_MS", "300")),
         max_concurrent_live_runs=int(os.getenv("MAX_CONCURRENT_LIVE_RUNS", "3")),
     )

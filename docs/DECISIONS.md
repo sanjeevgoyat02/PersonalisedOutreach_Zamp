@@ -204,3 +204,16 @@ at once from the UI, cache off. Found and fixed:
 - **Trade-offs:** free instances sleep after ~15 min idle (warm it up before the interview) and have no
   persistent disk (run history resets on redeploy; the demo recordings ship inside the image).
   **Rejected:** Railway (trial credit runs out), Fly.io (card + CLI).
+
+### D23: Survive the free tier's daily quota and overloaded models
+- **Context:** Deployed test: EC1 took 145 s. Measured cause: `gemini-3.5-flash-lite`'s **daily** free request
+  quota was used up by a day of testing ("GenerateRequestsPerDayPerProjectPerModel-FreeTier", reset in ~18 h).
+  Daily quotas are **per model**. Then the first fallback was overloaded (503) and the next timed out at 45 s
+  on a ~50-source extraction, so a run failed.
+- **Decision:** fallback chain `GEMINI_FALLBACK_MODELS` (default `gemini-3.1-flash-lite,gemini-3-flash-preview`,
+  both verified to do structured output in ~3–4 s). A per-day 429 switches models immediately and marks the
+  model exhausted until its reset; a 503 gets one quick retry, then the next model; a timeout (now 90 s) moves
+  on; if the whole chain fails once, one more pass after 8 s. If every model's daily quota is gone, the error
+  says when it resets and how to switch to the recorded demo runs.
+- **Result:** with the main model exhausted, the happy path completed live in 37 s (was 5.5 min / failed).
+- **Lesson for the demo:** don't burn the quota testing on interview day; warm up with 1–2 runs only.

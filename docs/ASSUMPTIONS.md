@@ -22,7 +22,8 @@ The FAQ says to treat ambiguity as part of the exercise: make an assumption, not
 10. **Cost:** a live run is roughly 8–10 news searches + 7–9 model calls, 5–40 s. On the Gemini free tier
     and keyless news feeds it costs $0 (the UI shows "free"); the free tier's rate limits are the real
     constraint: ~15 calls/min (measured). The client paces itself at 14/min across all runs, so parallel
-    runs wait (shown in the live view as "Pacing…") instead of failing.
+    runs wait (shown in the live view as "Pacing…") instead of failing. Each model also has a **daily** request
+    quota; when one runs out the app switches to the next free model (D23).
 11. **Access:** a deployed demo is protected by one shared password (`DEMO_PASSWORD`); no user accounts.
 12. **Non-determinism:** live model output varies run to run (identity resolution most of all). The code
     paths are deterministic and tested offline; the live demo is recorded once and can be replayed.

@@ -16,6 +16,13 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import fake_llm
 
 
+@pytest.fixture(autouse=True)
+def _no_real_waits(monkeypatch):
+    """Retry/backoff waits are real seconds in production; tests shouldn't sit through them."""
+    monkeypatch.setattr("app.llm.gemini_llm.BUSY_RETRY_S", 0)
+    monkeypatch.setattr("app.llm.gemini_llm.CHAIN_PAUSE_S", 0)
+
+
 @pytest.fixture
 def tmp_env(tmp_path, monkeypatch):
     """Throwaway DB, pinned date, and the fake LLM wired into the orchestrator."""

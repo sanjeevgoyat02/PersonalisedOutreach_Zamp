@@ -54,8 +54,15 @@ def _client(settings, handler):
 def gsettings(tmp_env, monkeypatch):
     from dataclasses import replace
 
+    from app.llm import gemini_llm
+
+    gemini_llm._exhausted_until.clear()
     return replace(
-        tmp_env, gemini_api_key="test-key", gemini_model_smart="m-smart", gemini_model_fast="m-fast"
+        tmp_env,
+        gemini_api_key="test-key",
+        gemini_model_smart="m-smart",
+        gemini_model_fast="m-fast",
+        gemini_fallback_models=(),
     )
 
 
@@ -127,7 +134,7 @@ def test_retries_busy_model_then_falls_back(gsettings, monkeypatch):
 
     ctx = Ctx()
     out = asyncio.run(_client(gsettings, handler).complete_json("t", "p", SearchPlan, ctx, tier="smart"))
-    assert out.queries == ["x"] and seen == ["m-smart"] * 4 + ["m-fast"]
+    assert out.queries == ["x"] and seen == ["m-smart"] * 2 + ["m-fast"]  # one quick retry, then next model
     assert any("busy (503)" in m for m in ctx.logs)
 
 
@@ -140,7 +147,8 @@ def test_truncated_or_blocked_output_fails_clearly(gsettings):
             asyncio.run(llm.complete_json("t", "p", SearchPlan, Ctx()))
 
 
-def test_bad_request_does_not_try_other_models(gsettings):
+def test_bad_request_does_not_try_other_models(gsettings, monkeypatch):
+    monkeypatch.setattr("app.llm.gemini_llm.CHAIN_PAUSE_S", 0)
     from app.llm.gemini_llm import SearchPlan
 
     seen = []
@@ -188,3 +196,76 @@ def test_retry_delay_respects_both_schedules():
     assert _retry_delay(zero, 0) == BACKOFF_S[0]  # "0s" no longer means an instant, wasted retry
     assert _retry_delay(long, 0) == 31
     assert _retry_delay({}, 5) == BACKOFF_S[-1]
+
+
+DAILY_429 = {
+    "error": {
+        "code": 429,
+        "message": "You exceeded your current quota",
+        "details": [
+            {"@type": "type.googleapis.com/google.rpc.QuotaFailure",
+             "violations": [{"quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier"}]},
+            {"@type": "type.googleapis.com/google.rpc.RetryInfo", "retryDelay": "65881s"},
+        ],
+    }
+}  # fmt: skip
+
+
+def test_daily_quota_switches_model_immediately_and_remembers(gsettings, monkeypatch):
+    """Live finding: one model's daily free quota ran out while the fallback models had theirs."""
+    from dataclasses import replace
+
+    from app.llm.gemini_llm import SearchPlan
+
+    monkeypatch.setattr("app.llm.gemini_llm._limiters", {})
+    s = replace(gsettings, gemini_fallback_models=("m-backup",))
+    seen = []
+
+    def handler(req):
+        model = req.url.path.split("/")[-1].split(":")[0]
+        seen.append(model)
+        if model in ("m-fast", "m-smart"):
+            return httpx.Response(429, json=DAILY_429)
+        return httpx.Response(200, json=_gemini_reply({"queries": ["x"]}))
+
+    ctx = Ctx()
+    llm = _client(s, handler)
+    assert asyncio.run(llm.complete_json("t", "p", SearchPlan, ctx)).queries == ["x"]
+    assert seen == ["m-fast", "m-smart", "m-backup"]  # no retries/backoff on a daily limit
+    assert any("Daily free quota for m-fast" in m and "switching to m-smart" in m for m in ctx.logs)
+    seen.clear()
+    asyncio.run(llm.complete_json("t", "p", SearchPlan, Ctx()))
+    assert seen == ["m-backup"]  # exhausted models are skipped until their reset
+
+
+def test_all_models_out_of_daily_quota_says_what_to_do(gsettings, monkeypatch):
+    monkeypatch.setattr("app.llm.gemini_llm.CHAIN_PAUSE_S", 0)
+    from app.llm.gemini_llm import SearchPlan
+
+    monkeypatch.setattr("app.llm.gemini_llm._limiters", {})
+    llm = _client(gsettings, lambda req: httpx.Response(429, json=DAILY_429))
+    with pytest.raises(ModelStopped, match="daily quota is used up.*LLM_CACHE=replay"):
+        asyncio.run(llm.complete_json("t", "p", SearchPlan, Ctx()))
+
+
+def test_busy_chain_gets_a_second_pass(gsettings, monkeypatch):
+    """Live: one fallback model overloaded, the other timed out; a moment later they work again."""
+    from dataclasses import replace
+
+    from app.llm.gemini_llm import SearchPlan
+
+    monkeypatch.setattr("app.llm.gemini_llm._limiters", {})
+    monkeypatch.setattr("app.llm.gemini_llm.CHAIN_PAUSE_S", 0)
+    s = replace(gsettings, gemini_fallback_models=("m-backup",))
+    calls = []
+
+    def handler(req):
+        model = req.url.path.split("/")[-1].split(":")[0]
+        calls.append(model)
+        if len(calls) <= 6:  # first pass: every model busy (2 tries each)
+            return httpx.Response(503, json={"error": {"code": 503, "message": "high demand"}})
+        return httpx.Response(200, json=_gemini_reply({"queries": ["ok"]}))
+
+    ctx = Ctx()
+    assert asyncio.run(_client(s, handler).complete_json("t", "p", SearchPlan, ctx)).queries == ["ok"]
+    assert any("All models busy" in m for m in ctx.logs)
