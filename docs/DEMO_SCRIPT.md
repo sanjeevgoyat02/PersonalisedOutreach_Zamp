@@ -17,20 +17,8 @@
 
 ## The 5-minute video
 
-The brief: *happy path live, at least one edge case, narrate what happens and why.* Script below shows two
-edge cases plus a 10-second third; drop EC2 if you're running long.
-
-| Time | Do | Say (roughly) |
-|------|----|---------------|
-| **0:00–0:25** | Dashboard (empty or a few runs) | "SDRs can't spend 20 minutes researching each of 200 prospects, so they send templates. Hookline does the research, finds one real thing worth saying, drafts a short message, and a person approves it. **Nothing is ever sent automatically.**" |
-| **0:25–0:40** | *New prospect* → point at the form and the **Demo prospects** panel | "A rep just types a name and company. These are real, public people. Every run does live research." |
-| **0:40–2:00** | **Happy path** → *Run* on Jerome Rouquet, Goodyear. Narrate as stages light up | **Intake:** "First, guardrails: competitors and existing customers are stopped *before* we spend anything." · **Identity:** "Is this the right person, still at that company? He just joined Goodyear from Visteon, so the list is current." · **Research:** point at the search chips: "The AI *plans* the searches, but **our code runs them** against public news. That matters next." · **Verify & rank:** "Every signal must cite a link our code actually fetched, or it's dropped as made up. Then code scores relevance, recency, specificity; the AI only gives opinions." |
-| **2:00–2:45** | Scroll right panel: hook → draft → quality gate → signals | **Hook:** "One angle, and *why it matters to him*: a new CFO, first 90 days." · **Draft:** "Every factual claim is tied to a source; click one" (open a source link). · **Quality gate:** "Twelve checks before a human sees it: length, no clichés, every claim sourced, and an AI reviewer for genericness." · **Signals:** point at a struck-out one: "This one was dropped as sensitive / not relevant, and here's why." |
-| **2:45–3:05** | Edit one word in the draft → **Approve & copy** | "The rep edits, approves, it's copied to the clipboard. We record what they changed. That's how you'd tune it over time." |
-| **3:05–3:50** | **EC3** → *Run* Kelly Steckelberg, Canva | "Canva recently cut 22% of its staff. That's the freshest news, and a naïve tool would open with it." Point at the amber flag **Sensitive news held back** and the struck-out layoffs signal. "Code marks layoffs, lawsuits and breaches as never-an-opener, and QA blocks the draft if it even hints at them. If that's the *only* news, it recommends not sending at all for now." |
-| **3:50–4:25** | **EC1** → *Run* David Kim, Atlas | "Common name, generic company name. Writing confidently to the wrong person is the worst thing this tool could do." Run **pauses**: "So it stops and asks. The rep can confirm, or proceed with it clearly flagged as unverified." |
-| **4:25–4:40** | *(optional)* **Bonus** → *Run* Chen Amit, Tipalti | "Works at a competitor: stopped in milliseconds, before any research." |
-| **4:40–5:00** | Dashboard | "Everything is logged: status, the hook, what the process caught. The design rule throughout: **the AI proposes, code decides**, every claim is grounded, and a human approves. It also takes CSV lead lists and PDFs in bulk. Next I'd add learning from reps' edits and a CRM export." |
+The full word-for-word script, timings, fallbacks and a Q&A cheat sheet are in
+[`VIDEO_SCRIPT.md`](VIDEO_SCRIPT.md).
 
 **If a live run is slow** (rate limits show as "Pacing…" in the timeline): keep talking over it; that line is
 itself a talking point ("free-tier API, so it paces itself instead of failing"). If it fails, open a finished
