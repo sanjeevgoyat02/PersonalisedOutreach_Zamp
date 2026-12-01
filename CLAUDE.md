@@ -142,7 +142,7 @@ grounding quota on that tier, so code runs news searches itself (see D13). Claud
 
 **Live-only, working end-to-end on real prospects** (Gemini free tier + public news search): all 7 stages,
 pause/resume, review, regenerate, SSE live view, dashboard. Happy path + every edge case verified live on
-real people (`config/demo_prospects.yaml`); 61 offline tests; password gate; rate pacing + model fallback for the free tier; CSV/PDF/form inputs. Remaining priorities (`docs/BUILD_PLAN.md`):
+real people (`config/demo_prospects.yaml`); 64 offline tests; password gate; rate pacing + model fallback for the free tier; CSV/PDF/form inputs. Remaining priorities (`docs/BUILD_PLAN.md`):
 
 1. **Draft quality**: serviceable on Flash-Lite, not brilliant. Prompt tuning, or a stronger model.
 2. **UI pass in a browser** with live runs (tested via HTTP + console so far).

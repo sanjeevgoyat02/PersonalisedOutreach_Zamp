@@ -19,7 +19,7 @@ export function SignalsTable({ signals, hookIds }: { signals: Signal[]; hookIds:
   if (!signals.length) return <p className="text-sm text-stone-500">No signals.</p>;
   return (
     <div className="overflow-x-auto">
-      <table className="w-full table-fixed text-left text-sm">
+      <table className="w-full min-w-[680px] table-fixed text-left text-sm">
         <colgroup>
           <col />
           <col className="w-28" />

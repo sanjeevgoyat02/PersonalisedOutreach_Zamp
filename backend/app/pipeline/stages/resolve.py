@@ -185,16 +185,17 @@ class ResolveStage(Stage):
                 company_domain=normalise_domain(rc.current_company_domain) or None,
             )
             ctx.state["role_change"] = rc.model_dump()
-            ctx.flag(
-                "ROLE_CHANGE_DETECTED",
-                "warn",
-                f"Moved from {rc.previous_company} to {rc.current_company}"
-                f"{' (' + rc.started + ')' if rc.started else ''}. Your list says '{original}' — update CRM.",
-            )
-            status, summary = (
-                "warn",
-                f"Role change: now {t.get('title')} at {rc.current_company} — retargeted",
-            )
+            if is_future(rc.started, ctx.state["as_of"]):  # announced, not started yet
+                move = f"Moving from {rc.previous_company} to {rc.current_company} (starts {rc.started})"
+                now = f"joining {rc.current_company} as {t.get('title')} on {rc.started}"
+            else:
+                move = (
+                    f"Moved from {rc.previous_company} to {rc.current_company}"
+                    f"{' (' + rc.started + ')' if rc.started else ''}"
+                )
+                now = f"now {t.get('title')} at {rc.current_company}"
+            ctx.flag("ROLE_CHANGE_DETECTED", "warn", f"{move}. Your list says '{original}' — update CRM.")
+            status, summary = "warn", f"Role change: {now} — retargeted"
             if is_non_operating(rc.current_title):
                 ctx.flag(
                     "NOT_A_BUYER",

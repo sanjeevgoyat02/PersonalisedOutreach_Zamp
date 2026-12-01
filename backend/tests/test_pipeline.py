@@ -290,3 +290,17 @@ def test_irrelevant_signals_are_not_usable_but_sensitive_ones_still_flag(fx_env)
     assert sigs["layoffs"]["exclusion_reason"].startswith("Sensitive")  # sensitivity wins, rep is warned
     assert sigs["hiring"]["exclusion_reason"] == "Not relevant to what we sell"
     assert {"SENSITIVE_SIGNAL_SUPPRESSED"} <= flags(run)
+
+
+def test_ec2_announced_move_is_worded_as_upcoming(fx_env):
+    """Live regression (Max Chan, 2026-12-01): a move announced for January was reported as already done."""
+
+    def announced(r):
+        r["resolve"]["role_change"]["started"] = "2027-01"
+
+    sid = _variant(fx_env, "03_role_change.json", "Announced Mover", announced)
+    _, _, _, run = asyncio.run(_run(fx_env, sid))
+    assert run["status"] == "awaiting_review", run["error"]
+    msg = next(f["message"] for f in run["state"]["flags"] if f["code"] == "ROLE_CHANGE_DETECTED")
+    assert msg.startswith("Moving from") and "starts 2027-01" in msg
+    assert "joining Copperleaf Health" in run["state"]["stages"]["resolve"]["summary"]
