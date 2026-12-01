@@ -20,6 +20,8 @@ make demo                     # run the demo prospects live in the console
 
 Prod-like single process: `make start` → http://localhost:8000. Docker: `make docker`.
 
+**Live demo:** https://hookline-trw9.onrender.com (password shared separately).
+
 **Deploying (Render):** push to GitHub → Render → **New → Blueprint** → pick the repo (`render.yaml` is
 picked up) → enter `GEMINI_API_KEY` and **`DEMO_PASSWORD`** (every run spends API quota, so the public URL is
 gated; `/api/health` stays open for health checks) → Apply. Free instances sleep after ~15 min idle: open the

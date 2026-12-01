@@ -67,6 +67,9 @@ to an existing customer, the run stops). The new role becomes the strongest hook
 
 **Where.** `stages/resolve.py::_post_checks`. **Stop variant** (moved to existing customer Fernwood
 Health → `do_not_send` before any research spend) is covered by `test_ec2_move_into_existing_customer_stops`.
+**Announced, not started yet** (seen live: Max Chan's Suncor start date is 2027-01-04): code compares the
+start date to today and words it as "Moving from … (starts …)" rather than "Moved", so the rep isn't told
+something that hasn't happened (D27, `test_ec2_announced_move_is_worded_as_upcoming`).
 
 **Live variant.** Someone with a public "excited to join X" announcement in the last ~3 months.
 **Live-verified (2026-11-30):** "Mike Scarpelli, CFO, Snowflake" → detected he left (now on ClickHouse's board)

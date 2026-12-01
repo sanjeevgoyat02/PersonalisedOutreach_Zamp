@@ -27,10 +27,10 @@ edge cases plus a 10-second third; drop EC2 if you're running long.
 | **0:40–2:00** | **Happy path** → *Run* on Jerome Rouquet, Goodyear. Narrate as stages light up | **Intake:** "First, guardrails: competitors and existing customers are stopped *before* we spend anything." · **Identity:** "Is this the right person, still at that company? He just joined Goodyear from Visteon, so the list is current." · **Research:** point at the search chips: "The AI *plans* the searches, but **our code runs them** against public news. That matters next." · **Verify & rank:** "Every signal must cite a link our code actually fetched, or it's dropped as made up. Then code scores relevance, recency, specificity; the AI only gives opinions." |
 | **2:00–2:45** | Scroll right panel: hook → draft → quality gate → signals | **Hook:** "One angle, and *why it matters to him*: a new CFO, first 90 days." · **Draft:** "Every factual claim is tied to a source; click one" (open a source link). · **Quality gate:** "Twelve checks before a human sees it: length, no clichés, every claim sourced, and an AI reviewer for genericness." · **Signals:** point at a struck-out one: "This one was dropped as sensitive / not relevant, and here's why." |
 | **2:45–3:05** | Edit one word in the draft → **Approve & copy** | "The rep edits, approves, it's copied to the clipboard. We record what they changed. That's how you'd tune it over time." |
-| **3:05–3:50** | **EC3** → *Run* Kelly Steckelberg, Canva | "Canva cut 22% of its staff this month. That's the freshest news, and a naïve tool would open with it." Point at the amber flag **Sensitive news held back** and the struck-out layoffs signal. "Code marks layoffs, lawsuits and breaches as never-an-opener, and QA blocks the draft if it even hints at them. If that's the *only* news, it recommends not sending at all for now." |
+| **3:05–3:50** | **EC3** → *Run* Kelly Steckelberg, Canva | "Canva recently cut 22% of its staff. That's the freshest news, and a naïve tool would open with it." Point at the amber flag **Sensitive news held back** and the struck-out layoffs signal. "Code marks layoffs, lawsuits and breaches as never-an-opener, and QA blocks the draft if it even hints at them. If that's the *only* news, it recommends not sending at all for now." |
 | **3:50–4:25** | **EC1** → *Run* David Kim, Atlas | "Common name, generic company name. Writing confidently to the wrong person is the worst thing this tool could do." Run **pauses**: "So it stops and asks. The rep can confirm, or proceed with it clearly flagged as unverified." |
 | **4:25–4:40** | *(optional)* **Bonus** → *Run* Chen Amit, Tipalti | "Works at a competitor: stopped in milliseconds, before any research." |
-| **4:40–5:00** | Dashboard | "Everything is logged: status, the hook, what the process caught. The design rule throughout: **the AI proposes, code decides**, every claim is grounded, and a human approves. Next I'd add batch upload and learning from reps' edits." |
+| **4:40–5:00** | Dashboard | "Everything is logged: status, the hook, what the process caught. The design rule throughout: **the AI proposes, code decides**, every claim is grounded, and a human approves. It also takes CSV lead lists and PDFs in bulk. Next I'd add learning from reps' edits and a CRM export." |
 
 **If a live run is slow** (rate limits show as "Pacing…" in the timeline): keep talking over it; that line is
 itself a talking point ("free-tier API, so it paces itself instead of failing"). If it fails, open a finished
@@ -49,7 +49,7 @@ actually appear in the PDF." (The PDF read is one AI call; a batch is a few live
 3. **EC1** — David Kim, Atlas: pauses. Click "proceed with my details" → runs, flagged unverified.
    Backup: Michael Lee, Summit → pauses (nothing public matches).
 4. **EC4** — Josh Baer (ACVB, with website): thin footprint → company/role-level angle, nothing faked.
-5. **EC2** — Max Chan, Enbridge → detects the move to Suncor CFO; Mike Scarpelli → board member → do not send.
+5. **EC2** — Max Chan, Enbridge → detects the move to Suncor CFO (announced: "starts 2027-01-04", not "moved"); Mike Scarpelli → board member → do not send.
 6. **Bonus** — Chen Amit, Tipalti → stopped at intake in ~0 ms.
 
 Morning of: `make demo` (news changes overnight; check the cards still hold). Re-record if needed:

@@ -53,14 +53,14 @@ task involved a real choice. Each phase ends with `make test` green (offline) an
 
 ## Phase 4: Ship it
 - [x] `DEMO_PASSWORD` env → simple shared-password gate (middleware + login screen). Live mode costs money.
-- [ ] Deploy the Docker image (Render / Railway / Fly.io) with a persistent volume for `data/`.  ← `render.yaml` ready (D22); click-through pending
+- [x] Deploy the Docker image on Render (free plan, password-gated): https://hookline-trw9.onrender.com. No persistent volume on the free plan, so run history resets on redeploy/sleep.
 - [x] Commit recorded cassettes for the demo prospects (`data/demo_cassettes/`, `make record-demo`) so the deployed app can replay.
-- [ ] Health check + smoke test of the deployed URL in both modes.
+- [x] Health check + full browser check of the deployed URL: all 8 demo prospects live, every review action, CSV/PDF/form inputs, bad files, security, 1440→390 px layouts (2026-12-01).
 
 ## Phase 5: Demo
-- [ ] Fill in `DEMO_SCRIPT.md` with the exact prospects + run order. Rehearse 3× end-to-end.
+- [x] Fill in `DEMO_SCRIPT.md` with the exact prospects + run order. [ ] Rehearse 3× end-to-end.
 - [ ] Record the 5-minute video.
-- [ ] Final pass on `DECISIONS.md`, `EDGE_CASES.md`, README (screenshots, live link, how to run).
+- [x] Final pass on `DECISIONS.md`, `EDGE_CASES.md`, README (live link, how to run).
 
 ## Stretch (only after Phase 5)
 - [x] Batch mode: CSV **and PDF** upload → preview with code checks → queue → dashboard batch view (D24).

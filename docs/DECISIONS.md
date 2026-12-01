@@ -238,7 +238,7 @@ at once from the UI, cache off. Found and fixed:
 - **Decision:** a model that times out or stays overloaded is tried *last* for 120 s; request timeout 60 s;
   fallback order `3.1-flash-lite → 3.1-flash-lite-preview → 3-flash-preview` (slowest last).
 
-### D27: Security fix — SPA catch-all served files outside the UI folder
+### D26: Security fix — SPA catch-all served files outside the UI folder
 - **Found** while checking the deployed site: the route that serves the React app joined the URL path onto
   `frontend/dist` without checking the result stayed inside it, so URL-encoded `../` (e.g. `/..%2F..%2Fconfig/…`)
   returned arbitrary files: config, the run database, and on Linux `/proc/self/environ` (API key, demo password).
@@ -246,3 +246,16 @@ at once from the UI, cache off. Found and fixed:
 - **Fix:** resolve the path and serve it only if it is inside `frontend/dist`; everything else gets `index.html`.
   Unknown `/api/*` paths now return a JSON 404 instead of the SPA (they used to look like a 200 HTML page,
   which also fooled a deploy-version check). Regression test: `test_spa_route_cannot_read_files_outside_the_built_ui`.
+
+### D27: Announced job moves are worded as upcoming; signals table on phones
+- **Found** in the full deployed check (2026-12-01): live sources report moves *before* they happen
+  (Max Chan → Suncor CFO "effective 2027-01-04"; Jerome Rouquet → Goodyear CFO "effective 2026-12-01"), but
+  the flag said "Moved from Enbridge to Suncor", which tells a rep something that isn't true yet.
+- **Decision:** code compares the start date to the run's date (`is_future`, ISO dates only, never guesses
+  from free text). An announced move reads "Moving from Enbridge to Suncor Energy (starts 2027-01-04)" and the
+  stage summary says "joining … on …". Retargeting is unchanged: the new role is still the hook and the
+  stale CRM row is still flagged. Regression test: `test_ec2_announced_move_is_worded_as_upcoming`.
+- **Also:** the signals table's fixed columns overlapped at phone width (390 px); it now keeps a minimum
+  width and scrolls sideways inside its card, and the page itself never scrolls sideways.
+- **Rejected:** stopping or pausing announced moves. The person has accepted the role and the announcement
+  is the freshest, most relevant signal, so it's a reason to write, not to hold back.
