@@ -259,3 +259,19 @@ at once from the UI, cache off. Found and fixed:
   width and scrolls sideways inside its card, and the page itself never scrolls sideways.
 - **Rejected:** stopping or pausing announced moves. The person has accepted the role and the announcement
   is the freshest, most relevant signal, so it's a reason to write, not to hold back.
+
+### D28: Deploy from a US region and keep the instance awake
+- **Found** (2026-12-03): every run on the deployed site failed at `resolve` with Gemini
+  `HTTP 400: User location is not supported for the API use`. The same run worked from a laptop, and every
+  fallback model gave the same refusal, so retrying can't help: Google stopped serving the free-tier API to the
+  Singapore Render instance's network. The site had worked from there on 2026-12-01.
+- **Decision:** `render.yaml` now deploys `hookline-us` in **Oregon** (US, a supported Gemini region). Render
+  can't move a service between regions, so it's a new service with a new URL and the Singapore one is deleted.
+  A GitHub Actions cron (`.github/workflows/keepalive.yml`) pings `/api/health` every 10 min so the free
+  instance never sleeps. That also keeps run history, since sleeping wipes the container's disk. The ping
+  doesn't touch Gemini, so it uses no quota, and one always-on free service fits in the 750 free hours a month.
+  The failure card now says a region refusal won't be fixed by retrying, instead of "a retry usually works".
+- **Limits:** a redeploy (every push to main) still resets run history (no persistent disk on the free plan).
+  GitHub can delay scheduled runs by a few minutes, and it pauses cron after 60 days without repo activity.
+- **Rejected:** Claude as the deployed provider (real spend), a proxy in another region (one more moving
+  part, and it gets around a provider's regional policy), and a paid always-on plan (costs money).

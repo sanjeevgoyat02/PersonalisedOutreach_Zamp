@@ -50,7 +50,11 @@ function Outcome({ run }: { run: Run }) {
       <div className="rounded-xl border-2 border-rose-200 bg-rose-50 p-5">
         <h2 className="text-lg font-semibold text-rose-900">The run failed</h2>
         <p className="mt-1 font-mono text-xs text-rose-800">{run.error}</p>
-        <p className="mt-2 text-sm text-rose-900">Nothing was drafted. Try again; if the AI service was busy, a retry usually works.</p>
+        <p className="mt-2 text-sm text-rose-900">
+          {/location is not supported/i.test(run.error ?? "")
+            ? "Nothing was drafted. The AI provider refused requests from the server's region, so a retry won't help: the server must run from a supported region (or replay recorded runs)."
+            : "Nothing was drafted. Try again; if the AI service was busy, a retry usually works."}
+        </p>
       </div>
     );
   }

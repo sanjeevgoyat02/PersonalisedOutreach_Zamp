@@ -2,10 +2,10 @@
 # In Render: New → Blueprint → pick this repo → fill in the two secret values → Apply.
 services:
   - type: web
-    name: hookline
+    name: hookline-us       # new name = a new service (Render can't move an existing service's region)
     runtime: docker
-    plan: free              # free instances sleep after ~15 min idle; first request then takes ~1 min
-    region: singapore
+    plan: free              # sleeps after ~15 min idle; .github/workflows/keepalive.yml pings it every 10 min
+    region: oregon          # US: Gemini refused calls from the Singapore instance ("User location is not supported"), D28
     dockerfilePath: ./Dockerfile
     healthCheckPath: /api/health   # stays open behind the password gate
     autoDeploy: true               # every push to main redeploys

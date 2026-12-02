@@ -20,12 +20,15 @@ make demo                     # run the demo prospects live in the console
 
 Prod-like single process: `make start` → http://localhost:8000. Docker: `make docker`.
 
-**Live demo:** https://hookline-trw9.onrender.com (password shared separately).
+**Live demo:** https://hookline-us.onrender.com (password shared separately; if Render gave the service a
+suffixed URL, use that).
 
 **Deploying (Render):** push to GitHub → Render → **New → Blueprint** → pick the repo (`render.yaml` is
 picked up) → enter `GEMINI_API_KEY` and **`DEMO_PASSWORD`** (every run spends API quota, so the public URL is
-gated; `/api/health` stays open for health checks) → Apply. Free instances sleep after ~15 min idle: open the
-URL a couple of minutes before the interview. Run history lives in the container and resets on redeploy.
+gated; `/api/health` stays open for health checks) → Apply. The service runs in **Oregon**: Gemini refuses free-tier calls from Render's Singapore region (D28).
+Free instances sleep after ~15 min idle; `.github/workflows/keepalive.yml` pings `/api/health` every 10 min, so
+set the repo variable `HOOKLINE_URL` (Settings → Secrets and variables → Actions → Variables) to the site URL.
+Run history lives in the container and resets on redeploy.
 Fallback if Gemini/network misbehaves: set `CACHE_DIR=/app/data/demo_cassettes`, `LLM_CACHE=replay`,
 `AS_OF=2026-11-30` in the dashboard to replay the recorded demo runs.
 

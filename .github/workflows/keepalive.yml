@@ -1,0 +1,27 @@
+# Keeps the free Render instance awake (it sleeps after ~15 min idle, which also wipes run history).
+# One free service running 24/7 uses ~744 of the 750 free instance-hours a month. See D28.
+# Set the site URL once: GitHub repo → Settings → Secrets and variables → Actions → Variables →
+# New variable HOOKLINE_URL = https://<your-service>.onrender.com
+name: keep-alive
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"   # GitHub may delay scheduled runs by a few minutes; 10 min keeps us under 15
+  workflow_dispatch: {}
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Ping /api/health (no API quota used; it stays open behind the password gate)
+        env:
+          URL: ${{ vars.HOOKLINE_URL }}
+        run: |
+          if [ -z "$URL" ]; then echo "HOOKLINE_URL repo variable not set; nothing to ping"; exit 0; fi
+          # A sleeping instance takes ~1 min to wake, so allow a long timeout and a few tries.
+          for i in 1 2 3; do
+            if curl -fsS --max-time 120 "${URL%/}/api/health"; then echo; echo "awake"; exit 0; fi
+            echo "attempt $i failed; retrying in 20s"; sleep 20
+          done
+          echo "::error::$URL/api/health did not answer"; exit 1
