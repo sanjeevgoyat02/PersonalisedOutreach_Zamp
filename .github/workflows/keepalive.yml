@@ -18,6 +18,7 @@ jobs:
         env:
           URL: ${{ vars.HOOKLINE_URL }}
         run: |
+          URL="$(echo "$URL" | tr -d '[:space:]')"   # a pasted value with stray spaces broke run #1
           if [ -z "$URL" ]; then echo "HOOKLINE_URL repo variable not set; nothing to ping"; exit 0; fi
           # A sleeping instance takes ~1 min to wake, so allow a long timeout and a few tries.
           for i in 1 2 3; do

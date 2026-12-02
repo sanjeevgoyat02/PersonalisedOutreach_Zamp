@@ -143,7 +143,7 @@ grounding quota on that tier, so code runs news searches itself (see D13). Claud
 **Live-only, working end-to-end on real prospects** (Gemini free tier + public news search): all 7 stages,
 pause/resume, review, regenerate, SSE live view, dashboard, CSV/PDF/form inputs. Happy path + every edge case
 verified live on real people (`config/demo_prospects.yaml`); 64 offline tests; demo cassettes recorded
-(`make verify-demo`, AS_OF=2026-11-30). **Deployed** on Render (password-gated): https://hookline-trw9.onrender.com,
+(`make verify-demo`, AS_OF=2026-11-30). **Deployed** on Render (password-gated): https://hookline-us-uz27.onrender.com,
 fully browser-checked 2026-12-01. Remaining (`docs/BUILD_PLAN.md`):
 
 1. **Demo prep**: rehearse `docs/DEMO_SCRIPT.md`, record the 5-minute video.

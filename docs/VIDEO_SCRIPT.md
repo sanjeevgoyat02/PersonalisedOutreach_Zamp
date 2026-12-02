@@ -15,7 +15,7 @@ This script does that: a live happy path, three edge cases shown (two of them li
 
 1. **Time of day:** record after the Gemini daily quota resets (midnight US Pacific ≈ **1:30 pm IST**). Runs
    are fastest then (~60 s for a full run). Don't burn quota on rehearsals that day: at most 1–2 full runs.
-2. **Wake the site:** open https://hookline-trw9.onrender.com 2–3 minutes early and log in. A free server
+2. **Wake the site:** open https://hookline-us-uz27.onrender.com 2–3 minutes early and log in. A free server
    that was asleep takes ~30–60 s to wake.
 3. **Warm-up (free):** on *New prospect*, run the **Bonus: Works at a competitor** card. It stops instantly
    and uses no AI quota, which confirms the site is awake. It also means the dashboard isn't empty at the end.

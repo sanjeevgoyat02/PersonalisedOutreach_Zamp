@@ -20,8 +20,7 @@ make demo                     # run the demo prospects live in the console
 
 Prod-like single process: `make start` → http://localhost:8000. Docker: `make docker`.
 
-**Live demo:** https://hookline-us.onrender.com (password shared separately; if Render gave the service a
-suffixed URL, use that).
+**Live demo:** https://hookline-us-uz27.onrender.com (password shared separately).
 
 **Deploying (Render):** push to GitHub → Render → **New → Blueprint** → pick the repo (`render.yaml` is
 picked up) → enter `GEMINI_API_KEY` and **`DEMO_PASSWORD`** (every run spends API quota, so the public URL is

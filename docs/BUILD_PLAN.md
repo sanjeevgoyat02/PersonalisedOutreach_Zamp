@@ -53,7 +53,7 @@ task involved a real choice. Each phase ends with `make test` green (offline) an
 
 ## Phase 4: Ship it
 - [x] `DEMO_PASSWORD` env → simple shared-password gate (middleware + login screen). Live mode costs money.
-- [x] Deploy the Docker image on Render (free plan, password-gated): https://hookline-trw9.onrender.com. No persistent volume on the free plan, so run history resets on redeploy/sleep.
+- [x] Deploy the Docker image on Render (free plan, password-gated): https://hookline-us-uz27.onrender.com. No persistent volume on the free plan, so run history resets on redeploy/sleep.
 - [x] Commit recorded cassettes for the demo prospects (`data/demo_cassettes/`, `make record-demo`) so the deployed app can replay.
 - [x] Health check + full browser check of the deployed URL: all 8 demo prospects live, every review action, CSV/PDF/form inputs, bad files, security, 1440→390 px layouts (2026-12-01).
 
